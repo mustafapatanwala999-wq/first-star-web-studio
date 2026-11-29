@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:25:22Z",
+ "generated_at": "2026-11-29T17:02:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,12 +10,12 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 40
+   "kept": 38
   },
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "name": "Polygon",
