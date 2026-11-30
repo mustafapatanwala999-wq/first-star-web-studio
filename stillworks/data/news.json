@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:26:50Z",
+ "generated_at": "2026-11-30T16:38:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Push Square",
@@ -64,6 +64,30 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
+   "date": "2026-11-30T16:30:51Z",
+   "summary": "It features Tame Impala, SZA, Lana Del Rey, and more",
+   "label": "Rumour"
+  },
+  {
+   "title": "Forget Crime, I Just Spent Hours Lost In The Swamp Pursuing GTA 6′s Wacky Conspiracy Theories",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
+   "date": "2026-11-30T16:30:28Z",
+   "summary": "Skunk Ape is real and I'm gonna catch him",
+   "label": "Rumour"
+  },
+  {
+   "title": "All Port Gellhorn standout vehicles in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-port-gellhorn-locations-list-grand-theft-auto/",
+   "date": "2026-11-30T16:27:38Z",
+   "summary": "This is a guide listing where to find all of the standout vehicles in Port Gellhorn in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Sets a New Record No Other Video Game Has Ever Come Close To",
    "source": "Polygon",
@@ -518,30 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
    "date": "2026-11-28T16:00:00Z",
    "summary": "I'm obsessed with Leonida's nightlife.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
-   "date": "2026-11-28T14:50:49Z",
-   "summary": "\"A massive pain\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-all-i-got-was-usd3-000/",
-   "date": "2026-11-28T14:00:00Z",
-   "summary": "And in that moment, Jason wished he was still unconscious",
-   "label": "Rumour"
-  },
-  {
-   "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
-   "date": "2026-11-28T13:05:00Z",
-   "summary": "Warning: spoilers for GTA 6 follow. Read more",
    "label": "Rumour"
   }
  ]
