@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:58:17Z",
+ "generated_at": "2026-11-30T12:13:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 38
+   "kept": 39
   },
   {
    "name": "PC Gamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 14
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Pure Xbox",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 6
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 14
+   "kept": 16
   },
   {
    "name": "r/GTA6",
@@ -65,11 +65,171 @@
  ],
  "items": [
   {
+   "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
+   "date": "2026-11-30T12:07:47Z",
+   "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Does The GTA 6 Money Glitch Still Work? Latest Update, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/",
+   "date": "2026-11-30T12:03:57Z",
+   "summary": "Has Rockstar patched the GTA 6 unlimited money glitch following the most recent update?",
+   "label": "Rumour"
+  },
+  {
+   "title": "Red Dead 2 and old Grand Theft Auto games surge on Steam as PC players look to scratch GTA 6 itch",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2-and-old-grand-theft-auto-games-surge-on-steam-as-pc-players-look-to-scratch-gta-6-itch-while-rockstar-hopefully-works-on-a-port/",
+   "date": "2026-11-30T11:54:16Z",
+   "summary": "Even Manhunt had its peak after GTA 6 launched",
+   "label": "Rumour"
+  },
+  {
+   "title": "New GTA 6 update promises to fix the weather this time, but seemingly takes out first-person bug too",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-promises-to-actually-fix-the-weather-this-time-but-pour-one-out-for-the-cool-bug-that-let-you-play-in-a-first-person-view-after-using-the-in-game-phone/",
+   "date": "2026-11-30T11:41:21Z",
+   "summary": "Multiple progression blockers have been ironed out, too",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6′s Second Patch Is A Colossal Collection Of Vital Fixes",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
+   "date": "2026-11-30T11:30:52Z",
+   "summary": "No sweat",
+   "label": "Rumour"
+  },
+  {
+   "title": "How To Use GTA 6 Mod Menu on PS5—Installing and Running Mods, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-mod-menu-how-to-use-mods-in-gta/",
+   "date": "2026-11-30T11:23:50Z",
+   "summary": "There's a mod menu in GTA 6 that allows you to fully manipulate the game.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+   "date": "2026-11-30T11:17:20Z",
+   "summary": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
+   "date": "2026-11-30T11:11:29Z",
+   "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Red Dead Redemption 2 PC hits highest player count ever as fans wait for GTA 6 port",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/",
+   "date": "2026-11-30T11:10:17Z",
+   "summary": "Red Dead Redemption 2 has reached its highest player count on Steam as PC players patiently wait for a GTA 6 port.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
+   "date": "2026-11-30T11:03:00Z",
+   "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6, releasing at some point today (November 30th) across Xbox Series…",
+   "label": "Confirmed"
+  },
+  {
+   "title": "Grand Theft Auto 6′s Album Is The First Gaming Soundtrack To Reach No 1 On The Billboard Top 200",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
+   "date": "2026-11-30T11:00:24Z",
+   "summary": "The soundtrack for the fastest-selling game of all time is now also breaking records for the music industry",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Mod Menu Has Users Playing As Rockstar President Sam Houser",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-mod-menu-play-sam-houser-president-rockstar/",
+   "date": "2026-11-30T11:00:23Z",
+   "summary": "By manipulating the GTA 6 mod menu on a jailbroken console, users have managed to play the game as 'Sam Houser', Rockstar's President.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
+   "date": "2026-11-30T10:56:49Z",
+   "summary": "Find out how to unlock the Evergreen Cabin and collect the Tallaloko Knife and $67,200 jewellery reward",
+   "label": "Rumour"
+  },
+  {
+   "title": "Today’s GTA 6 Title Update—Full Patch Notes, Fixes, and File Size, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-patch-notes-today-update/",
+   "date": "2026-11-30T10:41:21Z",
+   "summary": "The latest Grand Theft Auto 6 update is here and the patch notes are readily available for you to read through.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+   "date": "2026-11-30T10:35:00Z",
+   "summary": "000 patch notes revealed. 178GB patch. Just like last week's, it'll be rolled out in stages over the coming hours.",
+   "label": "Rumour"
+  },
+  {
+   "title": "As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
+   "date": "2026-11-30T10:33:53Z",
+   "summary": "PC players are turning to Rockstar's previous game as they await news of Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Huge New GTA 6 Update Rolling Out Today in Phases",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/",
+   "date": "2026-11-30T10:11:16Z",
+   "summary": "There's a new Grand Theft Auto 6 update coming out today in phases, and it could address some of the issues and glitches we've seen.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 becomes first video game soundtrack to top Billboard 200",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-3432065/",
+   "date": "2026-11-30T09:47:39Z",
+   "summary": "GTA 6 has made Billboard history, becoming the first video game soundtrack to reach No.",
+   "label": "Rumour"
+  },
+  {
+   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+   "date": "2026-11-30T09:25:50Z",
+   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.",
+   "label": "Rumour"
+  },
+  {
    "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
    "date": "2026-11-29T23:16:08Z",
    "summary": "Is it realism or is it hard mode?",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar made every GTA 6 interaction three times so characters can use either hand",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-made-every-gta-6-interaction-three-times-so-characters-can-use-either-hand-3432050/",
+   "date": "2026-11-29T22:01:40Z",
+   "summary": "The game’s animation director said the work took months, and Lucia even got her own traversal animations.",
    "label": "Rumour"
   },
   {
@@ -185,22 +345,6 @@
    "label": "Rumour"
   },
   {
-   "title": "9 Days After Release, One Player Has 100% Completed GTA 6’s Mythic Achievement",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked/",
-   "date": "2026-11-28T20:23:48Z",
-   "summary": "Nine days after its release, one player has already achieved GTA 6's Mythic Achievement on Xbox.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find the Gold Pegassi Lustrous Toros in GTA 6—Blinged Up Vehicle Locations",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6/",
-   "date": "2026-11-28T19:35:05Z",
-   "summary": "A quick guide on how to find the Pegassi Lustrous Toros in GTA 6 for the Blinged Up challenge.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
@@ -297,22 +441,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Grand Theft Auto 6 complete walkthrough hub",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-   "date": "2026-11-27T20:00:06Z",
-   "summary": "Everything you need to know to complete GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Full Find Cars for Wyman mission walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
-   "date": "2026-11-27T19:45:19Z",
-   "summary": "All classic car locations for Wyman in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "New dad defends playing GTA 6 at hospital while wife is in labor",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/new-dad-defends-playing-gta-6-at-hospital-while-wife-is-in-labor-3431772/",
@@ -329,43 +457,11 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-dedicated-almost-a-decade-to-bringing-rockstars-new-protagonist-to-life-and-its-been-a-whirlwind-for-her-since-launch/",
-   "date": "2026-11-27T17:36:04Z",
-   "summary": "\"I am beyond grateful\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 sales estimates place it as the 13th best-selling game ever",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sales-estimates-place-it-above-cyberpunk-2077-the-sims-and-the-first-pokemon-games-as-the-13th-best-selling-game-ever/",
-   "date": "2026-11-27T17:17:46Z",
-   "summary": "53 million puts it above any Call of Duty game",
-   "label": "Rumour"
-  },
-  {
    "title": "Poll: What Review Score Would You Give GTA 6?",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/features/poll-what-review-score-would-you-give-gta-6",
    "date": "2026-11-27T17:00:00Z",
    "summary": "Criminally overrated? It's been a full week since GTA 6 released, if you can believe it.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Our favorite GTA 6 outfits and where to find them",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-outfits/",
-   "date": "2026-11-27T16:51:52Z",
-   "summary": "From the coolest couples tattoos to the best of Lucia's hair in GTA 6, these are our fave fits",
-   "label": "Rumour"
-  },
-  {
-   "title": "Ex-Rockstar dev says GTA 6 looks \"almost flawless\" but loses to Red Dead Redemption 2 in a few areas",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas/",
-   "date": "2026-11-27T16:46:01Z",
-   "summary": "The natural world is just that much livelier",
    "label": "Rumour"
   },
   {
@@ -441,107 +537,11 @@
    "label": "Rumour"
   },
   {
-   "title": "AI girlfriends based on Lucia from GTA 6 are making creators thousands",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/ai-girlfriends-based-on-lucia-from-gta-6-are-making-creators-thousands-3431601/",
-   "date": "2026-11-27T10:35:41Z",
-   "summary": "GTA 6’s Lucia has inspired a wave of AI-generated girlfriends, with some creators claiming they’re making tens of thousands of dollars a month.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar explains why GTA 6 has chainsaws but players can’t use them",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-explains-why-gta-6-has-chainsaws-but-players-cant-use-them-3431611/",
-   "date": "2026-11-27T10:32:59Z",
-   "summary": "Rockstar Games has revealed why players can find chainsaws in GTA 6 but can’t use them as weapons, with producer Rob Nelson saying the studio felt they’d be…",
-   "label": "Confirmed"
-  },
-  {
-   "title": "You can now buy the real-life version of Jason’s GTA 6 house",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/you-can-now-buy-the-real-life-version-of-jasons-gta-6-house-3431602/",
-   "date": "2026-11-27T09:38:43Z",
-   "summary": "The real-life version of Jason’s Key Lento home in Grand Theft Auto 6 has gone up for sale, but it’s going to cost you a pretty penny.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6's Car Physics Were Tuned by a Gran Turismo Pro",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/11/gta-6s-car-physics-were-tuned-by-a-gran-turismo-pro",
    "date": "2026-11-27T01:00:00Z",
    "summary": "From GT to GTA. Rockstar hired a former Gran Turismo pro to help master the car handling in GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Microsoft's Github posts message celebrating efforts to port PlayStation 5 version of Grand Theft Auto 6 to PC, then quickly deletes it",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it/",
-   "date": "2026-11-26T22:29:06Z",
-   "summary": "Guess who just got yelled at?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is A Tragedy Because You Cannot Sit Down And Eat Spaghetti",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/gta-6-is-a-tragedy-because-you-cannot-sit-down-and-eat-spaghetti-2001000633",
-   "date": "2026-11-26T19:00:19Z",
-   "summary": "I was bummed about the food selection in GTA 6 until I understood what it was saying about Jason and Lucia",
-   "label": "Rumour"
-  },
-  {
-   "title": "'The Results Are Very, Very Impressive' - Digital Foundry Praises GTA 6 On Xbox One",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/11/the-results-are-very-very-impressive-digital-foundry-praises-gta-6-on-xbox-one",
-   "date": "2026-11-26T19:00:00Z",
-   "summary": "\". The smartypants over at Digital Foundry are still putting in the work, this time going deep into the nitty gritty of how well GTA 6 performs when streamed…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Despite No Disc, GTA 6 Recorded the UK's Biggest Physical Launch Since 2019",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/despite-no-disc-gta-6-recorded-the-uks-biggest-physical-launch-since-2019",
-   "date": "2026-11-26T18:00:00Z",
-   "summary": "People love plastic boxes. GTA 6 has been breaking records all over the place, so it doesn't come as much of a surprise to learn that its performance at…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 causes surge in UK physical game sales, despite there being no disc in the box",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
-   "date": "2026-11-26T17:30:30Z",
-   "summary": "Grand Theft Auto 6 has had a huge effect on physical game sales in the UK, despite not actually containing a disc in the box.",
-   "label": "Rumour"
-  },
-  {
-   "title": "\"Where's the ding?!!\" - I asked the PowerWash Simulator 2 team what they thought of Jason's nozzle work in GTA 6",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-powerwashing-powerwash-simultor-futurlab",
-   "date": "2026-11-26T17:07:50Z",
-   "summary": "Among the many, many side activities you can do in GTA 6, there's powerwashing.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar Games Has A GTA 6 Hit On Its Hands, But Its Union Vote Is A Loss",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/rockstar-games-has-a-gta-6-hit-on-its-hands-but-its-union-vote-is-a-loss/",
-   "date": "2026-11-26T17:05:21Z",
-   "summary": "Roughly 75% of Rockstar Games staff in the UK have voted against a formal recognition agreement with the Independent Workers' Union of Great Britain (IWGB).",
-   "label": "Rumour"
-  },
-  {
-   "title": "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/aspects-of-gta-6-are-inspired-by-red-dead-redemption-2s-honor-system-because-its-player-agency-was-a-hard-thing-to-ignore-and-walk-away-from/",
-   "date": "2026-11-26T16:28:37Z",
-   "summary": "\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find GTA 6's UFO and alien",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
-   "date": "2026-11-26T16:28:36Z",
-   "summary": "Get down with the extraterrestrial.",
    "label": "Rumour"
   }
  ]
