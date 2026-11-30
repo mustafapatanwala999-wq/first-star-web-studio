@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:51:22Z",
+ "generated_at": "2026-11-30T17:04:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 39
+   "kept": 38
   },
   {
    "name": "PC Gamer",
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Push Square",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Is Dominating Console Game Time In A Way Nothing Else Ever Has",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/gta6-grand-theft-auto-vi-ps5-xbox-charts-console-games-rockstar-2001001915",
+   "date": "2026-11-30T17:00:11Z",
+   "summary": "You could go so far as to argue that the game is performing quite well",
+   "label": "Rumour"
+  },
   {
    "title": "How to find every Kitty Litter Lab in GTA 6",
    "source": "GamesRadar+",
@@ -406,14 +414,6 @@
    "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
    "date": "2026-11-30T10:33:53Z",
    "summary": "PC players are turning to Rockstar's previous game as they await news of Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "Huge New GTA 6 Update Rolling Out Today in Phases",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/",
-   "date": "2026-11-30T10:11:16Z",
-   "summary": "There's a new Grand Theft Auto 6 update coming out today in phases, and it could address some of the issues and glitches we've seen.",
    "label": "Rumour"
   },
   {
