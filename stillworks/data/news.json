@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:25:52Z",
+ "generated_at": "2026-11-30T17:36:31Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,38 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to find a Grotti Itali in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-grotti-itali/",
+   "date": "2026-11-30T17:32:06Z",
+   "summary": "The GTA 6 Grotti Itali RSX is a flashy sports car you can boost one from one of these locations",
+   "label": "Rumour"
+  },
+  {
+   "title": "The Wildest Sex Scene In GTA 6 Isn’t Between Jason And Lucia",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/grand-theft-auto-6-sex-scenes-jason-raina-bdsm-dominatrix-wrestle-2001001939",
+   "date": "2026-11-30T17:30:08Z",
+   "summary": "20 years after ‘Hot Coffee,’ Grand Theft Auto has a new playable sex mini-game",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 DLC and Content Updates Could Happen, as Rockstar Is Set Up for 'Sideways Expansion'",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/11/gta-6-dlc-and-content-updates-could-happen-as-rockstar-is-set-up-for-sideways-expansion",
+   "date": "2026-11-30T17:30:00Z",
+   "summary": "Bang for your buck. It's currently unclear whether GTA 6 will be supported with new content, through updates and potentially even DLC, going forward.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6's latest money-making scheme survived the patch, and I'm $1 million richer as a result",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/",
+   "date": "2026-11-30T17:26:25Z",
+   "summary": "I have to imagine it's first on the list for the next one",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Is Dominating Console Game Time In A Way Nothing Else Ever Has",
    "source": "Kotaku",
@@ -369,14 +401,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Mod Menu Has Users Playing As Rockstar President Sam Houser",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-mod-menu-play-sam-houser-president-rockstar/",
-   "date": "2026-11-30T11:00:23Z",
-   "summary": "By manipulating the GTA 6 mod menu on a jailbroken console, users have managed to play the game as 'Sam Houser', Rockstar's President.",
-   "label": "Rumour"
-  },
-  {
    "title": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
@@ -473,14 +497,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Cyber Monday GTA 6 deals LIVE: Here's how to save money on the game, controllers, headsets, and more",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/live/news/cyber-monday-gta-6-deals-live/",
-   "date": "2026-11-29T12:47:55Z",
-   "summary": "I'm keeping track of all the best Cyber Monday GTA 6 deals, from game discounts to controllers, headsets, chairs, and more.",
-   "label": "Rumour"
-  },
-  {
    "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
@@ -526,22 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
    "date": "2026-11-28T18:29:10Z",
    "summary": "Try it while you can.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
-   "date": "2026-11-28T16:00:00Z",
-   "summary": "I'm obsessed with Leonida's nightlife.",
-   "label": "Rumour"
-  },
-  {
-   "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
-   "date": "2026-11-28T13:05:00Z",
-   "summary": "Warning: spoilers for GTA 6 follow. Read more",
    "label": "Rumour"
   }
  ]
