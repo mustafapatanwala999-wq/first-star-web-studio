@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:07:44Z",
+ "generated_at": "2026-11-30T20:18:19Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 16
+   "kept": 15
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
+   "date": "2026-11-30T20:14:23Z",
+   "summary": "Bloomberg's Jason Schreier has revealed that Rockstar isn't moving on to a new game just yet",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Lucia haters are just \"guys that don't like women\" and \"idiots,\" says GTA 5 Michael actor",
    "source": "GamesRadar+",
@@ -534,14 +542,6 @@
    "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
    "date": "2026-11-29T01:00:00Z",
    "summary": "Drone on. GTA 6’s Platinum Trophy will require real dedication, as you’ll need to do and see virtually everything in the game to unlock it.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 fan finally beats first mission after week-long download goes viral",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-fan-finally-beats-first-mission-after-week-long-download-goes-viral-3431951/",
-   "date": "2026-11-28T21:15:32Z",
-   "summary": "A GTA 6 fan in the Dominican Republic spent nearly a week downloading the game on his PS5 because of a slow internet connection.",
    "label": "Rumour"
   }
  ]
