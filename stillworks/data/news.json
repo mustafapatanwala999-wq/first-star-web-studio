@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:28:51Z",
+ "generated_at": "2026-11-30T14:39:21Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Pure Xbox",
