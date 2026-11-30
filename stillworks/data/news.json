@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:47:10Z",
+ "generated_at": "2026-11-30T17:57:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Man claiming to be GTA 6’s Jason Duval busted over crime spree including carjacking & gun charges",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/man-claiming-to-be-gta-6s-jason-duval-busted-over-crime-spree-including-carjacking-gun-charges-3432270/",
+   "date": "2026-11-30T17:53:52Z",
+   "summary": "A 21-year-old Virginia man who allegedly claimed to be GTA 6’s Jason Duval has been arrested following a Thanksgiving crime spree.",
+   "label": "Rumour"
+  },
   {
    "title": "How to do the GTA 6 money glitch using stashes",
    "source": "GamesRadar+",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
    "date": "2026-11-28T20:46:21Z",
    "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-   "date": "2026-11-28T18:29:10Z",
-   "summary": "Try it while you can.",
    "label": "Rumour"
   }
  ]
