@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:53:42Z",
+ "generated_at": "2026-11-30T14:06:02Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+   "date": "2026-11-30T13:55:00Z",
+   "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November.",
+   "label": "Rumour"
+  },
   {
    "title": "Should you help Mattia or not in GTA 6?",
    "source": "PC Gamer",
@@ -534,14 +542,6 @@
    "url": "https://www.pushsquare.com/news/2026/11/life-has-been-a-whirlwind-gta-6s-lucia-actress-says-thank-you-to-fans",
    "date": "2026-11-27T13:45:00Z",
    "summary": "Worked on game for almost a decade. Manni L.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 5’s Michael actor hits back at claim GTA 6 went “woke” with Lucia",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-5s-michael-actor-hits-back-at-claim-gta-6-went-woke-with-lucia-3431651/",
-   "date": "2026-11-27T12:51:44Z",
-   "summary": "GTA 5’s Michael actor has hit back at claims that Rockstar went “woke” with GTA 6, defending its decision to put Lucia in a leading role.",
    "label": "Rumour"
   }
  ]
