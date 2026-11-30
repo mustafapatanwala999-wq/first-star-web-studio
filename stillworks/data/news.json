@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:32:50Z",
+ "generated_at": "2026-11-30T19:46:31Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Lucia haters are just \"guys that don't like women\" and \"idiots,\" says GTA 5 Michael actor",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-haters-are-just-guys-that-dont-like-women-and-idiots-says-gta-5-michael-actor-what-is-woke/",
+   "date": "2026-11-30T19:40:49Z",
+   "summary": "\"That girl is so badass. She's more badass than you could ever dream of being\"",
+   "label": "Rumour"
+  },
   {
    "title": "Sorry, GTA 6 Will Never Be a Great RPG",
    "source": "Polygon",
@@ -270,14 +278,6 @@
    "url": "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
    "date": "2026-11-30T15:32:04Z",
    "summary": "Asmongold has responded after GTA 6 players discovered a wanted poster featuring a drawing that bears a striking resemblance to the Twitch streamer.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to get a Karin Contender in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/",
-   "date": "2026-11-30T14:59:34Z",
-   "summary": "The GTA 6 Karin Contender is one of the more resilient trucks in the game, so pick one up for yourself",
    "label": "Rumour"
   },
   {
