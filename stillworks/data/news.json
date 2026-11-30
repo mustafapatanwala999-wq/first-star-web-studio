@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:08:32Z",
+ "generated_at": "2026-11-30T18:19:14Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -361,14 +361,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How To Use GTA 6 Mod Menu on PS5—Installing and Running Mods, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-mod-menu-how-to-use-mods-in-gta/",
-   "date": "2026-11-30T11:23:50Z",
-   "summary": "There's a mod menu in GTA 6 that allows you to fully manipulate the game.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
@@ -542,6 +534,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
    "date": "2026-11-28T20:46:21Z",
    "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+   "date": "2026-11-28T18:29:10Z",
+   "summary": "Try it while you can.",
    "label": "Rumour"
   }
  ]
