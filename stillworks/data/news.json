@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:13:25Z",
+ "generated_at": "2026-11-30T12:45:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,12 +15,12 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,46 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/",
+   "date": "2026-11-30T12:36:07Z",
+   "summary": "How to find Hyde Island, kill the Hunter and get the Island Poacher FF-50",
+   "label": "Rumour"
+  },
+  {
+   "title": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out This Week (30th-6th December)",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-30th-6th-december",
+   "date": "2026-11-30T12:30:00Z",
+   "summary": "A post-GTA 6 world. With GTA 6 now out, the release schedule is going into overdrive again.",
+   "label": "Rumour"
+  },
+  {
+   "title": "13 Big Features Missing From GTA 6 Compared to Previous Games",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/features-missing-gta-6/",
+   "date": "2026-11-30T12:25:13Z",
+   "summary": "GTA 6 is an absolutely unbelievable game, but Rockstar Games has omitted some features seen in previous Grand Theft Auto titles.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+   "date": "2026-11-30T12:23:09Z",
+   "summary": "001 patch is available now",
+   "label": "Rumour"
+  },
+  {
+   "title": "Red Dead Redemption 2 Hits New Player Record on Steam Amid GTA 6 Frenzy",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/red-dead-redemption-2-rdr-steam-concurrent-player-record-peak/",
+   "date": "2026-11-30T12:16:20Z",
+   "summary": "PC players have been clinging to other modern Rockstar Games while waiting for GTA 6 to launch on PC.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
    "source": "GameSpot",
@@ -385,14 +425,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Brainwashing questline walkthrough: How to get a permanent Focus boost",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/",
-   "date": "2026-11-28T15:38:38Z",
-   "summary": "How to start the brainwashing Easter egg in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
@@ -417,27 +449,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (30th-6th December)",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december",
-   "date": "2026-11-28T12:00:00Z",
-   "summary": "A post-GTA 6 world. With GTA 6 now out, the release schedule is going into overdrive again.",
-   "label": "Rumour"
-  },
-  {
    "title": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/even-gta-6-devs-felt-like-the-day-would-never-come-that-it-launches-rockstars-rob-nelson-says-it-feels-surreal/",
    "date": "2026-11-28T11:25:28Z",
    "summary": "The 13-year wait is over",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: All Unique Snapmatic Animal locations for Bret",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
-   "date": "2026-11-27T20:05:07Z",
-   "summary": "Every Snapmatic Unique Animal location that Bret asks you to hunt in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
@@ -526,22 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-multiplayer-shown-running-on-unofficial-pc-port-3431644/",
    "date": "2026-11-27T12:04:36Z",
    "summary": "Grand Theft Auto 6’s multiplayer has managed to start “working” for PC players, even though there isn’t an official release just yet.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-   "date": "2026-11-27T11:31:00Z",
-   "summary": "If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Car Physics Were Tuned by a Gran Turismo Pro",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6s-car-physics-were-tuned-by-a-gran-turismo-pro",
-   "date": "2026-11-27T01:00:00Z",
-   "summary": "From GT to GTA. Rockstar hired a former Gran Turismo pro to help master the car handling in GTA 6.",
    "label": "Rumour"
   }
  ]
