@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:19:14Z",
+ "generated_at": "2026-11-30T18:29:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 37
+   "kept": 36
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
+   "date": "2026-11-30T18:25:27Z",
+   "summary": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo.",
+   "label": "Rumour"
+  },
   {
    "title": "Man claiming to be GTA 6’s Jason Duval busted over crime spree including carjacking & gun charges",
    "source": "Dexerto",
@@ -510,14 +518,6 @@
    "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
    "date": "2026-11-29T01:00:00Z",
    "summary": "Drone on. GTA 6’s Platinum Trophy will require real dedication, as you’ll need to do and see virtually everything in the game to unlock it.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Another Life walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
-   "date": "2026-11-28T23:14:55Z",
-   "summary": "How to complete Another Life in GTA 6",
    "label": "Rumour"
   },
   {
