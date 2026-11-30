@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T16:05:33Z",
+ "generated_at": "2026-11-30T16:16:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "name": "Eurogamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The Witcher 4 dev says playing GTA 6 is \"like looking into the future of game dev\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/the-witcher-4-dev-says-playing-gta-6-is-like-looking-into-the-future-of-game-dev/",
+   "date": "2026-11-30T16:11:08Z",
+   "summary": "Playing the new Grand Theft Auto game is \"very humbling and eye-opening \"",
+   "label": "Rumour"
+  },
   {
    "title": "If Red Dead Redemption 3 really is next after GTA 6, former Rockstar lead \"would be surprised\"",
    "source": "GamesRadar+",
@@ -518,14 +526,6 @@
    "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
    "date": "2026-11-28T13:05:00Z",
    "summary": "Warning: spoilers for GTA 6 follow. Read more",
-   "label": "Rumour"
-  },
-  {
-   "title": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/even-gta-6-devs-felt-like-the-day-would-never-come-that-it-launches-rockstars-rob-nelson-says-it-feels-surreal/",
-   "date": "2026-11-28T11:25:28Z",
-   "summary": "The 13-year wait is over",
    "label": "Rumour"
   },
   {
