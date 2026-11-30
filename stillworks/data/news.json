@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:43:17Z",
+ "generated_at": "2026-11-30T13:53:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -65,6 +65,22 @@
  ],
  "items": [
   {
+   "title": "Should you help Mattia or not in GTA 6?",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
+   "date": "2026-11-30T13:51:48Z",
+   "summary": "Forgive and forget or hold a grudge.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Should you call Valentina or wait in GTA 6?",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/",
+   "date": "2026-11-30T13:42:55Z",
+   "summary": "Push for the deal to be concluded or bide your time.",
+   "label": "Rumour"
+  },
+  {
    "title": "Rockstar Games Addresses ‘Weather-Related Issues’ in New GTA 6 Update",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update/",
@@ -113,7 +129,7 @@
    "label": "Rumour"
   },
   {
-   "title": "Red Dead Redemption 2 Hits New Player Record on Steam Amid GTA 6 Frenzy",
+   "title": "Red Dead Redemption 2 Officially Hits New Record Amid GTA 6 Frenzy",
    "source": "Polygon",
    "url": "https://www.polygon.com/red-dead-redemption-2-rdr-steam-concurrent-player-record-peak/",
    "date": "2026-11-30T12:16:20Z",
@@ -526,22 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-5s-michael-actor-hits-back-at-claim-gta-6-went-woke-with-lucia-3431651/",
    "date": "2026-11-27T12:51:44Z",
    "summary": "GTA 5’s Michael actor has hit back at claims that Rockstar went “woke” with GTA 6, defending its decision to put Lucia in a leading role.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-   "date": "2026-11-27T11:31:00Z",
-   "summary": "If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Car Physics Were Tuned by a Gran Turismo Pro",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6s-car-physics-were-tuned-by-a-gran-turismo-pro",
-   "date": "2026-11-27T01:00:00Z",
-   "summary": "From GT to GTA. Rockstar hired a former Gran Turismo pro to help master the car handling in GTA 6.",
    "label": "Rumour"
   }
  ]
