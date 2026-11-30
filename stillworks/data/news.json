@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:36:31Z",
+ "generated_at": "2026-11-30T17:47:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "How to do the GTA 6 money glitch using stashes",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
+   "date": "2026-11-30T17:39:38Z",
+   "summary": "Here's how you can use a glitch in GTA 6 to make stashes much more valuable",
+   "label": "Rumour"
+  },
+  {
+   "title": "The fastest bikes in GTA 6 and how to get them",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
+   "date": "2026-11-30T17:37:25Z",
+   "summary": "The GTA 6 fastest bikes are the Principe Burnished Alvino, Principe Emilio's Lectro, and Nagasaki KD's SFB 1000",
+   "label": "Rumour"
+  },
   {
    "title": "Where to find a Grotti Itali in GTA 6",
    "source": "GamesRadar+",
@@ -326,22 +342,6 @@
    "url": "https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/",
    "date": "2026-11-30T12:03:57Z",
    "summary": "Has Rockstar patched the GTA 6 unlimited money glitch following the most recent update?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Red Dead 2 and old Grand Theft Auto games surge on Steam as PC players look to scratch GTA 6 itch",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2-and-old-grand-theft-auto-games-surge-on-steam-as-pc-players-look-to-scratch-gta-6-itch-while-rockstar-hopefully-works-on-a-port/",
-   "date": "2026-11-30T11:54:16Z",
-   "summary": "Even Manhunt had its peak after GTA 6 launched",
-   "label": "Rumour"
-  },
-  {
-   "title": "New GTA 6 update promises to fix the weather this time, but seemingly takes out first-person bug too",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-promises-to-actually-fix-the-weather-this-time-but-pour-one-out-for-the-cool-bug-that-let-you-play-in-a-first-person-view-after-using-the-in-game-phone/",
-   "date": "2026-11-30T11:41:21Z",
-   "summary": "Multiple progression blockers have been ironed out, too",
    "label": "Rumour"
   },
   {
