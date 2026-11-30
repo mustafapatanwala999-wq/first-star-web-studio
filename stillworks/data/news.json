@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:06:02Z",
+ "generated_at": "2026-11-30T14:18:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Does GTA 6 Have Rampages?",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-rampages/",
+   "date": "2026-11-30T14:13:20Z",
+   "summary": "Rampages are one of Grand Theft Auto's most famous side activities, but let's see if the tradition carries over into GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
    "source": "Eurogamer",
@@ -534,14 +542,6 @@
    "url": "https://www.purexbox.com/features/poll-how-many-hours-have-you-put-into-gta-6-so-far",
    "date": "2026-11-27T14:00:00Z",
    "summary": "And what's your story completion percentage?",
-   "label": "Rumour"
-  },
-  {
-   "title": "'Life Has Been a Whirlwind': GTA 6's Lucia Actress Says Thank You to Fans",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/life-has-been-a-whirlwind-gta-6s-lucia-actress-says-thank-you-to-fans",
-   "date": "2026-11-27T13:45:00Z",
-   "summary": "Worked on game for almost a decade. Manni L.",
    "label": "Rumour"
   }
  ]
