@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:18:12Z",
+ "generated_at": "2026-11-30T14:28:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar reveals why GTA 6’s casinos can’t be entered as they’re already planning updates",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6s-casinos-cant-be-entered-as-theyre-already-planning-updates-3432178/",
+   "date": "2026-11-30T14:15:43Z",
+   "summary": "Rockstar Games has explained why you can’t visit casinos in GTA 6, despite having two locations on the map, and has also hinted at potential updates in the…",
+   "label": "Confirmed"
+  },
   {
    "title": "Does GTA 6 Have Rampages?",
    "source": "Insider Gaming",
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/storm-chaser-praises-gta-6s-realistic-hurricanes-after-finally-experiencing-advanced-weather-3431680/",
    "date": "2026-11-27T14:23:02Z",
    "summary": "A veteran storm chaser has weighed in on Grand Theft Auto 6’s hurricanes, saying they are “pretty realistic” compared to his usual chases.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Poll: How Many Hours Have You Put Into GTA 6 So Far?",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/features/poll-how-many-hours-have-you-put-into-gta-6-so-far",
-   "date": "2026-11-27T14:00:00Z",
-   "summary": "And what's your story completion percentage?",
    "label": "Rumour"
   }
  ]
