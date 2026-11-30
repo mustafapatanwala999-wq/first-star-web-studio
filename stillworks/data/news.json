@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T22:23:36Z",
+ "generated_at": "2026-11-30T22:34:00Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Eurogamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+   "date": "2026-11-30T22:17:01Z",
+   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 slurped up 40% of \"all play time\" on PS5 and Xbox Series X for the week it came out - analyst",
    "source": "GamesRadar+",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
    "date": "2026-11-29T13:05:50Z",
    "summary": "I'll be honest: I am a bit of a fidelity hater.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-   "date": "2026-11-29T10:49:23Z",
-   "summary": "\"We made three versions for all item interactions\".",
    "label": "Rumour"
   }
  ]
