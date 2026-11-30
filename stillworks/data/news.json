@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:05:35Z",
+ "generated_at": "2026-11-30T23:15:59Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
+   "date": "2026-11-30T23:10:15Z",
+   "summary": "GTA 6 is breaking records everywhere.",
+   "label": "Rumour"
+  },
   {
    "title": "How to escape the Saw trap Easter egg in GTA 6",
    "source": "Polygon",
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-say-simple-ps5-settings-trick-fixes-graphics-downgrade-after-first-patch-3431987/",
    "date": "2026-11-29T15:13:46Z",
    "summary": "Players say switching a few console display settings brings back the game’s original lighting and reflections.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
-   "date": "2026-11-29T14:00:00Z",
-   "summary": "Quality-of-life features to make your experience better!",
    "label": "Rumour"
   }
  ]
