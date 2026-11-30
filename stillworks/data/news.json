@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:43:59Z",
+ "generated_at": "2026-11-30T15:54:38Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Push Square",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
+   "date": "2026-11-30T15:45:30Z",
+   "summary": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: All Randy’s Wish List car locations",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
+   "date": "2026-11-30T15:45:03Z",
+   "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Officially Gets First Major Patch to Fix Game’s Biggest Bug",
    "source": "Polygon",
@@ -457,14 +473,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
-   "date": "2026-11-28T19:20:51Z",
-   "summary": "How to get the Perfect Heist ending and save Nicole in The Cartel Heist",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
@@ -534,14 +542,6 @@
    "url": "https://kotaku.com/11-gifts-to-buy-for-the-gta-6-fan-in-your-life-2001000423",
    "date": "2026-11-27T15:00:29Z",
    "summary": "From cool controllers to other games to movies about crime and Miami, we've got you covered with a bunch of options to make that GTA fan happy this holiday…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 developer shares heartbreaking story behind baby daughter’s in-game memorial",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-developer-shares-heartbreaking-story-behind-baby-daughters-in-game-memorial-3431682/",
-   "date": "2026-11-27T14:43:07Z",
-   "summary": "A GTA 6 developer has thanked Rockstar Games for immortalizing his baby daughter in an in-game memorial.",
    "label": "Rumour"
   }
  ]
