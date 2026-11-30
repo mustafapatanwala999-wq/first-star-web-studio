@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:01:25Z",
+ "generated_at": "2026-11-30T15:11:56Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to get a Karin Contender in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/",
+   "date": "2026-11-30T14:59:34Z",
+   "summary": "The GTA 6 Karin Contender is one of the more resilient trucks in the game, so pick one up for yourself",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
    "source": "GameSpot",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
    "date": "2026-11-27T14:43:00Z",
    "summary": "Spoilers for Chapter 1-3 of GTA 6 follow.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Storm chaser praises GTA 6’s “realistic” hurricanes after finally experiencing advanced weather",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/storm-chaser-praises-gta-6s-realistic-hurricanes-after-finally-experiencing-advanced-weather-3431680/",
-   "date": "2026-11-27T14:23:02Z",
-   "summary": "A veteran storm chaser has weighed in on Grand Theft Auto 6’s hurricanes, saying they are “pretty realistic” compared to his usual chases.",
    "label": "Rumour"
   }
  ]
