@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:11:56Z",
+ "generated_at": "2026-11-30T15:22:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Push Square",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Officially Gets First Major Patch to Fix Game’s Biggest Bug",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/",
+   "date": "2026-11-30T15:13:15Z",
+   "summary": "Grand Theft Auto 6 just got its first major patch, and it fixes some of the game’s biggest bugs.",
+   "label": "Rumour"
+  },
   {
    "title": "Where to get a Karin Contender in GTA 6",
    "source": "GamesRadar+",
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-developer-shares-heartbreaking-story-behind-baby-daughters-in-game-memorial-3431682/",
    "date": "2026-11-27T14:43:07Z",
    "summary": "A GTA 6 developer has thanked Rockstar Games for immortalizing his baby daughter in an in-game memorial.",
-   "label": "Rumour"
-  },
-  {
-   "title": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
-   "date": "2026-11-27T14:43:00Z",
-   "summary": "Spoilers for Chapter 1-3 of GTA 6 follow.",
    "label": "Rumour"
   }
  ]
