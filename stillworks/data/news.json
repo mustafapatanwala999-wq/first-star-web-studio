@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:22:10Z",
+ "generated_at": "2026-11-30T13:32:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "GamesRadar+",
@@ -433,14 +433,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6: All Peewees Billboard locations, rewards",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-peewees-billboard-locations-rewards/",
-   "date": "2026-11-28T15:42:21Z",
-   "summary": "How to find every Peewees Billboard location and get all possible rewards in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
@@ -542,6 +534,14 @@
    "url": "https://www.dexerto.com/gta/gta-5s-michael-actor-hits-back-at-claim-gta-6-went-woke-with-lucia-3431651/",
    "date": "2026-11-27T12:51:44Z",
    "summary": "GTA 5’s Michael actor has hit back at claims that Rockstar went “woke” with GTA 6, defending its decision to put Lucia in a leading role.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
+   "date": "2026-11-27T11:31:00Z",
+   "summary": "If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow…",
    "label": "Rumour"
   }
  ]
