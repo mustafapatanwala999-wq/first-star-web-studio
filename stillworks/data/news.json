@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:09:52Z",
+ "generated_at": "2026-11-30T13:22:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -70,6 +70,14 @@
    "url": "https://insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update/",
    "date": "2026-11-30T12:52:05Z",
    "summary": "Rockstar Games has acknowledged more issues with GTA 6's weather system in a new update, as indicated by the patch notes.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Plumber tells Rockstar to hire him to fix GTA 6’s plumbing",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/plumber-tells-rockstar-to-hire-him-to-fix-gta-6s-plumbing-3432155/",
+   "date": "2026-11-30T12:51:00Z",
+   "summary": "A plumber has called in on the pipework seen in GTA 6, with the expert calling for Rockstar to hire him to help them fix their problematic plumbing.",
    "label": "Rumour"
   },
   {
@@ -379,7 +387,7 @@
   {
    "title": "GTA 6 fan finally beats first mission after week-long download goes viral",
    "source": "Dexerto",
-   "url": "https://www.dexerto.com/uncategorized/gta-6-fan-finally-beats-first-mission-after-week-long-download-goes-viral-3431951/",
+   "url": "https://www.dexerto.com/gta/gta-6-fan-finally-beats-first-mission-after-week-long-download-goes-viral-3431951/",
    "date": "2026-11-28T21:15:32Z",
    "summary": "A GTA 6 fan in the Dominican Republic spent nearly a week downloading the game on his PS5 because of a slow internet connection.",
    "label": "Rumour"
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-5s-michael-actor-hits-back-at-claim-gta-6-went-woke-with-lucia-3431651/",
    "date": "2026-11-27T12:51:44Z",
    "summary": "GTA 5’s Michael actor has hit back at claims that Rockstar went “woke” with GTA 6, defending its decision to put Lucia in a leading role.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 multiplayer shown running on unofficial PC port",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-multiplayer-shown-running-on-unofficial-pc-port-3431644/",
-   "date": "2026-11-27T12:04:36Z",
-   "summary": "Grand Theft Auto 6’s multiplayer has managed to start “working” for PC players, even though there isn’t an official release just yet.",
    "label": "Rumour"
   }
  ]
