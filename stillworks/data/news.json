@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:29:42Z",
+ "generated_at": "2026-11-30T18:40:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,17 +35,17 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Insider Gaming",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 17
+   "kept": 16
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+   "date": "2026-11-30T18:30:19Z",
+   "summary": "Rockstar isn't going to make you wait a decade to play new GTA content",
+   "label": "Rumour"
+  },
+  {
+   "title": "'We're Very Happy with How It's Looking': Bethesda Full Steam Ahead on Elder Scrolls 6",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
+   "date": "2026-11-30T18:30:00Z",
+   "summary": "Sentinel shaping up nicely. In a post- GTA 6 world, one major game that might approach its level of hype is The Elder Scrolls 6: Sentinel, and it seems…",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
    "source": "VGC",
@@ -526,22 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-fan-finally-beats-first-mission-after-week-long-download-goes-viral-3431951/",
    "date": "2026-11-28T21:15:32Z",
    "summary": "A GTA 6 fan in the Dominican Republic spent nearly a week downloading the game on his PS5 because of a slow internet connection.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-   "date": "2026-11-28T20:46:21Z",
-   "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-   "date": "2026-11-28T18:29:10Z",
-   "summary": "Try it while you can.",
    "label": "Rumour"
   }
  ]
