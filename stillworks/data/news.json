@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:20:59Z",
+ "generated_at": "2026-12-01T17:31:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Push Square",
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Insider Gaming",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "How to complete the GTA 6 Credit Check mission and get the most money",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-credit-check/",
+   "date": "2026-12-01T17:21:43Z",
+   "summary": "To get the most money possible in the Credit Check mission, you need to hit all three safes in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Challenging Tank trophy guide: How to steal a Rhino tank",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tank/",
+   "date": "2026-12-01T17:21:12Z",
+   "summary": "How to unlock Challenging Tank in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
    "source": "GameSpot",
@@ -281,14 +297,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Heavy Lifting walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-heavy-lifting-walkthrough/",
-   "date": "2026-12-01T00:21:38Z",
-   "summary": "Chapter 4's Heavy Lifting kicks off Lucia's gym rat storyline",
-   "label": "Rumour"
-  },
-  {
    "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
@@ -401,27 +409,11 @@
    "label": "Rumour"
   },
   {
-   "title": "The Wildest Sex Scene In GTA 6 Isn’t Between Jason And Lucia",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/grand-theft-auto-6-sex-scenes-jason-raina-bdsm-dominatrix-wrestle-2001001939",
-   "date": "2026-11-30T17:30:08Z",
-   "summary": "20 years after ‘Hot Coffee,’ Grand Theft Auto has a new playable sex mini-game",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 DLC and Content Updates Could Happen, as Rockstar Is Set Up for 'Sideways Expansion'",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/11/gta-6-dlc-and-content-updates-could-happen-as-rockstar-is-set-up-for-sideways-expansion",
    "date": "2026-11-30T17:30:00Z",
    "summary": "Bang for your buck. It's currently unclear whether GTA 6 will be supported with new content, through updates and potentially even DLC, going forward.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's latest money-making scheme survived the patch, and I'm $1 million richer as a result",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/",
-   "date": "2026-11-30T17:26:25Z",
-   "summary": "I have to imagine it's first on the list for the next one",
    "label": "Rumour"
   },
   {
@@ -542,6 +534,14 @@
    "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
    "date": "2026-11-30T09:25:50Z",
    "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+   "date": "2026-11-29T23:16:08Z",
+   "summary": "Is it realism or is it hard mode?",
    "label": "Rumour"
   }
  ]
