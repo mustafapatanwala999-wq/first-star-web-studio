@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:20:58Z",
+ "generated_at": "2026-12-01T01:31:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -54,8 +54,8 @@
   },
   {
    "name": "Dexerto",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 15
   },
   {
    "name": "r/GTA6",
@@ -265,6 +265,14 @@
    "label": "Rumour"
   },
   {
+   "title": "Man claiming to be GTA 6’s Jason Duval busted over crime spree including carjacking & gun charges",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/man-claiming-to-be-gta-6s-jason-duval-busted-over-crime-spree-including-carjacking-gun-charges-3432270/",
+   "date": "2026-11-30T17:53:52Z",
+   "summary": "A 21-year-old Virginia man who allegedly claimed to be GTA 6’s Jason Duval has been arrested following a Thanksgiving crime spree.",
+   "label": "Rumour"
+  },
+  {
    "title": "How to do the GTA 6 money glitch using stashes",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
@@ -385,12 +393,36 @@
    "label": "Rumour"
   },
   {
+   "title": "Asmongold responds after GTA 6 players find him on wanted poster",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
+   "date": "2026-11-30T15:32:04Z",
+   "summary": "Asmongold has responded after GTA 6 players discovered a wanted poster featuring a drawing that bears a striking resemblance to the Twitch streamer.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 players demand first-person mode after Rockstar patches out glitch to access it",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/",
+   "date": "2026-11-30T14:27:51Z",
+   "summary": "The change hasn’t gone down well with some players, who have questioned why Rockstar felt the need to remove the glitch.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
    "date": "2026-11-30T14:16:53Z",
    "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues.",
    "label": "Rumour"
+  },
+  {
+   "title": "Rockstar reveals why GTA 6’s casinos can’t be entered as they’re already planning updates",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6s-casinos-cant-be-entered-as-theyre-already-planning-updates-3432178/",
+   "date": "2026-11-30T14:15:43Z",
+   "summary": "Rockstar Games has explained why you can’t visit casinos in GTA 6, despite having two locations on the map, and has also hinted at potential updates in the…",
+   "label": "Confirmed"
   },
   {
    "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
@@ -414,6 +446,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/",
    "date": "2026-11-30T13:42:55Z",
    "summary": "Push for the deal to be concluded or bide your time.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Plumber tells Rockstar to hire him to fix GTA 6’s plumbing",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/plumber-tells-rockstar-to-hire-him-to-fix-gta-6s-plumbing-3432155/",
+   "date": "2026-11-30T12:51:00Z",
+   "summary": "A plumber has called in on the pipework seen in GTA 6, with the expert calling for Rockstar to hire him to help them fix their problematic plumbing.",
    "label": "Rumour"
   },
   {
@@ -473,6 +513,14 @@
    "label": "Rumour"
   },
   {
+   "title": "Red Dead Redemption 2 PC hits highest player count ever as fans wait for GTA 6 port",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/",
+   "date": "2026-11-30T11:10:17Z",
+   "summary": "Red Dead Redemption 2 has reached its highest player count on Steam as PC players patiently wait for a GTA 6 port.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
@@ -494,54 +542,6 @@
    "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
    "date": "2026-11-30T10:35:00Z",
    "summary": "000 patch notes revealed. 178GB patch. Just like last week's, it'll be rolled out in stages over the coming hours.",
-   "label": "Rumour"
-  },
-  {
-   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-   "date": "2026-11-30T09:25:50Z",
-   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-   "date": "2026-11-29T23:16:08Z",
-   "summary": "Is it realism or is it hard mode?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-   "date": "2026-11-29T19:46:57Z",
-   "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
-   "date": "2026-11-29T14:00:00Z",
-   "summary": "Quality-of-life features to make your experience better!",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-   "date": "2026-11-29T13:05:50Z",
-   "summary": "I'll be honest: I am a bit of a fidelity hater.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-   "date": "2026-11-29T10:49:23Z",
-   "summary": "\"We made three versions for all item interactions\".",
    "label": "Rumour"
   }
  ]
