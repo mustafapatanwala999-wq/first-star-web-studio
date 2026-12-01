@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:36:37Z",
+ "generated_at": "2026-12-01T21:47:05Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Does Jason Die in GTA 6?",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/does-jason-die-in-gta-6/",
+   "date": "2026-12-01T21:39:10Z",
+   "summary": "Does Jason die in GTA 6? If so, how? The post Does Jason Die in GTA 6?",
+   "label": "Rumour"
+  },
   {
    "title": "Does Lucia Die in GTA 6?",
    "source": "Insider Gaming",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
    "date": "2026-11-29T23:16:08Z",
    "summary": "Is it realism or is it hard mode?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-   "date": "2026-11-29T19:46:57Z",
-   "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
    "label": "Rumour"
   }
  ]
