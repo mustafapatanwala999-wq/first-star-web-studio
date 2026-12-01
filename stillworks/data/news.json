@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-01T05:49:24Z",
+ "generated_at": "2026-12-01T14:07:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 33
+   "kept": 32
   },
   {
    "name": "PC Gamer",
@@ -20,12 +20,12 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 8
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
@@ -35,12 +35,12 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Pure Xbox",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 6
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,142 @@
   }
  ],
  "items": [
+  {
+   "title": "YouTuber reveals what GTA 6 police do when they’re not chasing you",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/youtuber-reveals-what-gta-6-police-do-when-theyre-not-chasing-you-3432984/",
+   "date": "2026-12-01T14:06:03Z",
+   "summary": "A YouTuber has revealed what police in Grand Theft Auto 6 actually do when they’re not chasing Jason and Lucia after he followed them for a good bit.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+   "date": "2026-12-01T13:37:20Z",
+   "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar Plans 'Sideways Expansion' For Grand Theft Auto 6, Not Just GTA 6 Online",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
+   "date": "2026-12-01T13:30:00Z",
+   "summary": "Comparisons to GTA's speedy PS2-era development.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Worry Not GTA 6 First-Person Fans, People Have Immediately Found A New Glitch",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056",
+   "date": "2026-12-01T13:01:55Z",
+   "summary": "Despite the recent patch, you can still force Grand Theft Auto VI into looking through the characters' eyes",
+   "label": "Rumour"
+  },
+  {
+   "title": "15 things GTA 6 doesn't tell you can do with your car",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+   "date": "2026-12-01T12:52:06Z",
+   "summary": "When you spend so much time on the road, make sure you know all the car secrets in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 is “secretly a game about emotional intelligence,” according to psychologist",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-is-secretly-a-game-about-emotional-intelligence-according-to-psychologist-3432940/",
+   "date": "2026-12-01T12:37:17Z",
+   "summary": "A psychologist believes GTA 6 is a game about emotional intelligence, noting how player actions have real consequences for Jason and Lucia’s lives and those…",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 permanent stat boosts: All missions and activities to increase Health, Stamina and Focus",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/",
+   "date": "2026-12-01T12:35:32Z",
+   "summary": "How to boost every stat in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find the Gold ‘Glamour Candy’ Golf Cart in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-the-gold-glamour-candy-golf-cart-in-gta-6/",
+   "date": "2026-12-01T12:29:47Z",
+   "summary": "The solid gold Glamour Candy golf cart in GTA 6 is perfect for any golfer who likes to show off, and its location is permanent, meaning it never changes.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Anime Delivery Sims Are Taking Over Gaming After GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/cozy-games-week-delivery-sims-rising-popularity/",
+   "date": "2026-12-01T12:00:18Z",
+   "summary": "Delivery sims make fetch quests fun. They're a rising trend in cozy gaming as players flock to the relaxing rhythm of making deliveries.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find the Gold ‘Nugget Boomazoom’ Granny Mobile in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-find-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6/",
+   "date": "2026-12-01T11:53:29Z",
+   "summary": "A quick guide on how to find the Gold Maibatsu Nugget Boomazoom in GTA 6 for the Blinged Up challenge.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to Find All Gold Vehicles in GTA 6—All Golden Car Locations & Gold Lambo",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gold-vehicles-gta-6-locations/",
+   "date": "2026-12-01T11:44:00Z",
+   "summary": "Drive around in the most blinged out vehicles by knowing where GTA 6's gold cars are the locations to find them.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 dev explains how they made criminals so “reprehensible” but relatable",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/",
+   "date": "2026-12-01T11:42:58Z",
+   "summary": "A Grand Theft Auto 6 writer has explained how Rockstar made the game’s criminals “relatable” despite being “undeniably reprehensible” too.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find and Complete Saber Shipping Yard Illegal Operation in GTA 6–All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-saber-shipping-yard-all-key-valuables/",
+   "date": "2026-12-01T11:27:57Z",
+   "summary": "Here’s a guide to finding the Saber Shipping Yard illegal operation in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 map \"built for the long term\" with areas that \"give us options in the future,\" Rockstar teases",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-map-is-built-for-the-long-term-with-areas-that-give-us-options-in-the-future-rockstar-teases/",
+   "date": "2026-12-01T11:01:29Z",
+   "summary": "Could content updates be on the way?",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
+   "date": "2026-12-01T11:00:04Z",
+   "summary": "Meet Dr Merle and complete The Final Flush",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find and Complete Saber Shipping Facility Illegal Operation in GTA 6–All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-saber-shipping-facility-all-key-valuables/",
+   "date": "2026-12-01T10:53:39Z",
+   "summary": "Here’s a guide to finding the Saber Shipping Facility illegal operation in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Killer Karen mission guide: How to find all four victims and kill the serial killer",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/",
+   "date": "2026-12-01T10:32:08Z",
+   "summary": "GTA 6 has a secret serial killer on the loose, here's how to find it",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Drains PS5 Controller's Battery Faster Than Other Games",
    "source": "Push Square",
@@ -137,14 +273,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to escape the Saw trap Easter egg in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/",
-   "date": "2026-11-30T22:52:53Z",
-   "summary": "GTA 6's Saw trap Easter egg throws Jason or Lucia into a dangerous game.",
-   "label": "Rumour"
-  },
-  {
    "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
@@ -158,14 +286,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-slurped-up-40-percent-of-all-play-time-on-ps5-and-xbox-series-x-for-the-week-it-came-out-analyst-says-and-not-just-in-the-us/",
    "date": "2026-11-30T21:58:40Z",
    "summary": "Nothing eats free time like a new Grand Theft Auto",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Highlights Game Awards Players’ Voice Category",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-game-awards-players-voice/",
-   "date": "2026-11-30T21:29:53Z",
-   "summary": "Despite some pushback after GTA 6's initial GOTY nomination, players now seem to agree it belongs based on fan-voted TGA category.",
    "label": "Rumour"
   },
   {
@@ -185,35 +305,11 @@
    "label": "Rumour"
   },
   {
-   "title": "All Golden Weapon Locations in GTA 6—Every Gold-Plated Gun",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/golden-weapon-locations-gta-6/",
-   "date": "2026-11-30T20:56:53Z",
-   "summary": "GTA 6's world is full of weapons, but there are some crispy gold-plated guns, and we've tracked some of the locations.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Best GTA 6 Easter Eggs We’ve Seen So Far",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-easter-eggs/",
-   "date": "2026-11-30T20:54:41Z",
-   "summary": "Grand Theft Auto 6 features tons of celebrity cameos, pop-culture references, and nods to past Rockstar games.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6s-perfect-first-heist-is-burdened-by-one-imperfect-minigame/",
    "date": "2026-11-30T20:20:31Z",
    "summary": "Chapter 3 of Grand Theft Auto 6 ends with a banger of a mission, one that has Jason and Lucia participate in an elaborately planned bank robbery.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
-   "date": "2026-11-30T20:14:23Z",
-   "summary": "Bloomberg's Jason Schreier has revealed that Rockstar isn't moving on to a new game just yet",
    "label": "Rumour"
   },
   {
@@ -233,14 +329,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 All Safe Codes: Every Safe Combination and Location",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/",
-   "date": "2026-11-30T18:57:21Z",
-   "summary": "Here's all of the safe codes in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
    "source": "Kotaku",
    "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
@@ -254,14 +342,6 @@
    "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
    "date": "2026-11-30T18:30:00Z",
    "summary": "Sentinel shaping up nicely. In a post- GTA 6 world, one major game that might approach its level of hype is The Elder Scrolls 6: Sentinel, and it seems…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
-   "date": "2026-11-30T18:25:27Z",
-   "summary": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo.",
    "label": "Rumour"
   },
   {
@@ -345,14 +425,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
-   "date": "2026-11-30T16:30:51Z",
-   "summary": "It features Tame Impala, SZA, Lana Del Rey, and more",
-   "label": "Rumour"
-  },
-  {
    "title": "Forget Crime, I Just Spent Hours Lost In The Swamp Pursuing GTA 6′s Wacky Conspiracy Theories",
    "source": "Kotaku",
    "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
@@ -361,35 +433,11 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/",
-   "date": "2026-11-30T16:24:41Z",
-   "summary": "The 34-track album was joined by a 57-track Deluxe Edition a few days later",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Witcher 4 dev says playing GTA 6 is \"like looking into the future of game dev\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/the-witcher-4-dev-says-playing-gta-6-is-like-looking-into-the-future-of-game-dev/",
-   "date": "2026-11-30T16:11:08Z",
-   "summary": "Playing the new Grand Theft Auto game is \"very humbling and eye-opening \"",
-   "label": "Rumour"
-  },
-  {
    "title": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
    "source": "Kotaku",
    "url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
    "date": "2026-11-30T15:45:30Z",
    "summary": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: All Randy’s Wish List car locations",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
-   "date": "2026-11-30T15:45:03Z",
-   "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
@@ -457,14 +505,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/",
-   "date": "2026-11-30T12:36:07Z",
-   "summary": "How to find Hyde Island, kill the Hunter and get the Island Poacher FF-50",
-   "label": "Rumour"
-  },
-  {
    "title": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out This Week (30th-6th December)",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-30th-6th-december",
@@ -473,27 +513,11 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
-   "date": "2026-11-30T12:23:09Z",
-   "summary": "001 patch is available now",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
    "date": "2026-11-30T12:07:47Z",
    "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6′s Second Patch Is A Colossal Collection Of Vital Fixes",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
-   "date": "2026-11-30T11:30:52Z",
-   "summary": "No sweat",
    "label": "Rumour"
   },
   {
@@ -518,30 +542,6 @@
    "url": "https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/",
    "date": "2026-11-30T11:10:17Z",
    "summary": "Red Dead Redemption 2 has reached its highest player count on Steam as PC players patiently wait for a GTA 6 port.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
-   "date": "2026-11-30T11:03:00Z",
-   "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6, releasing at some point today (November 30th) across Xbox Series…",
-   "label": "Confirmed"
-  },
-  {
-   "title": "Grand Theft Auto 6′s Album Is The First Gaming Soundtrack To Reach No. 1 On The Billboard Top 200",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
-   "date": "2026-11-30T11:00:24Z",
-   "summary": "The soundtrack for the fastest-selling game of all time is now also breaking records for the music industry",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
-   "date": "2026-11-30T10:35:00Z",
-   "summary": "000 patch notes revealed. 178GB patch. Just like last week's, it'll be rolled out in stages over the coming hours.",
    "label": "Rumour"
   }
  ]
