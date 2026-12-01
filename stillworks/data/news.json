@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T17:09:59Z",
+ "generated_at": "2026-12-01T17:20:59Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Eurogamer",
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -65,6 +65,14 @@
  ],
  "items": [
   {
+   "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
+   "date": "2026-12-01T17:09:37Z",
+   "summary": "To state the obvious, Grand Theft Auto 6 made bank in just its first few days of release.",
+   "label": "Rumour"
+  },
+  {
    "title": "Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/",
@@ -102,14 +110,6 @@
    "url": "https://insider-gaming.com/gta-6-character-naked/",
    "date": "2026-12-01T15:37:08Z",
    "summary": "Find out how to make certain characters in GTA 6 naked, and which characters you can do it to throughout the game.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to get a Truffade Thrax in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-truffade-thrax-location-register-how-to-get/",
-   "date": "2026-12-01T15:36:42Z",
-   "summary": "The Truffade Thrax is an extremely rare car in GTA 6, but it's also needed for Randy's wishlist.",
    "label": "Rumour"
   },
   {
