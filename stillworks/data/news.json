@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:21:09Z",
+ "generated_at": "2026-12-01T14:43:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "All Nudist Locations & Resorts in GTA 6—Every Map Location & Where to Find Them",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-nudist-locations/",
+   "date": "2026-12-01T14:41:57Z",
+   "summary": "There's literally no limit to what you can find in GTA 6, which is why we're not shocked at the number of nudist locations and spots.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find and Complete La Perle Trap House Illegal Operation in GTA 6–All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-la-perle-trap-house-all-key-valuables/",
+   "date": "2026-12-01T14:36:35Z",
+   "summary": "Here’s a guide to finding the La Perle Trap House illegal operation in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
   {
    "title": "YouTuber reveals what GTA 6 police do when they’re not chasing you",
    "source": "Dexerto",
@@ -137,35 +153,11 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find the Gold ‘Nugget Boomazoom’ Granny Mobile in GTA 6—Blinged Up Vehicle Locations",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-find-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6/",
-   "date": "2026-12-01T11:53:29Z",
-   "summary": "A quick guide on how to find the Gold Maibatsu Nugget Boomazoom in GTA 6 for the Blinged Up challenge.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to Find All Gold Vehicles in GTA 6—All Golden Car Locations & Gold Lambo",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gold-vehicles-gta-6-locations/",
-   "date": "2026-12-01T11:44:00Z",
-   "summary": "Drive around in the most blinged out vehicles by knowing where GTA 6's gold cars are the locations to find them.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 dev explains how they made criminals so “reprehensible” but relatable",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/",
    "date": "2026-12-01T11:42:58Z",
    "summary": "A Grand Theft Auto 6 writer has explained how Rockstar made the game’s criminals “relatable” despite being “undeniably reprehensible” too.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete Saber Shipping Yard Illegal Operation in GTA 6–All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-saber-shipping-yard-all-key-valuables/",
-   "date": "2026-12-01T11:27:57Z",
-   "summary": "Here’s a guide to finding the Saber Shipping Yard illegal operation in GTA 6 and grabbing all its key valuables.",
    "label": "Rumour"
   },
   {
@@ -542,6 +534,14 @@
    "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
    "date": "2026-11-30T10:35:00Z",
    "summary": "000 patch notes revealed. 178GB patch. Just like last week's, it'll be rolled out in stages over the coming hours.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 becomes first video game soundtrack to top Billboard 200",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-3432065/",
+   "date": "2026-11-30T09:47:39Z",
+   "summary": "GTA 6 has made Billboard history, becoming the first video game soundtrack to reach No.",
    "label": "Rumour"
   }
  ]
