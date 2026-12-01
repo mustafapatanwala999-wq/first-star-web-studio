@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T18:03:26Z",
+ "generated_at": "2026-12-01T18:41:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Eurogamer",
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Push Square",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar Even Hid Silly Secrets In GTA 6′s Phone Numbers And QR Codes",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/rockstar-even-gta-6s-universe-phone-numbers-and-qr-codes-2001002067",
+   "date": "2026-12-01T18:30:20Z",
+   "summary": "Game of telephone",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
+   "date": "2026-12-01T18:01:30Z",
+   "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could…",
+   "label": "Rumour"
+  },
   {
    "title": "Beer Cans, Freight Trucks, And Cop Blocking: 5 Incredible GTA 6 Heist Strats Players Have Found",
    "source": "Kotaku",
@@ -126,14 +142,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
    "date": "2026-12-01T15:44:34Z",
    "summary": "The dev says it's time to \"figure out the mess I'm in\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Make A GTA 6 Character Naked",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-character-naked/",
-   "date": "2026-12-01T15:37:08Z",
-   "summary": "Find out how to make certain characters in GTA 6 naked, and which characters you can do it to throughout the game.",
    "label": "Rumour"
   },
   {
@@ -361,22 +369,6 @@
    "label": "Rumour"
   },
   {
-   "title": "What The Hell, GTA 6, Why Won’t You Let Me Steal The Giant Balloon?",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/what-the-hell-gta-6-why-wont-you-let-me-steal-the-giant-balloon-2001001945",
-   "date": "2026-11-30T19:00:45Z",
-   "summary": "Deflated",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
-   "date": "2026-11-30T18:30:19Z",
-   "summary": "Rockstar isn't going to make you wait a decade to play new GTA content",
-   "label": "Rumour"
-  },
-  {
    "title": "'We're Very Happy with How It's Looking': Bethesda Full Steam Ahead on Elder Scrolls 6",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
@@ -542,6 +534,14 @@
    "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
    "date": "2026-11-29T13:05:50Z",
    "summary": "I'll be honest: I am a bit of a fidelity hater.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+   "date": "2026-11-29T10:49:23Z",
+   "summary": "\"We made three versions for all item interactions\".",
    "label": "Rumour"
   }
  ]
