@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:52:53Z",
+ "generated_at": "2026-12-01T18:03:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,12 +30,12 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Push Square",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Beer Cans, Freight Trucks, And Cop Blocking: 5 Incredible GTA 6 Heist Strats Players Have Found",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/grand-theft-auto-robbery-heist-strategies-clips-beer-can-cops-2001002134",
+   "date": "2026-12-01T18:00:51Z",
+   "summary": "Crimes are an art form, not a science",
+   "label": "Rumour"
+  },
   {
    "title": "How to complete the GTA 6 Credit Check mission and get the most money",
    "source": "GamesRadar+",
@@ -382,14 +390,6 @@
    "url": "https://www.dexerto.com/gta/man-claiming-to-be-gta-6s-jason-duval-busted-over-crime-spree-including-carjacking-gun-charges-3432270/",
    "date": "2026-11-30T17:53:52Z",
    "summary": "A 21-year-old Virginia man who allegedly claimed to be GTA 6’s Jason Duval has been arrested following a Thanksgiving crime spree.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to do the GTA 6 money glitch using stashes",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
-   "date": "2026-11-30T17:39:38Z",
-   "summary": "Here's how you can use a glitch in GTA 6 to make stashes much more valuable",
    "label": "Rumour"
   },
   {
