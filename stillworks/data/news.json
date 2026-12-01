@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:07:49Z",
+ "generated_at": "2026-12-01T22:18:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/should-you-trust-halifax-in-gta-6/",
+   "date": "2026-12-01T22:17:05Z",
+   "summary": "Should you trust Halifax in GTA for the Dubious Provanance mission?",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Nonlethal Run Confirmed to Be Possible",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-nonlethal-run-confirmed/",
+   "date": "2026-12-01T22:16:23Z",
+   "summary": "GTA 6 has plenty of violent action, but a player just proved you can finish everything completely nonlethal along the way.",
+   "label": "Rumour"
+  },
   {
    "title": "Does Jason Die in GTA 6?",
    "source": "Insider Gaming",
@@ -102,14 +118,6 @@
    "url": "https://kotaku.com/gta-6s-tenebrae-lux-has-a-hilarious-easter-egg-in-its-final-puzzle-2001002068",
    "date": "2026-12-01T21:00:51Z",
    "summary": "Taking the piss",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find the Benefactor Red Queen Dubsta in GTA 6—Blinged Up Vehicle Locations",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-find-the-benefactor-red-queen-dubsta-in-gta-6-blinged-up-vehicle-locations/",
-   "date": "2026-12-01T18:39:50Z",
-   "summary": "The Gold Benefactor Red Queen Dubsta in GTA 6 is one of the game’s most unique solid-gold cars, with a red top that sets it apart from other gold cars.",
    "label": "Rumour"
   },
   {
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
    "date": "2026-11-29T23:16:08Z",
    "summary": "Is it realism or is it hard mode?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-   "date": "2026-11-29T19:46:57Z",
-   "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
    "label": "Rumour"
   }
  ]
