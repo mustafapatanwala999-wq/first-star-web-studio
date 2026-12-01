@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:28:52Z",
+ "generated_at": "2026-12-01T00:39:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Fascinating PS5 Data Reveals Console's Most Played Games",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
+   "date": "2026-12-01T00:30:00Z",
+   "summary": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the…",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Nutria: Where to hunt the giant river rats",
    "source": "PC Gamer",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
    "date": "2026-11-29T23:16:08Z",
    "summary": "Is it realism or is it hard mode?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar made every GTA 6 interaction three times so characters can use either hand",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-made-every-gta-6-interaction-three-times-so-characters-can-use-either-hand-3432050/",
-   "date": "2026-11-29T22:01:40Z",
-   "summary": "The game’s animation director said the work took months, and Lucia even got her own traversal animations.",
    "label": "Rumour"
   }
  ]
