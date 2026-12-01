@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:47:30Z",
+ "generated_at": "2026-12-01T16:58:20Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -134,14 +134,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-convinced-jason-and-lucia-actors-are-dating-in-real-life-3433011/",
    "date": "2026-12-01T14:56:07Z",
    "summary": "GTA 6 fans are convinced that Dylan Rourke and Manni L.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Beat The Cartel Heist in GTA 6—Keeping Nicole Alive, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-cartel-heist-how-keep-nicole-alive/",
-   "date": "2026-12-01T14:44:29Z",
-   "summary": "The Cartel Heist is a hugely important GTA 6 mission that can end badly.",
    "label": "Rumour"
   },
   {
@@ -543,6 +535,14 @@
    "date": "2026-11-30T11:03:00Z",
    "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6, releasing at some point today (November 30th) across Xbox Series…",
    "label": "Confirmed"
+  },
+  {
+   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+   "date": "2026-11-30T09:25:50Z",
+   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.",
+   "label": "Rumour"
   }
  ]
 }
