@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-01T14:54:29Z",
+ "generated_at": "2026-12-01T16:26:19Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 32
+   "kept": 31
   },
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Polygon",
@@ -30,17 +30,17 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 13
+   "kept": 10
   },
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Pure Xbox",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -65,6 +65,70 @@
  ],
  "items": [
   {
+   "title": "GTA 6 PC port hits a snag after dev admits they've \"burned\" their company's weekly AI limit",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
+   "date": "2026-12-01T15:44:34Z",
+   "summary": "The dev says it's time to \"figure out the mess I'm in\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "How To Make A GTA 6 Character Naked",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-character-naked/",
+   "date": "2026-12-01T15:37:08Z",
+   "summary": "Find out how to make certain characters in GTA 6 naked, and which characters you can do it to throughout the game.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to get a Truffade Thrax in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-truffade-thrax-location-register-how-to-get/",
+   "date": "2026-12-01T15:36:42Z",
+   "summary": "The Truffade Thrax is an extremely rare car in GTA 6, but it's also needed for Randy's wishlist.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
+   "date": "2026-12-01T15:29:24Z",
+   "summary": "Somehow, Grand Theft Auto 6 's first-person glitch has returned, and it's a little easier to activate.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to steal the Grotti Itali RSX in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+   "date": "2026-12-01T15:19:04Z",
+   "summary": "Snatch this fancy vehicle for Randy's list.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+   "date": "2026-12-01T15:18:20Z",
+   "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find and Complete Slator Towing Inc Illegal Operation in GTA 6–All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-slator-towing-inc-all-key-valuables/",
+   "date": "2026-12-01T15:00:35Z",
+   "summary": "Here’s a guide to finding the Slator Towing Inc.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 players convinced Jason and Lucia actors are dating in real life",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-convinced-jason-and-lucia-actors-are-dating-in-real-life-3433011/",
+   "date": "2026-12-01T14:56:07Z",
+   "summary": "GTA 6 fans are convinced that Dylan Rourke and Manni L.",
+   "label": "Rumour"
+  },
+  {
    "title": "How To Beat The Cartel Heist in GTA 6—Keeping Nicole Alive, Explained",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/gta-6-cartel-heist-how-keep-nicole-alive/",
@@ -78,14 +142,6 @@
    "url": "https://insider-gaming.com/gta-6-nudist-locations/",
    "date": "2026-12-01T14:41:57Z",
    "summary": "There's literally no limit to what you can find in GTA 6, which is why we're not shocked at the number of nudist locations and spots.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete La Perle Trap House Illegal Operation in GTA 6–All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-la-perle-trap-house-all-key-valuables/",
-   "date": "2026-12-01T14:36:35Z",
-   "summary": "Here’s a guide to finding the La Perle Trap House illegal operation in GTA 6 and grabbing all its key valuables.",
    "label": "Rumour"
   },
   {
@@ -142,14 +198,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/",
    "date": "2026-12-01T12:35:32Z",
    "summary": "How to boost every stat in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "Anime Delivery Sims Are Taking Over Gaming After GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/cozy-games-week-delivery-sims-rising-popularity/",
-   "date": "2026-12-01T12:00:18Z",
-   "summary": "Delivery sims make fetch quests fun. They're a rising trend in cozy gaming as players flock to the relaxing rhythm of making deliveries.",
    "label": "Rumour"
   },
   {
@@ -393,27 +441,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Which car should you pick in the GTA 6 mission, \"Company Cars\"?",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-company-cars/",
-   "date": "2026-11-30T16:37:31Z",
-   "summary": "Rob gives you the choice of 5 cars in the GTA 6 mission \"Company Cars\"",
-   "label": "Rumour"
-  },
-  {
    "title": "Forget Crime, I Just Spent Hours Lost In The Swamp Pursuing GTA 6′s Wacky Conspiracy Theories",
    "source": "Kotaku",
    "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
    "date": "2026-11-30T16:30:28Z",
    "summary": "Skunk Ape is real and I'm gonna catch him",
-   "label": "Rumour"
-  },
-  {
-   "title": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
-   "date": "2026-11-30T15:45:30Z",
-   "summary": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
    "label": "Rumour"
   },
   {
@@ -510,38 +542,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
    "date": "2026-11-30T11:11:29Z",
    "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Red Dead Redemption 2 PC hits highest player count ever as fans wait for GTA 6 port",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/",
-   "date": "2026-11-30T11:10:17Z",
-   "summary": "Red Dead Redemption 2 has reached its highest player count on Steam as PC players patiently wait for a GTA 6 port.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
-   "date": "2026-11-30T11:03:00Z",
-   "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6, releasing at some point today (November 30th) across Xbox Series…",
-   "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
-   "date": "2026-11-30T10:35:00Z",
-   "summary": "000 patch notes revealed. 178GB patch. Just like last week's, it'll be rolled out in stages over the coming hours.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 becomes first video game soundtrack to top Billboard 200",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-3432065/",
-   "date": "2026-11-30T09:47:39Z",
-   "summary": "GTA 6 has made Billboard history, becoming the first video game soundtrack to reach No.",
    "label": "Rumour"
   }
  ]
