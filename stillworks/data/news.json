@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:39:16Z",
+ "generated_at": "2026-12-01T00:49:39Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Polygon",
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "How to get the Buckingham Jubilee in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
+   "date": "2026-12-01T00:43:30Z",
+   "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 This Is a Free Call From… walkthrough: How to pick up Shayna",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna/",
+   "date": "2026-12-01T00:42:22Z",
+   "summary": "Pick up Shayna in this missable mission",
+   "label": "Rumour"
+  },
   {
    "title": "Fascinating PS5 Data Reveals Console's Most Played Games",
    "source": "Push Square",
@@ -526,22 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-3432065/",
    "date": "2026-11-30T09:47:39Z",
    "summary": "GTA 6 has made Billboard history, becoming the first video game soundtrack to reach No.",
-   "label": "Rumour"
-  },
-  {
-   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-   "date": "2026-11-30T09:25:50Z",
-   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-   "date": "2026-11-29T23:16:08Z",
-   "summary": "Is it realism or is it hard mode?",
    "label": "Rumour"
   }
  ]
