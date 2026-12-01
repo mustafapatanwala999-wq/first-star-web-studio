@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:18:29Z",
+ "generated_at": "2026-12-01T00:28:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Polygon",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Nutria: Where to hunt the giant river rats",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/",
+   "date": "2026-12-01T00:25:21Z",
+   "summary": "How to track down the elusive nutria in Bret's Target Deck #3.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Heavy Lifting walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-heavy-lifting-walkthrough/",
+   "date": "2026-12-01T00:21:38Z",
+   "summary": "Chapter 4's Heavy Lifting kicks off Lucia's gym rat storyline",
+   "label": "Rumour"
+  },
   {
    "title": "How to Glitch Into Mandy’s House in GTA 6",
    "source": "Insider Gaming",
@@ -489,14 +505,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
-   "date": "2026-11-30T10:56:49Z",
-   "summary": "Find out how to unlock the Evergreen Cabin and collect the Tallaloko Knife and $67,200 jewellery reward",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/rockstar-made-every-gta-6-interaction-three-times-so-characters-can-use-either-hand-3432050/",
    "date": "2026-11-29T22:01:40Z",
    "summary": "The game’s animation director said the work took months, and Lucia even got her own traversal animations.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-   "date": "2026-11-29T19:46:57Z",
-   "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
    "label": "Rumour"
   }
  ]
