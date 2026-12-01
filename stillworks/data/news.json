@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:10:50Z",
+ "generated_at": "2026-12-01T23:21:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -49,8 +49,8 @@
   },
   {
    "name": "Insider Gaming",
-   "ok": true,
-   "kept": 4
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -65,35 +65,11 @@
  ],
  "items": [
   {
-   "title": "Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/should-you-trust-halifax-in-gta-6/",
-   "date": "2026-12-01T22:17:05Z",
-   "summary": "Should you trust Halifax in GTA for the Dubious Provanance mission?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Nonlethal Run Confirmed to Be Possible",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-nonlethal-run-confirmed/",
-   "date": "2026-12-01T22:16:23Z",
-   "summary": "GTA 6 has plenty of violent action, but a player just proved you can finish everything completely nonlethal along the way.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Does Jason Die in GTA 6?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/does-jason-die-in-gta-6/",
-   "date": "2026-12-01T21:39:10Z",
-   "summary": "Does Jason die in GTA 6? If so, how? The post Does Jason Die in GTA 6?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Does Lucia Die in GTA 6?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/does-lucia-die-in-gta-6/",
-   "date": "2026-12-01T21:29:24Z",
-   "summary": "Does Lucia die in GTA 6? If so, how? The post Does Lucia Die in GTA 6?",
+   "title": "How To See GTA 6′s Hottest Sex Scenes",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/how-to-see-gta-6s-hottest-sex-scenes-2001002237",
+   "date": "2026-12-01T23:15:51Z",
+   "summary": "I guess you could also go on YouTube or Reddit, but where's the fun in that?",
    "label": "Rumour"
   },
   {
@@ -246,14 +222,6 @@
    "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
    "date": "2026-12-01T13:30:00Z",
    "summary": "Comparisons to GTA's speedy PS2-era development.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Worry Not GTA 6 First-Person Fans, People Have Immediately Found A New Glitch",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056",
-   "date": "2026-12-01T13:01:55Z",
-   "summary": "Despite the recent patch, you can still force Grand Theft Auto VI into looking through the characters' eyes",
    "label": "Rumour"
   },
   {
@@ -542,6 +510,38 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
    "date": "2026-11-29T23:16:08Z",
    "summary": "Is it realism or is it hard mode?",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+   "date": "2026-11-29T19:46:57Z",
+   "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
+   "date": "2026-11-29T14:00:00Z",
+   "summary": "Quality-of-life features to make your experience better!",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+   "date": "2026-11-29T13:05:50Z",
+   "summary": "I'll be honest: I am a bit of a fidelity hater.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+   "date": "2026-11-29T10:49:23Z",
+   "summary": "\"We made three versions for all item interactions\".",
    "label": "Rumour"
   }
  ]
