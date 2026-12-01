@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:47:05Z",
+ "generated_at": "2026-12-01T21:57:27Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "name": "r/GTA6",
@@ -401,14 +401,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Lucia haters are just \"guys that don't like women\" and \"idiots,\" says GTA 5 Michael actor",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-haters-are-just-guys-that-dont-like-women-and-idiots-says-gta-5-michael-actor-what-is-woke/",
-   "date": "2026-11-30T19:40:49Z",
-   "summary": "\"That girl is so badass. She's more badass than you could ever dream of being\"",
-   "label": "Rumour"
-  },
-  {
    "title": "'We're Very Happy with How It's Looking': Bethesda Full Steam Ahead on Elder Scrolls 6",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
@@ -542,6 +534,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
    "date": "2026-11-29T23:16:08Z",
    "summary": "Is it realism or is it hard mode?",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+   "date": "2026-11-29T19:46:57Z",
+   "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
    "label": "Rumour"
   }
  ]
