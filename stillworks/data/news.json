@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:26:19Z",
+ "generated_at": "2026-12-01T16:36:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,12 +30,12 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Push Square",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All GTA 6 Lucia Naked Glitches, Sex Guides & Romance Options",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-lucia-naked-glitches-sex/",
+   "date": "2026-12-01T16:31:51Z",
+   "summary": "We've put together a complete hub for the naked variety of GTA 6 content, from naked Lucia glitches to how to have sex and much more.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 PC port hits a snag after dev admits they've \"burned\" their company's weekly AI limit",
    "source": "GamesRadar+",
@@ -134,14 +142,6 @@
    "url": "https://insider-gaming.com/gta-6-cartel-heist-how-keep-nicole-alive/",
    "date": "2026-12-01T14:44:29Z",
    "summary": "The Cartel Heist is a hugely important GTA 6 mission that can end badly.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Nudist Locations & Resorts in GTA 6—Every Map Location & Where to Find Them",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-nudist-locations/",
-   "date": "2026-12-01T14:41:57Z",
-   "summary": "There's literally no limit to what you can find in GTA 6, which is why we're not shocked at the number of nudist locations and spots.",
    "label": "Rumour"
   },
   {
@@ -433,22 +433,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to find every Kitty Litter Lab in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-kitty-litter-labs/",
-   "date": "2026-11-30T16:39:47Z",
-   "summary": "Here are the locations for all 20 Kitty Litter labs in GTA 6 for Tyrone",
-   "label": "Rumour"
-  },
-  {
-   "title": "Forget Crime, I Just Spent Hours Lost In The Swamp Pursuing GTA 6′s Wacky Conspiracy Theories",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
-   "date": "2026-11-30T16:30:28Z",
-   "summary": "Skunk Ape is real and I'm gonna catch him",
-   "label": "Rumour"
-  },
-  {
    "title": "Asmongold responds after GTA 6 players find him on wanted poster",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
@@ -543,6 +527,22 @@
    "date": "2026-11-30T11:11:29Z",
    "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2.",
    "label": "Rumour"
+  },
+  {
+   "title": "Red Dead Redemption 2 PC hits highest player count ever as fans wait for GTA 6 port",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/",
+   "date": "2026-11-30T11:10:17Z",
+   "summary": "Red Dead Redemption 2 has reached its highest player count on Steam as PC players patiently wait for a GTA 6 port.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
+   "date": "2026-11-30T11:03:00Z",
+   "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6, releasing at some point today (November 30th) across Xbox Series…",
+   "label": "Confirmed"
   }
  ]
 }
