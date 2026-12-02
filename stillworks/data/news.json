@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:58:16Z",
+ "generated_at": "2026-12-02T09:08:37Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -166,14 +166,6 @@
    "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
    "date": "2026-12-01T21:21:23Z",
    "summary": "Foxhound’s developer lost access to Claude at work and is now setting up a backup for the GTA 6 fan port’s Discord after Take-Two targeted related projects.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Player Has Already Finished the World's First Nonlethal Run",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
-   "date": "2026-12-01T21:11:39Z",
-   "summary": "Grand Theft Auto 6 features ways to approach combat nonlethally, and one player just completed the game without fatally wounding anyone.",
    "label": "Rumour"
   },
   {
@@ -542,6 +534,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/",
    "date": "2026-11-30T13:42:55Z",
    "summary": "Push for the deal to be concluded or bide your time.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Plumber tells Rockstar to hire him to fix GTA 6’s plumbing",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/plumber-tells-rockstar-to-hire-him-to-fix-gta-6s-plumbing-3432155/",
+   "date": "2026-11-30T12:51:00Z",
+   "summary": "A plumber has called in on the pipework seen in GTA 6, with the expert calling for Rockstar to hire him to help them fix their problematic plumbing.",
    "label": "Rumour"
   }
  ]
