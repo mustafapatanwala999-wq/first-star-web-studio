@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:55:10Z",
+ "generated_at": "2026-12-02T16:07:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,12 +10,12 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 31
+   "kept": 29
   },
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Polygon",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Pure Xbox",
@@ -65,11 +65,27 @@
  ],
  "items": [
   {
+   "title": "'No Disc, No Buy': GTA 6's Code-in-Box Is Already USA's Biggest Physical Release of 2026",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026",
+   "date": "2026-12-02T16:00:00Z",
+   "summary": "In fact, it's the biggest since Tears of the Kingdom.",
+   "label": "Rumour"
+  },
+  {
    "title": "How to open bank vaults in GTA 6 and make a big score",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
    "date": "2026-12-02T15:48:49Z",
    "summary": "Vaults in Banks can't be opened in GTA 6 until Yasmani gives you key information",
+   "label": "Rumour"
+  },
+  {
+   "title": "Police say robbery calls fell 50% after GTA 6 launch",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/",
+   "date": "2026-12-02T15:47:40Z",
+   "summary": "A police department in the United States has seen a drop in crime-related calls following the release of GTA 6.",
    "label": "Rumour"
   },
   {
@@ -513,14 +529,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 players demand first-person mode after Rockstar patches out glitch to access it",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/",
-   "date": "2026-11-30T14:27:51Z",
-   "summary": "The change hasn’t gone down well with some players, who have questioned why Rockstar felt the need to remove the glitch.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
    "date": "2026-11-30T13:55:00Z",
    "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you help Mattia or not in GTA 6?",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
-   "date": "2026-11-30T13:51:48Z",
-   "summary": "Forgive and forget or hold a grudge.",
    "label": "Rumour"
   }
  ]
