@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:53:04Z",
+ "generated_at": "2026-12-02T11:03:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 31
+   "kept": 30
   },
   {
    "name": "PC Gamer",
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Push Square",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Downgrade Conspirators Were, Shockingly, Talking Complete Bollocks",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593",
+   "date": "2026-12-02T11:00:56Z",
+   "summary": "The heroes at Digital Foundry have proven the Rockstar game's graphics were unchanged by the patch",
+   "label": "Rumour"
+  },
   {
    "title": "There are two secret radio stations in GTA 6, and this is how to unlock them",
    "source": "GamesRadar+",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
    "date": "2026-11-30T13:55:00Z",
    "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you help Mattia or not in GTA 6?",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
-   "date": "2026-11-30T13:51:48Z",
-   "summary": "Forgive and forget or hold a grudge.",
    "label": "Rumour"
   }
  ]
