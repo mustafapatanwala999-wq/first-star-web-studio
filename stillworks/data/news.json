@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:13:40Z",
+ "generated_at": "2026-12-02T19:24:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -134,14 +134,6 @@
    "url": "https://insider-gaming.com/gta-6-nude-sex-scenes/",
    "date": "2026-12-02T17:23:58Z",
    "summary": "GTA 6 has an assortment of nude scenes and interactions, and we've put together a hub of all the videos you were going to find anyway.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is For Sims and Stardew Fans Too",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-cozy-game/",
-   "date": "2026-12-02T17:13:33Z",
-   "summary": "With a bit of effort, GTA 6 turns into a cozy life sim experience",
    "label": "Rumour"
   },
   {
@@ -542,6 +534,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
    "date": "2026-11-30T23:10:15Z",
    "summary": "GTA 6 is breaking records everywhere.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+   "date": "2026-11-30T22:17:01Z",
+   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
    "label": "Rumour"
   }
  ]
