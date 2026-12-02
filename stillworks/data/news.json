@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:07:51Z",
+ "generated_at": "2026-12-02T16:20:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Polygon",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find the Calder Ambergris Torlan Gold Boat in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-the-calder-ambergris-torlan-gold-boat-in-gta-6/",
+   "date": "2026-12-02T16:05:35Z",
+   "summary": "A quick guide on how to find the Calder Ambergris Torlan Gold Boat in GTA 6 for the Blinged Up challenge.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
+   "date": "2026-12-02T16:02:57Z",
+   "summary": "Grand Theft Auto 6 has been out for almost two weeks, and it's selling like hotcakes.",
+   "label": "Rumour"
+  },
   {
    "title": "'No Disc, No Buy': GTA 6's Code-in-Box Is Already USA's Biggest Physical Release of 2026",
    "source": "Push Square",
@@ -126,14 +142,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
    "date": "2026-12-02T14:30:00Z",
    "summary": "Thanksgiving referenced in new radio ads.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find Scuba Gear After Chapter 1 in GTA 6—Key Lento & Vice City Locations",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-scuba-gear-location/",
-   "date": "2026-12-02T14:19:49Z",
-   "summary": "Here's a guide with multiple locations you can visit to find scuba gear after Chapter 1 in GTA 6 to go on your deep sea dives.",
    "label": "Rumour"
   },
   {
@@ -534,14 +542,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
    "date": "2026-11-30T14:16:53Z",
    "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
-   "date": "2026-11-30T13:55:00Z",
-   "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November.",
    "label": "Rumour"
   }
  ]
