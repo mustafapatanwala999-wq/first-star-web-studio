@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:32:13Z",
+ "generated_at": "2026-12-02T10:42:39Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "There are two secret radio stations in GTA 6, and this is how to unlock them",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+   "date": "2026-12-02T10:38:39Z",
+   "summary": "Where to discover the two unique playlists in GTA 6 – The Sniper of La Perle and The Vault Radio",
+   "label": "Rumour"
+  },
   {
    "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
    "source": "Eurogamer",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
    "date": "2026-11-30T13:51:48Z",
    "summary": "Forgive and forget or hold a grudge.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you call Valentina or wait in GTA 6?",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/",
-   "date": "2026-11-30T13:42:55Z",
-   "summary": "Push for the deal to be concluded or bide your time.",
    "label": "Rumour"
   }
  ]
