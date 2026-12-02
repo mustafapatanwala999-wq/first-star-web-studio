@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:24:26Z",
+ "generated_at": "2026-12-02T19:35:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Push Square",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685",
+   "date": "2026-12-02T19:30:38Z",
+   "summary": "No, you can't turn off vignetting",
+   "label": "Rumour"
+  },
   {
    "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
    "source": "Polygon",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
    "date": "2026-11-30T23:10:15Z",
    "summary": "GTA 6 is breaking records everywhere.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
-   "date": "2026-11-30T22:17:01Z",
-   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
    "label": "Rumour"
   }
  ]
