@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:35:24Z",
+ "generated_at": "2026-12-02T11:45:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 30
+   "kept": 31
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+   "date": "2026-12-02T11:38:30Z",
+   "summary": "Something unusual is happening in Grand Theft Auto 6.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Who to let into the club in GTA 6 Headliners mission",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-who-to-let-in-headliners/",
+   "date": "2026-12-02T11:31:05Z",
+   "summary": "You have to balance money versus influence when deciding who to let into VYB as the bouncer",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Downgrade Conspirators Were, Shockingly, Talking Complete Bollocks",
    "source": "Kotaku",
@@ -377,14 +393,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 map \"built for the long term\" with areas that \"give us options in the future,\" Rockstar teases",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-map-is-built-for-the-long-term-with-areas-that-give-us-options-in-the-future-rockstar-teases/",
-   "date": "2026-12-01T11:01:29Z",
-   "summary": "Could content updates be on the way?",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
    "date": "2026-11-30T13:55:00Z",
    "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you help Mattia or not in GTA 6?",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
-   "date": "2026-11-30T13:51:48Z",
-   "summary": "Forgive and forget or hold a grudge.",
    "label": "Rumour"
   }
  ]
