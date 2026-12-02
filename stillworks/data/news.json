@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:53:04Z",
+ "generated_at": "2026-12-02T23:03:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Push Square",
@@ -417,14 +417,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How To See GTA 6′s Hottest Sex Scenes",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/how-to-see-gta-6s-hottest-sex-scenes-2001002237",
-   "date": "2026-12-01T23:15:51Z",
-   "summary": "I guess you could also go on YouTube or Reddit, but where's the fun in that?",
-   "label": "Rumour"
-  },
-  {
    "title": "Unofficial GTA 6 PC port braces for legal takedown after dev maxes out their company’s Claude subscription",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
@@ -542,6 +534,14 @@
    "url": "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts",
    "date": "2026-12-01T01:00:00Z",
    "summary": "\"I hear there are some good tunes\". Carly Rae Jepsen’s underrated ‘ Run Away with Me ’ is back in the charts over a decade after it first released, and it’s…",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to get the Buckingham Jubilee in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
+   "date": "2026-12-01T00:43:30Z",
+   "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
    "label": "Rumour"
   }
  ]
