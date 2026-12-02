@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:22:09Z",
+ "generated_at": "2026-12-02T22:32:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 actor under Rockstar NDA records the moment he finally gets to tell his son he's in the game",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-actor-under-rockstar-nda-records-the-moment-he-finally-gets-to-tell-his-son-hes-in-the-game-ive-been-waiting-5-years-to-tell-him/",
+   "date": "2026-12-02T22:21:34Z",
+   "summary": "Wholesome stuff, indeed",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find Arthur Morgan’s Hat in GTA 6",
    "source": "Insider Gaming",
@@ -366,14 +374,6 @@
    "url": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593",
    "date": "2026-12-02T11:00:56Z",
    "summary": "The heroes at Digital Foundry have proven the Rockstar game's graphics were unchanged by the patch",
-   "label": "Rumour"
-  },
-  {
-   "title": "There are two secret radio stations in GTA 6, and this is how to unlock them",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
-   "date": "2026-12-02T10:38:39Z",
-   "summary": "Where to discover the two unique playlists in GTA 6 – The Sniper of La Perle and The Vault Radio",
    "label": "Rumour"
   },
   {
