@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:26:53Z",
+ "generated_at": "2026-12-02T17:37:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Push Square",
@@ -45,12 +45,12 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Xbox Is Launching Two First-Party Expansions This Week (December 1-2)",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/xbox-is-launching-two-first-party-expansions-this-week-december-1-2",
+   "date": "2026-12-02T17:30:00Z",
+   "summary": "Update: The time has arrived! December is often a very quiet month for new game releases, and that's particularly going to be the case in 2026 due to GTA 6 's…",
+   "label": "Rumour"
+  },
+  {
+   "title": "How To Escape the Chimp Enclosure in GTA 6—Bring Out The Chimp, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-escape-chimp-enclosure-gta-6/",
+   "date": "2026-12-02T17:27:09Z",
+   "summary": "If you've ventured into the chimp enclosure in GTA 6's Bring out the Chimp, you might have found yourself trapped...",
+   "label": "Rumour"
+  },
   {
    "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
    "source": "Insider Gaming",
@@ -353,14 +369,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Rockstar Even Hid Silly Secrets In GTA 6′s Phone Numbers And QR Codes",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/rockstar-even-gta-6s-universe-phone-numbers-and-qr-codes-2001002067",
-   "date": "2026-12-01T18:30:20Z",
-   "summary": "Game of telephone",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
@@ -534,14 +542,6 @@
    "url": "https://www.gamespot.com/articles/gta-6s-perfect-first-heist-is-burdened-by-one-imperfect-minigame/",
    "date": "2026-11-30T20:20:31Z",
    "summary": "Chapter 3 of Grand Theft Auto 6 ends with a banger of a mission, one that has Jason and Lucia participate in an elaborately planned bank robbery.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Man claiming to be GTA 6’s Jason Duval busted over crime spree including carjacking & gun charges",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/man-claiming-to-be-gta-6s-jason-duval-busted-over-crime-spree-including-carjacking-gun-charges-3432270/",
-   "date": "2026-11-30T17:53:52Z",
-   "summary": "A 21-year-old Virginia man who allegedly claimed to be GTA 6’s Jason Duval has been arrested following a Thanksgiving crime spree.",
    "label": "Rumour"
   }
  ]
