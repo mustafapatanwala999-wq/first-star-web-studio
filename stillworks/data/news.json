@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:40:48Z",
+ "generated_at": "2026-12-02T21:51:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Push Square",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728",
+   "date": "2026-12-02T21:45:33Z",
+   "summary": "'Many saw this as a choice between union recognition and individual bonuses'",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Music Reportedly Cost Between $11 and $16 Million",
    "source": "Insider Gaming",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
    "date": "2026-12-01T00:43:30Z",
    "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Fascinating PS5 Data Reveals Console's Most Played Games",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
-   "date": "2026-12-01T00:30:00Z",
-   "summary": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the…",
    "label": "Rumour"
   }
  ]
