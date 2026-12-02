@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:21:49Z",
+ "generated_at": "2026-12-02T10:32:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 30
+   "kept": 31
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+   "date": "2026-12-02T10:29:50Z",
+   "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year…",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 fans convinced parts of map were cut “super late” before release",
    "source": "Dexerto",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/",
    "date": "2026-11-30T13:42:55Z",
    "summary": "Push for the deal to be concluded or bide your time.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
-   "date": "2026-11-30T12:07:47Z",
-   "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades.",
    "label": "Rumour"
   }
  ]
