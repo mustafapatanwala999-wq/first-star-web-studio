@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:54:33Z",
+ "generated_at": "2026-12-02T17:05:24Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Insider Gaming",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/gta-6-is-influencing-loads-of-games-to-climb-the-xbox-charts-right-now",
+   "date": "2026-12-02T17:00:00Z",
+   "summary": "There's been a big spike in GTA and Red Dead interest.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
    "source": "VGC",
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/man-claiming-to-be-gta-6s-jason-duval-busted-over-crime-spree-including-carjacking-gun-charges-3432270/",
    "date": "2026-11-30T17:53:52Z",
    "summary": "A 21-year-old Virginia man who allegedly claimed to be GTA 6’s Jason Duval has been arrested following a Thanksgiving crime spree.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Asmongold responds after GTA 6 players find him on wanted poster",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
-   "date": "2026-11-30T15:32:04Z",
-   "summary": "Asmongold has responded after GTA 6 players discovered a wanted poster featuring a drawing that bears a striking resemblance to the Twitch streamer.",
    "label": "Rumour"
   }
  ]
