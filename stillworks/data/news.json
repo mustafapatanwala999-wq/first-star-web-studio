@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:20:52Z",
+ "generated_at": "2026-12-02T16:33:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find the Ubermacht Booty FCR 1000 Gold Motorcycle in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-the-ubermacht-booty-fcr-1000-gold-motorcycle-in-gta/",
+   "date": "2026-12-02T16:21:05Z",
+   "summary": "A quick guide on how to find the Ubermacht Booty FCR 1000 Gold Motorcycle in GTA 6 for the Blinged Up challenge.",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find the Calder Ambergris Torlan Gold Boat in GTA 6—Blinged Up Vehicle Locations",
    "source": "Insider Gaming",
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
    "date": "2026-11-30T15:32:04Z",
    "summary": "Asmongold has responded after GTA 6 players discovered a wanted poster featuring a drawing that bears a striking resemblance to the Twitch streamer.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
-   "date": "2026-11-30T14:16:53Z",
-   "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues.",
    "label": "Rumour"
   }
  ]
