@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:18:00Z",
+ "generated_at": "2026-12-02T20:28:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+   "date": "2026-12-02T20:26:20Z",
+   "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
+   "label": "Rumour"
+  },
   {
    "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
    "source": "Kotaku",
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/",
    "date": "2026-12-01T00:25:21Z",
    "summary": "How to track down the elusive nutria in Bret's Target Deck #3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
-   "date": "2026-11-30T23:10:15Z",
-   "summary": "GTA 6 is breaking records everywhere.",
    "label": "Rumour"
   }
  ]
