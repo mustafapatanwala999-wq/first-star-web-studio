@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:44:36Z",
+ "generated_at": "2026-12-02T23:54:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -70,6 +70,14 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/you-can-play-gta-6-at-60fps-on-console-but-theres-no-way-id-put-up-with-these-compromises-to-make-it-happen/",
    "date": "2026-12-02T23:36:02Z",
    "summary": "Veyra-NRVideo is cool, but there are too many issues to make it worthwhile",
+   "label": "Rumour"
+  },
+  {
+   "title": "PETA Protests Real-Life GTA 6 Restaurant Using GTA’s In-Game Activist Group",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/",
+   "date": "2026-12-02T23:22:04Z",
+   "summary": "To promote GTA 6, Rockstar Games and Miami's Skinny Louie restaurant have launched an official pop-up burger joint using the same name and imagery as the…",
    "label": "Rumour"
   },
   {
@@ -534,14 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
    "date": "2026-12-01T00:43:30Z",
    "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Fascinating PS5 Data Reveals Console's Most Played Games",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
-   "date": "2026-12-01T00:30:00Z",
-   "summary": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the…",
    "label": "Rumour"
   }
  ]
