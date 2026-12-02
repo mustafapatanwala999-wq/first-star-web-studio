@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:19:59Z",
+ "generated_at": "2026-12-02T18:30:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Guide: GTA 6: How to Get Ultimate Edition Items & Pre-Order Bonuses",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/guides/gta-6-how-to-get-ultimate-edition-items-and-pre-order-bonuses",
+   "date": "2026-12-02T18:25:00Z",
+   "summary": "The $100 questions. GTA 6's Ultimate Edition features a collection of different items and pre-order bonuses, including vehicles, weapons, and cosmetics.",
+   "label": "Rumour"
+  },
   {
    "title": "Clothing store locations and options in GTA 6",
    "source": "Polygon",
@@ -534,14 +542,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
    "date": "2026-12-01T00:30:00Z",
    "summary": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Nutria: Where to hunt the giant river rats",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/",
-   "date": "2026-12-01T00:25:21Z",
-   "summary": "How to track down the elusive nutria in Bret's Target Deck #3.",
    "label": "Rumour"
   }
  ]
