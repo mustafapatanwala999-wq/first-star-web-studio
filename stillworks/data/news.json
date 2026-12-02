@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:51:09Z",
+ "generated_at": "2026-12-02T22:01:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/",
+   "date": "2026-12-02T21:53:55Z",
+   "summary": "Several factors built to the landslide vote against union recognition",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
    "source": "Kotaku",
@@ -383,14 +391,6 @@
    "date": "2026-12-02T01:00:00Z",
    "summary": "Eyeballing it. If you're the type to spend a bit too much time reading about video games online — like me!",
    "label": "Rumour"
-  },
-  {
-   "title": "Rockstar says GTA 6 feels \"almost infinite\" but \"each individual encounter still feels hand-crafted\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-says-gta-6-can-feel-almost-infinite-but-each-individual-encounter-still-feels-hand-crafted-and-with-a-human-behind-it/",
-   "date": "2026-12-02T00:28:02Z",
-   "summary": "\"If players can let go and submit to becoming immersed in the world of Leonida, and just follow their nose as they play, they will feel the Leonida I have felt\"",
-   "label": "Confirmed"
   },
   {
    "title": "GTA 6 Legendary Animals: How to find the unique buck",
