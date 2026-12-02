@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T00:13:13Z",
+ "generated_at": "2026-12-02T00:23:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 12
+   "kept": 14
   },
   {
    "name": "Polygon",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Legendary Animals: How to find the unique buck",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+   "date": "2026-12-02T00:19:07Z",
+   "summary": "Where to find the first Snapmatic animal for Bret Vogel's hunting missions.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Legendary Animals: How to find the unique black bear",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+   "date": "2026-12-02T00:14:18Z",
+   "summary": "Where to find the second Snapmatic animal for Bret Vogel's hunting missions.",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find the Christmas House in GTA 6",
    "source": "Insider Gaming",
@@ -527,22 +543,6 @@
    "date": "2026-11-30T11:17:20Z",
    "summary": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S.",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
-   "date": "2026-11-30T11:11:29Z",
-   "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
-   "date": "2026-11-30T11:03:00Z",
-   "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6, releasing at some point today (November 30th) across Xbox Series…",
-   "label": "Confirmed"
   }
  ]
 }
