@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:33:22Z",
+ "generated_at": "2026-12-02T16:43:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,30 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
+   "date": "2026-12-02T16:42:53Z",
+   "summary": "What is the Fresh Evidence Puzzle Solution?",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to find all of Wyman's cars in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/",
+   "date": "2026-12-02T16:41:30Z",
+   "summary": "Get into some classic car restoration and help repair a few of Wyman's cars in GTA 6 Ultimate Edition",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 didn't need a disc to be the best-selling physical game of the year",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/",
+   "date": "2026-12-02T16:33:17Z",
+   "summary": "\"Enough people are buying them so we're going to see more and more,\" analyst Mat Piscatella says",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find the Ubermacht Booty FCR 1000 Gold Motorcycle in GTA 6—Blinged Up Vehicle Locations",
    "source": "Insider Gaming",
@@ -257,14 +281,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Satanic Ritual guide: Where to find the Capri pentagram and how to defeat the demon",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
-   "date": "2026-12-02T09:57:39Z",
-   "summary": "The Pentagram in Capri can trigger a hidden event in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
@@ -345,14 +361,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to complete the GTA 6 Credit Check mission and get the most money",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-credit-check/",
-   "date": "2026-12-01T17:21:43Z",
-   "summary": "To get the most money possible in the Credit Check mission, you need to hit all three safes in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
@@ -366,14 +374,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/",
    "date": "2026-12-01T17:08:42Z",
    "summary": "Unrealistic videogame—it'd take me at least 20 hours, and I still probably wouldn't finish.",
-   "label": "Rumour"
-  },
-  {
-   "title": "I got 4 Wanted stars in GTA 6 for doing nothing at all, and I guess choking out two cops didn't help",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/i-got-4-wanted-stars-in-gta-6-for-doing-nothing-at-all-and-i-guess-choking-out-two-cops-didnt-help/",
-   "date": "2026-12-01T17:00:00Z",
-   "summary": "Running for nothing",
    "label": "Rumour"
   },
   {
