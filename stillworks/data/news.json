@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T11:45:46Z",
+ "generated_at": "2026-12-02T15:55:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Eurogamer",
@@ -15,22 +15,22 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Pure Xbox",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 7
+   "kept": 1
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 14
+   "kept": 11
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,118 @@
   }
  ],
  "items": [
+  {
+   "title": "How to open bank vaults in GTA 6 and make a big score",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
+   "date": "2026-12-02T15:48:49Z",
+   "summary": "Vaults in Banks can't be opened in GTA 6 until Yasmani gives you key information",
+   "label": "Rumour"
+  },
+  {
+   "title": "All north Vice City standout vehicles in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
+   "date": "2026-12-02T15:33:26Z",
+   "summary": "Standout vehicles are one of one cars in GTA 6, and there are a lot of them.",
+   "label": "Rumour"
+  },
+  {
+   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
+   "date": "2026-12-02T15:00:00Z",
+   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to find the 1010 Murals in GTA 6 to unlock a unique Grotti Cheetah and free garage",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
+   "date": "2026-12-02T14:41:11Z",
+   "summary": "A Snapmatic post challenges you to find five GTA 6 1010 Murals, with a Ferrari Testarossa-esque car and garage as the prize",
+   "label": "Rumour"
+  },
+  {
+   "title": "Full list of Randy's cars in GTA 6 and their locations",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/",
+   "date": "2026-12-02T14:36:29Z",
+   "summary": "With 16 cars to collect for Randy, and very few marked locations to help you out, I can help you find them all",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
+   "date": "2026-12-02T14:30:00Z",
+   "summary": "Thanksgiving referenced in new radio ads.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find Scuba Gear After Chapter 1 in GTA 6—Key Lento & Vice City Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-scuba-gear-location/",
+   "date": "2026-12-02T14:19:49Z",
+   "summary": "Here's a guide with multiple locations you can visit to find scuba gear after Chapter 1 in GTA 6 to go on your deep sea dives.",
+   "label": "Rumour"
+  },
+  {
+   "title": "After 15 hours in GTA 6, I’m falling in love with a series I've avoided my whole life",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-15-hours-in-gta-6-im-falling-in-love-with-a-series-ive-avoided-my-whole-life/",
+   "date": "2026-12-02T14:00:00Z",
+   "summary": "How my very first GTA game turned me into a reformed hater",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 PC \"commercial release\" mentioned by Take-Two as it takes down over 7,000 unofficial projects",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+   "date": "2026-12-02T13:03:20Z",
+   "summary": "And yet, there are still many more unofficial projects active – for now",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Watch It mission walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/",
+   "date": "2026-12-02T12:58:57Z",
+   "summary": "Here's how to complete Watch It in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Ex-bank robber who spent 20 years in prison points out what GTA 6 gets wrong about heists",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/ex-bank-robber-who-spent-20-years-in-prison-points-out-what-gta-6-gets-wrong-about-heists-3433351/",
+   "date": "2026-12-02T12:52:00Z",
+   "summary": "A former bank robber who spent 20 years in prison has weighed in on GTA 6’s heists, picking apart everything from how people react when Jason and Lucia pull a…",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Party Hard mission walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/",
+   "date": "2026-12-02T12:19:12Z",
+   "summary": "How to rescue Andrés at Megamundo HQ during Party Hard",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Company Cars walkthrough: How to get free cars for Jason and Lucia",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/",
+   "date": "2026-12-02T11:56:10Z",
+   "summary": "Get free supercars for Jason and Lucia",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Lawyer Up mission walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-lawyer-up-mission-walkthrough/",
+   "date": "2026-12-02T11:45:34Z",
+   "summary": "Meet Abe Gonzalez in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
    "source": "Eurogamer",
@@ -129,14 +241,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Make GTA 6 Easier with One Setting—Simplified Minigames, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/secret-gta-6-setting-make-game-much-easier-simplified/",
-   "date": "2026-12-02T00:49:23Z",
-   "summary": "There's a 'secret' GTA 6 setting that you can activate to make the game much easier, especially when it comes to solving critical interactions The post How to…",
-   "label": "Rumour"
-  },
-  {
    "title": "Rockstar says GTA 6 feels \"almost infinite\" but \"each individual encounter still feels hand-crafted\"",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-says-gta-6-can-feel-almost-infinite-but-each-individual-encounter-still-feels-hand-crafted-and-with-a-human-behind-it/",
@@ -161,59 +265,11 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find the Christmas House in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/christmas-house-gta-6/",
-   "date": "2026-12-01T23:52:08Z",
-   "summary": "Get into the holiday spirit early and visit the Christmas house in GTA 6.",
-   "label": "Rumour"
-  },
-  {
    "title": "How To See GTA 6′s Hottest Sex Scenes",
    "source": "Kotaku",
    "url": "https://kotaku.com/how-to-see-gta-6s-hottest-sex-scenes-2001002237",
    "date": "2026-12-01T23:15:51Z",
    "summary": "I guess you could also go on YouTube or Reddit, but where's the fun in that?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Radio Ads May Point To Timed In-Game Content",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-radio-ads-timed-content/",
-   "date": "2026-12-01T23:11:11Z",
-   "summary": "Thanksgiving radio ads began appearing in GTA 6 around the real-life holiday.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/should-you-trust-halifax-in-gta-6/",
-   "date": "2026-12-01T22:17:05Z",
-   "summary": "Should you trust Halifax in GTA for the Dubious Provanance mission?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Nonlethal Run Confirmed to Be Possible",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-nonlethal-run-confirmed/",
-   "date": "2026-12-01T22:16:23Z",
-   "summary": "GTA 6 has plenty of violent action, but a player just proved you can finish everything completely nonlethal along the way.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Does Jason Die in GTA 6?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/does-jason-die-in-gta-6/",
-   "date": "2026-12-01T21:39:10Z",
-   "summary": "Does Jason die in GTA 6? If so, how? The post Does Jason Die in GTA 6?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Does Lucia Die in GTA 6?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/does-lucia-die-in-gta-6/",
-   "date": "2026-12-01T21:29:24Z",
-   "summary": "Does Lucia die in GTA 6? If so, how? The post Does Lucia Die in GTA 6?",
    "label": "Rumour"
   },
   {
@@ -265,14 +321,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Challenging Tank trophy guide: How to steal a Rhino tank",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tank/",
-   "date": "2026-12-01T17:21:12Z",
-   "summary": "How to unlock Challenging Tank in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
@@ -294,14 +342,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/i-got-4-wanted-stars-in-gta-6-for-doing-nothing-at-all-and-i-guess-choking-out-two-cops-didnt-help/",
    "date": "2026-12-01T17:00:00Z",
    "summary": "Running for nothing",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 PC port hits a snag after dev admits they've \"burned\" their company's weekly AI limit",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
-   "date": "2026-12-01T15:44:34Z",
-   "summary": "The dev says it's time to \"figure out the mess I'm in\"",
    "label": "Rumour"
   },
   {
@@ -361,14 +401,6 @@
    "label": "Rumour"
   },
   {
-   "title": "15 things GTA 6 doesn't tell you can do with your car",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
-   "date": "2026-12-01T12:52:06Z",
-   "summary": "When you spend so much time on the road, make sure you know all the car secrets in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 is “secretly a game about emotional intelligence,” according to psychologist",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-is-secretly-a-game-about-emotional-intelligence-according-to-psychologist-3432940/",
@@ -377,27 +409,11 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 permanent stat boosts: All missions and activities to increase Health, Stamina and Focus",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/",
-   "date": "2026-12-01T12:35:32Z",
-   "summary": "How to boost every stat in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 dev explains how they made criminals so “reprehensible” but relatable",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/",
    "date": "2026-12-01T11:42:58Z",
    "summary": "A Grand Theft Auto 6 writer has explained how Rockstar made the game’s criminals “relatable” despite being “undeniably reprehensible” too.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
-   "date": "2026-12-01T11:00:04Z",
-   "summary": "Meet Dr Merle and complete The Final Flush",
    "label": "Rumour"
   },
   {
@@ -481,27 +497,11 @@
    "label": "Rumour"
   },
   {
-   "title": "'We're Very Happy with How It's Looking': Bethesda Full Steam Ahead on Elder Scrolls 6",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
-   "date": "2026-11-30T18:30:00Z",
-   "summary": "Sentinel shaping up nicely. In a post- GTA 6 world, one major game that might approach its level of hype is The Elder Scrolls 6: Sentinel, and it seems…",
-   "label": "Rumour"
-  },
-  {
    "title": "Man claiming to be GTA 6’s Jason Duval busted over crime spree including carjacking & gun charges",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/man-claiming-to-be-gta-6s-jason-duval-busted-over-crime-spree-including-carjacking-gun-charges-3432270/",
    "date": "2026-11-30T17:53:52Z",
    "summary": "A 21-year-old Virginia man who allegedly claimed to be GTA 6’s Jason Duval has been arrested following a Thanksgiving crime spree.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 DLC and Content Updates Could Happen, as Rockstar Is Set Up for 'Sideways Expansion'",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6-dlc-and-content-updates-could-happen-as-rockstar-is-set-up-for-sideways-expansion",
-   "date": "2026-11-30T17:30:00Z",
-   "summary": "Bang for your buck. It's currently unclear whether GTA 6 will be supported with new content, through updates and potentially even DLC, going forward.",
    "label": "Rumour"
   },
   {
@@ -529,19 +529,19 @@
    "label": "Rumour"
   },
   {
-   "title": "Rockstar reveals why GTA 6’s casinos can’t be entered as they’re already planning updates",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6s-casinos-cant-be-entered-as-theyre-already-planning-updates-3432178/",
-   "date": "2026-11-30T14:15:43Z",
-   "summary": "Rockstar Games has explained why you can’t visit casinos in GTA 6, despite having two locations on the map, and has also hinted at potential updates in the…",
-   "label": "Confirmed"
-  },
-  {
    "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
    "date": "2026-11-30T13:55:00Z",
    "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Should you help Mattia or not in GTA 6?",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
+   "date": "2026-11-30T13:51:48Z",
+   "summary": "Forgive and forget or hold a grudge.",
    "label": "Rumour"
   }
  ]
