@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:14:36Z",
+ "generated_at": "2026-12-02T11:24:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -393,14 +393,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Killer Karen mission guide: How to find all four victims and kill the serial killer",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/",
-   "date": "2026-12-01T10:32:08Z",
-   "summary": "GTA 6 has a secret serial killer on the loose, here's how to find it",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Drains PS5 Controller's Battery Faster Than Other Games",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-drains-ps5-controllers-battery-faster-than-other-games",
@@ -542,6 +534,14 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
    "date": "2026-11-30T13:55:00Z",
    "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Should you help Mattia or not in GTA 6?",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
+   "date": "2026-11-30T13:51:48Z",
+   "summary": "Forgive and forget or hold a grudge.",
    "label": "Rumour"
   }
  ]
