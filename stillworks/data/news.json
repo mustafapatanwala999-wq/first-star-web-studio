@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:41:50Z",
+ "generated_at": "2026-12-02T18:52:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Pure Xbox",
@@ -65,11 +65,11 @@
  ],
  "items": [
   {
-   "title": "Guide: GTA 6: How to Get Ultimate Edition Items & Pre-Order Bonuses",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/guides/gta-6-how-to-get-ultimate-edition-items-and-pre-order-bonuses",
-   "date": "2026-12-02T18:25:00Z",
-   "summary": "The $100 questions. GTA 6's Ultimate Edition features a collection of different items and pre-order bonuses, including vehicles, weapons, and cosmetics.",
+   "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
+   "date": "2026-12-02T18:48:47Z",
+   "summary": "GTA 6 may be spectacular and violent, but the game's intricately detailed wildlife has attracted hobbyists who are anything but: birdwatchers.",
    "label": "Rumour"
   },
   {
