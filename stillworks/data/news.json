@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:34:19Z",
+ "generated_at": "2026-12-02T23:44:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "You can play GTA 6 at 60fps on console, but there's no way I'd put up with these compromises",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/you-can-play-gta-6-at-60fps-on-console-but-theres-no-way-id-put-up-with-these-compromises-to-make-it-happen/",
+   "date": "2026-12-02T23:36:02Z",
+   "summary": "Veyra-NRVideo is cool, but there are too many issues to make it worthwhile",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 actor under Rockstar NDA records the moment he finally gets to tell his son he's in the game",
    "source": "GamesRadar+",
@@ -358,14 +366,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
    "date": "2026-12-02T11:38:30Z",
    "summary": "Something unusual is happening in Grand Theft Auto 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Who to let into the club in GTA 6 Headliners mission",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-who-to-let-in-headliners/",
-   "date": "2026-12-02T11:31:05Z",
-   "summary": "You have to balance money versus influence when deciding who to let into VYB as the bouncer",
    "label": "Rumour"
   },
   {
