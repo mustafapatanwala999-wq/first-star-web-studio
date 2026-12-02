@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:52:17Z",
+ "generated_at": "2026-12-02T00:02:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find the Christmas House in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/christmas-house-gta-6/",
+   "date": "2026-12-01T23:52:08Z",
+   "summary": "Get into the holiday spirit early and visit the Christmas house in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "How To See GTA 6′s Hottest Sex Scenes",
    "source": "Kotaku",
@@ -535,14 +543,6 @@
    "date": "2026-11-30T11:03:00Z",
    "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6, releasing at some point today (November 30th) across Xbox Series…",
    "label": "Confirmed"
-  },
-  {
-   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-   "date": "2026-11-30T09:25:50Z",
-   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.",
-   "label": "Rumour"
   }
  ]
 }
