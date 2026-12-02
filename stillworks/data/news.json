@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:05:24Z",
+ "generated_at": "2026-12-02T17:16:20Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "GamesRadar+",
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Push Square",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Is For Sims and Stardew Fans Too",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-cozy-game/",
+   "date": "2026-12-02T17:13:33Z",
+   "summary": "With a bit of effort, GTA 6 turns into a cozy life sim experience",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/",
+   "date": "2026-12-02T17:09:52Z",
+   "summary": "How to complete Photo/Shoot in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
    "source": "Pure Xbox",
@@ -142,14 +158,6 @@
    "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/",
    "date": "2026-12-02T15:47:40Z",
    "summary": "A police department in the United States has seen a drop in crime-related calls following the release of GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All north Vice City standout vehicles in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
-   "date": "2026-12-02T15:33:26Z",
-   "summary": "Standout vehicles are one of one cars in GTA 6, and there are a lot of them.",
    "label": "Rumour"
   },
   {
@@ -358,14 +366,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
    "date": "2026-12-01T18:01:30Z",
    "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Beer Cans, Freight Trucks, And Cop Blocking: 5 Incredible GTA 6 Heist Strats Players Have Found",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/grand-theft-auto-robbery-heist-strategies-clips-beer-can-cops-2001002134",
-   "date": "2026-12-01T18:00:51Z",
-   "summary": "Crimes are an art form, not a science",
    "label": "Rumour"
   },
   {
