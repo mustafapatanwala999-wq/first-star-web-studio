@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:23:58Z",
+ "generated_at": "2026-12-02T23:34:19Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "Kotaku",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Push Square",
@@ -369,14 +369,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Downgrade Conspirators Were, Shockingly, Talking Complete Bollocks",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593",
-   "date": "2026-12-02T11:00:56Z",
-   "summary": "The heroes at Digital Foundry have proven the Rockstar game's graphics were unchanged by the patch",
-   "label": "Rumour"
-  },
-  {
    "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
@@ -542,6 +534,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
    "date": "2026-12-01T00:43:30Z",
    "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Fascinating PS5 Data Reveals Console's Most Played Games",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
+   "date": "2026-12-01T00:30:00Z",
+   "summary": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the…",
    "label": "Rumour"
   }
  ]
