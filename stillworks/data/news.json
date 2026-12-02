@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T18:09:06Z",
+ "generated_at": "2026-12-02T18:19:59Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "name": "Eurogamer",
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 5
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,30 @@
   }
  ],
  "items": [
+  {
+   "title": "Clothing store locations and options in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
+   "date": "2026-12-02T18:13:37Z",
+   "summary": "GTA 6's clothing stores give you dozens of outfit options.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find the Buckingham Gold Scarab Windsor in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-the-buckingham-gold-scarab-windsor-in-gta-6/",
+   "date": "2026-12-02T18:08:26Z",
+   "summary": "A quick guide on how to find the Buckingham Gold Scarab Windsort in GTA 6 for the Blinged Up challenge.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find the Ascot Queen Bee Paragon in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-the-ascot-queen-bee-paragon-in-gta-6/",
+   "date": "2026-12-02T18:07:44Z",
+   "summary": "A quick guide on how to find the Ascot Queen Bee Paragon in GTA 6 for the Blinged Up challenge.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Is An Unexpected Time Capsule For A Real-Life Town That Was Partially Destroyed",
    "source": "Kotaku",
@@ -518,30 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/",
    "date": "2026-12-01T00:25:21Z",
    "summary": "How to track down the elusive nutria in Bret's Target Deck #3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
-   "date": "2026-11-30T23:10:15Z",
-   "summary": "GTA 6 is breaking records everywhere.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
-   "date": "2026-11-30T22:17:01Z",
-   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Might Be The Best Bird-Watching Game Ever Made",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-might-be-the-best-bird-watching-game-ever-made/",
-   "date": "2026-11-30T21:11:57Z",
-   "summary": "There's a lot to do in Grand Theft Auto 6, Rockstar Games' hottest open-world crime sim.",
    "label": "Rumour"
   }
  ]
