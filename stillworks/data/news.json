@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:28:17Z",
+ "generated_at": "2026-12-02T20:38:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Polygon",
