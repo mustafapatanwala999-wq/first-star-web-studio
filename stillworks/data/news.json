@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:30:44Z",
+ "generated_at": "2026-12-02T18:41:50Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "r/GTA6",
