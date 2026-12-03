@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:58:09Z",
+ "generated_at": "2026-12-03T01:08:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 almost had 3 heroes, says Rockstar's Rob Nelson, but Jason and Lucia was \"the a-ha moment\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/",
+   "date": "2026-12-03T01:01:34Z",
+   "summary": "'\"",
+   "label": "Confirmed"
+  },
+  {
+   "title": "GTA 6 Had a Profound Impact on Other AAA PS5 Games",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games",
+   "date": "2026-12-03T01:00:00Z",
+   "summary": "Call of Duty down 56%. 4 hours across its opening days.",
+   "label": "Rumour"
+  },
   {
    "title": "You can play GTA 6 at 60fps on console, but there's no way I'd put up with these compromises",
    "source": "GamesRadar+",
@@ -321,14 +337,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 PC \"commercial release\" mentioned by Take-Two as it takes down over 7,000 unofficial projects",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
-   "date": "2026-12-02T13:03:20Z",
-   "summary": "And yet, there are still many more unofficial projects active – for now",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Watch It mission walkthrough",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/",
@@ -534,14 +542,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts",
    "date": "2026-12-01T01:00:00Z",
    "summary": "\"I hear there are some good tunes\". Carly Rae Jepsen’s underrated ‘ Run Away with Me ’ is back in the charts over a decade after it first released, and it’s…",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to get the Buckingham Jubilee in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
-   "date": "2026-12-01T00:43:30Z",
-   "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
    "label": "Rumour"
   }
  ]
