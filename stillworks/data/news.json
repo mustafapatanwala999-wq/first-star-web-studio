@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:50:41Z",
+ "generated_at": "2026-12-03T15:01:27Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Polygon",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -118,22 +118,6 @@
    "url": "https://insider-gaming.com/gta-6-casino-why-cant-you-access-locked-reason/",
    "date": "2026-12-03T12:33:34Z",
    "summary": "There are two major casino locations in GTA 6, but you can't access either.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Fresh Evidence Dildo Puzzle Solution & Walkthrough in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/fresh-evidence-dildo-gta-6/",
-   "date": "2026-12-03T12:25:21Z",
-   "summary": "If you're having trouble choosing the correct dildo to use in GTA 6's Fresh Evidence puzzle, we have the solution and why it is.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-1000-enterable-buildings-rockstar-one-year-ago/",
-   "date": "2026-12-03T12:18:22Z",
-   "summary": "It has been confirmed that GTA 6 has more than 1,000 enterable buildings, but it took Rockstar over a year to fully flesh them out.",
    "label": "Rumour"
   },
   {
@@ -542,6 +526,22 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
    "date": "2026-12-01T00:43:30Z",
    "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+   "date": "2026-11-30T22:17:01Z",
+   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Might Be The Best Bird-Watching Game Ever Made",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-might-be-the-best-bird-watching-game-ever-made/",
+   "date": "2026-11-30T21:11:57Z",
+   "summary": "There's a lot to do in Grand Theft Auto 6, Rockstar Games' hottest open-world crime sim.",
    "label": "Rumour"
   }
  ]
