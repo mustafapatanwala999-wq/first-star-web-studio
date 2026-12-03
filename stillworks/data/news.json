@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:31:23Z",
+ "generated_at": "2026-12-03T21:41:39Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Polygon",
@@ -70,14 +70,6 @@
    "url": "https://www.polygon.com/gta-6-sunrise-rv-park-safe-code-location/",
    "date": "2026-12-03T19:50:00Z",
    "summary": "In this guide, you learn where to find the Sunrise RV Park safe code in GTA 6 and how to get the Kingfishers Akulus unique evolver.",
-   "label": "Rumour"
-  },
-  {
-   "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
-   "date": "2026-12-03T18:44:34Z",
-   "summary": "It's a real blast from the past.",
    "label": "Rumour"
   },
   {
