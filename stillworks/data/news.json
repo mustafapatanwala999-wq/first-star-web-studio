@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:53:34Z",
+ "generated_at": "2026-12-03T13:21:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,12 +10,12 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 28
+   "kept": 29
   },
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 8
+   "kept": 10
   },
   {
    "name": "Polygon",
@@ -30,12 +30,12 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "name": "Kotaku",
-   "ok": true,
-   "kept": 3
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Push Square",
@@ -45,12 +45,12 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,174 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6: All Randy’s Wish List car locations",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
+   "date": "2026-12-03T13:00:03Z",
+   "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to steal a GTA 6 Pegassi Toros for Randy",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
+   "date": "2026-12-03T12:40:43Z",
+   "summary": "Alongside the, um, striking Lustrous Toros in GTA 6, there are a few other places you can boost this car",
+   "label": "Rumour"
+  },
+  {
+   "title": "Why Can’t You Get Into The Casinos in GTA 6? Locked Casino Reason, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-casino-why-cant-you-access-locked-reason/",
+   "date": "2026-12-03T12:33:34Z",
+   "summary": "There are two major casino locations in GTA 6, but you can't access either.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Fresh Evidence Dildo Puzzle Solution & Walkthrough in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/fresh-evidence-dildo-gta-6/",
+   "date": "2026-12-03T12:25:21Z",
+   "summary": "If you're having trouble choosing the correct dildo to use in GTA 6's Fresh Evidence puzzle, we have the solution and why it is.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-1000-enterable-buildings-rockstar-one-year-ago/",
+   "date": "2026-12-03T12:18:22Z",
+   "summary": "It has been confirmed that GTA 6 has more than 1,000 enterable buildings, but it took Rockstar over a year to fully flesh them out.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 surpasses $5 billion in revenue, analyst says – with nearly 80% coming from PS5 alone",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
+   "date": "2026-12-03T12:17:41Z",
+   "summary": "\"PlayStation's marketing deal helped here\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "With GTA 6, Rockstar wanted \"to make money matter again,\" and Red Dead 2 helped it figure out how",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how/",
+   "date": "2026-12-03T12:07:26Z",
+   "summary": "\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Has An Insane ‘33,000 Unique NPCs’, Rockstar Confirms",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-npc-depth-rockstar-confirms/",
+   "date": "2026-12-03T12:05:04Z",
+   "summary": "In a new interview, Rockstar Games has confirmed just how many unique NPCs make up the wider world in Grand Theft Auto 6.",
+   "label": "Confirmed"
+  },
+  {
+   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
+   "date": "2026-12-03T11:58:00Z",
+   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most…",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+   "date": "2026-12-03T11:57:51Z",
+   "summary": "Rockstar had to learn \"how to find satire in a post-satire world\".",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 showing people in love \"became the most subversive thing\" Rockstar could do \"in a polarized world\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/",
+   "date": "2026-12-03T11:48:24Z",
+   "summary": "In a world of hate, Grand Theft Auto is bringing the love",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
+   "date": "2026-12-03T11:47:00Z",
+   "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by…",
+   "label": "Rumour"
+  },
+  {
+   "title": "New PS5 Firmware Update Live Now with Even More Security Fixes",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes",
+   "date": "2026-12-03T11:45:00Z",
+   "summary": "00 available now. Sony has issued yet another PS5 firmware update for owners to download today, and it's also the first since the release of GTA 6.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Get Sticky Bombs in GTA 6—Unlock, Location, and More",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-sticky-bombs-location-unlock/",
+   "date": "2026-12-03T11:36:41Z",
+   "summary": "This guide will explain how to unlock and where to find Sticky Bombs in GTA 6 along with other ways you can tray.",
+   "label": "Rumour"
+  },
+  {
+   "title": "What is the safe code for La Cascara Motel Lieutenant Room in GTA 6?",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
+   "date": "2026-12-03T11:22:51Z",
+   "summary": "La Cascara Motel has a safe on the top floor, in the Lieutenant Room",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Adventures in Babysitting walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-adventures-in-babysitting-walkthrough/",
+   "date": "2026-12-03T10:59:01Z",
+   "summary": "Look after Andres and escape The Vault in this GTA 6 mission",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Too Much Baggage mission walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-too-much-baggage-mission-walkthrough/",
+   "date": "2026-12-03T10:58:54Z",
+   "summary": "How to complete Too Much Baggage in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to steal the Piccia Furia in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/",
+   "date": "2026-12-03T10:37:03Z",
+   "summary": "Collect this fancy car for Randy's list.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar confirms GTA 6 almost had 3 main characters as leak uncovers missing man",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-says-they-considered-third-gta-6-character-but-he-was-scrapped-pretty-early-3433591/",
+   "date": "2026-12-03T10:17:07Z",
+   "summary": "Rockstar Games has confirmed that Grand Theft Auto 6 almost had a third main character after players uncovered a scrapped male protagonist in a leaked file.",
+   "label": "Leak"
+  },
+  {
+   "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+   "date": "2026-12-03T09:32:20Z",
+   "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to get the Benefactor Dubsta in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/",
+   "date": "2026-12-03T06:22:40Z",
+   "summary": "Randy won't even give you a phone call for this one.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Nova Auto Junkyard safe code: How to find and open the safe",
    "source": "VGC",
@@ -137,35 +305,11 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find Arthur Morgan’s Hat in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6/",
-   "date": "2026-12-02T22:16:42Z",
-   "summary": "If you're missing the Old West as you explore Leonida in GTA 6, here's where you can buy Arthur Morgan's cowboy hat from RDR2.",
-   "label": "Rumour"
-  },
-  {
    "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/",
    "date": "2026-12-02T21:53:55Z",
    "summary": "Several factors built to the landslide vote against union recognition",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728",
-   "date": "2026-12-02T21:45:33Z",
-   "summary": "'Many saw this as a choice between union recognition and individual bonuses'",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Music Reportedly Cost Between $11 and $16 Million",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/",
-   "date": "2026-12-02T21:10:49Z",
-   "summary": "Music makes a huge difference in the ambiance of a game.",
    "label": "Rumour"
   },
   {
@@ -177,43 +321,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685",
-   "date": "2026-12-02T19:30:38Z",
-   "summary": "No, you can't turn off vignetting",
-   "label": "Rumour"
-  },
-  {
    "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
    "date": "2026-12-02T18:48:47Z",
    "summary": "GTA 6 may be spectacular and violent, but the game's intricately detailed wildlife has attracted hobbyists who are anything but: birdwatchers.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find the Buckingham Gold Scarab Windsor in GTA 6—Blinged Up Vehicle Locations",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-find-the-buckingham-gold-scarab-windsor-in-gta-6/",
-   "date": "2026-12-02T18:08:26Z",
-   "summary": "A quick guide on how to find the Buckingham Gold Scarab Windsort in GTA 6 for the Blinged Up challenge.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find the Ascot Queen Bee Paragon in GTA 6—Blinged Up Vehicle Locations",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-find-the-ascot-queen-bee-paragon-in-gta-6/",
-   "date": "2026-12-02T18:07:44Z",
-   "summary": "A quick guide on how to find the Ascot Queen Bee Paragon in GTA 6 for the Blinged Up challenge.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is An Unexpected Time Capsule For A Real-Life Town That Was Partially Destroyed",
-   "source": "Kotaku",
-   "url": "https://kotaku.com/gta-6-acts-as-time-capsule-for-town-partially-destroyed-by-hurricane-helene-2001002634",
-   "date": "2026-12-02T18:00:07Z",
-   "summary": "The town of Bat Cave, NC seems to have been digitally preserved in Leonida",
    "label": "Rumour"
   },
   {
@@ -230,22 +342,6 @@
    "url": "https://www.purexbox.com/news/2026/12/xbox-is-launching-two-first-party-expansions-this-week-december-1-2",
    "date": "2026-12-02T17:30:00Z",
    "summary": "Update: The time has arrived! December is often a very quiet month for new game releases, and that's particularly going to be the case in 2026 due to GTA 6 's…",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Escape the Chimp Enclosure in GTA 6—Bring Out The Chimp, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-escape-chimp-enclosure-gta-6/",
-   "date": "2026-12-02T17:27:09Z",
-   "summary": "If you've ventured into the chimp enclosure in GTA 6's Bring out the Chimp, you might have found yourself trapped...",
-   "label": "Rumour"
-  },
-  {
-   "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-nude-sex-scenes/",
-   "date": "2026-12-02T17:23:58Z",
-   "summary": "GTA 6 has an assortment of nude scenes and interactions, and we've put together a hub of all the videos you were going to find anyway.",
    "label": "Rumour"
   },
   {
@@ -281,14 +377,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 didn't need a disc to be the best-selling physical game of the year",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/",
-   "date": "2026-12-02T16:33:17Z",
-   "summary": "\"Enough people are buying them so we're going to see more and more,\" analyst Mat Piscatella says",
-   "label": "Rumour"
-  },
-  {
    "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
@@ -302,14 +390,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026",
    "date": "2026-12-02T16:00:00Z",
    "summary": "In fact, it's the biggest since Tears of the Kingdom.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to open bank vaults in GTA 6 and make a big score",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
-   "date": "2026-12-02T15:48:49Z",
-   "summary": "Vaults in Banks can't be opened in GTA 6 until Yasmani gives you key information",
    "label": "Rumour"
   },
   {
@@ -329,22 +409,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Where to find the 1010 Murals in GTA 6 to unlock a unique Grotti Cheetah and free garage",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
-   "date": "2026-12-02T14:41:11Z",
-   "summary": "A Snapmatic post challenges you to find five GTA 6 1010 Murals, with a Ferrari Testarossa-esque car and garage as the prize",
-   "label": "Rumour"
-  },
-  {
-   "title": "Full list of Randy's cars in GTA 6 and their locations",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/",
-   "date": "2026-12-02T14:36:29Z",
-   "summary": "With 16 cars to collect for Randy, and very few marked locations to help you out, I can help you find them all",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
@@ -353,43 +417,11 @@
    "label": "Rumour"
   },
   {
-   "title": "After 15 hours in GTA 6, I’m falling in love with a series I've avoided my whole life",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-15-hours-in-gta-6-im-falling-in-love-with-a-series-ive-avoided-my-whole-life/",
-   "date": "2026-12-02T14:00:00Z",
-   "summary": "How my very first GTA game turned me into a reformed hater",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Watch It mission walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/",
-   "date": "2026-12-02T12:58:57Z",
-   "summary": "Here's how to complete Watch It in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "Ex-bank robber who spent 20 years in prison points out what GTA 6 gets wrong about heists",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/ex-bank-robber-who-spent-20-years-in-prison-points-out-what-gta-6-gets-wrong-about-heists-3433351/",
    "date": "2026-12-02T12:52:00Z",
    "summary": "A former bank robber who spent 20 years in prison has weighed in on GTA 6’s heists, picking apart everything from how people react when Jason and Lucia pull a…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Party Hard mission walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/",
-   "date": "2026-12-02T12:19:12Z",
-   "summary": "How to rescue Andrés at Megamundo HQ during Party Hard",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Company Cars walkthrough: How to get free cars for Jason and Lucia",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/",
-   "date": "2026-12-02T11:56:10Z",
-   "summary": "Get free supercars for Jason and Lucia",
    "label": "Rumour"
   },
   {
@@ -510,38 +542,6 @@
    "url": "https://www.dexerto.com/gta/youtuber-reveals-what-gta-6-police-do-when-theyre-not-chasing-you-3432984/",
    "date": "2026-12-01T14:06:03Z",
    "summary": "A YouTuber has revealed what police in Grand Theft Auto 6 actually do when they’re not chasing Jason and Lucia after he followed them for a good bit.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
-   "date": "2026-12-01T13:37:20Z",
-   "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar Plans 'Sideways Expansion' For Grand Theft Auto 6, Not Just GTA 6 Online",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
-   "date": "2026-12-01T13:30:00Z",
-   "summary": "Comparisons to GTA's speedy PS2-era development.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 is “secretly a game about emotional intelligence,” according to psychologist",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-is-secretly-a-game-about-emotional-intelligence-according-to-psychologist-3432940/",
-   "date": "2026-12-01T12:37:17Z",
-   "summary": "A psychologist believes GTA 6 is a game about emotional intelligence, noting how player actions have real consequences for Jason and Lucia’s lives and those…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 dev explains how they made criminals so “reprehensible” but relatable",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/",
-   "date": "2026-12-01T11:42:58Z",
-   "summary": "A Grand Theft Auto 6 writer has explained how Rockstar made the game’s criminals “relatable” despite being “undeniably reprehensible” too.",
    "label": "Rumour"
   }
  ]
