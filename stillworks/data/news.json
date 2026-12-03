@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:06:33Z",
+ "generated_at": "2026-12-03T14:18:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 29
+   "kept": 28
   },
   {
    "name": "PC Gamer",
@@ -64,14 +64,6 @@
   }
  ],
  "items": [
-  {
-   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over $600,000 Claude AI exploit",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-   "date": "2026-12-03T13:52:45Z",
-   "summary": "The developer behind an unofficial GTA 6 PC port has allegedly been arrested after exploiting a vulnerability in Claude AI.",
-   "label": "Rumour"
-  },
   {
    "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
    "source": "VGC",
@@ -534,6 +526,14 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-convinced-jason-and-lucia-actors-are-dating-in-real-life-3433011/",
    "date": "2026-12-01T14:56:07Z",
    "summary": "GTA 6 fans are convinced that Dylan Rourke and Manni L.",
+   "label": "Rumour"
+  },
+  {
+   "title": "YouTuber reveals what GTA 6 police do when they’re not chasing you",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/youtuber-reveals-what-gta-6-police-do-when-theyre-not-chasing-you-3432984/",
+   "date": "2026-12-01T14:06:03Z",
+   "summary": "A YouTuber has revealed what police in Grand Theft Auto 6 actually do when they’re not chasing Jason and Lucia after he followed them for a good bit.",
    "label": "Rumour"
   },
   {
