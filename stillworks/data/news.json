@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:10:41Z",
+ "generated_at": "2026-12-03T21:21:03Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 5
+   "kept": 3
   },
   {
    "name": "Polygon",
@@ -281,27 +281,11 @@
    "label": "Rumour"
   },
   {
-   "title": "How to get the Benefactor Dubsta in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/",
-   "date": "2026-12-03T06:22:40Z",
-   "summary": "Randy won't even give you a phone call for this one.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6's Ridiculous Soundtrack Cost $16 Million to License",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license",
    "date": "2026-12-03T01:30:00Z",
    "summary": "Turn it up. GTA 6’s soundtrack is outrageously enormous.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
-   "date": "2026-12-03T01:06:17Z",
-   "summary": "A number of other factors led to the vote failing, including the timing and concerns over expected GTA 6 bonuses.",
    "label": "Rumour"
   },
   {
