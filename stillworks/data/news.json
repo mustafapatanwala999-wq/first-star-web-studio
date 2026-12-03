@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:00:23Z",
+ "generated_at": "2026-12-03T21:10:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 4
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -73,36 +73,12 @@
    "label": "Rumour"
   },
   {
-   "title": "All makeup magazine locations for Lucia in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
-   "date": "2026-12-03T18:52:15Z",
-   "summary": "You can unlock additional makeup styles for Lucia if you scan the right magazines in GTA 6.",
-   "label": "Rumour"
-  },
-  {
    "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
    "date": "2026-12-03T18:44:34Z",
    "summary": "It's a real blast from the past.",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-best-mission-safe-word/",
-   "date": "2026-12-03T18:27:55Z",
-   "summary": "Grand Theft Auto 6 is full of great story missions, but the over-the-top Safe Word is a clear highlight.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
-   "date": "2026-12-03T18:06:53Z",
-   "summary": "GTA 6 was rumored to have had more than two protagonists in early development, and Rockstar confirmed that to be accurate in a recent interview",
-   "label": "Confirmed"
   },
   {
    "title": "GTA 6 Cash Injections mission walkthrough",
