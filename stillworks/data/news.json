@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T02:00:20Z",
+ "generated_at": "2026-12-03T02:10:38Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -190,14 +190,6 @@
    "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
    "date": "2026-12-02T18:48:47Z",
    "summary": "GTA 6 may be spectacular and violent, but the game's intricately detailed wildlife has attracted hobbyists who are anything but: birdwatchers.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Clothing store locations and options in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
-   "date": "2026-12-02T18:13:37Z",
-   "summary": "GTA 6's clothing stores give you dozens of outfit options.",
    "label": "Rumour"
   },
   {
@@ -542,6 +534,14 @@
    "url": "https://www.dexerto.com/gta/gta-6-is-secretly-a-game-about-emotional-intelligence-according-to-psychologist-3432940/",
    "date": "2026-12-01T12:37:17Z",
    "summary": "A psychologist believes GTA 6 is a game about emotional intelligence, noting how player actions have real consequences for Jason and Lucia’s lives and those…",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 dev explains how they made criminals so “reprehensible” but relatable",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/",
+   "date": "2026-12-01T11:42:58Z",
+   "summary": "A Grand Theft Auto 6 writer has explained how Rockstar made the game’s criminals “relatable” despite being “undeniably reprehensible” too.",
    "label": "Rumour"
   }
  ]
