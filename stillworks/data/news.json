@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:59:17Z",
+ "generated_at": "2026-12-03T17:10:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,12 +40,12 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Insider Gaming",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The GTA 6 Physical Map Is Now Available From Rockstar Games",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/the-gta-6-physical-map-is-now-available-from-rockstar-games",
+   "date": "2026-12-03T17:08:00Z",
+   "summary": "If you'd prefer not to download it. Today's the day for the GTA 6 physical map!",
+   "label": "Rumour"
+  },
   {
    "title": "Where to find the Karin Contender in GTA 6",
    "source": "Polygon",
@@ -414,14 +422,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-fans-convinced-parts-of-map-were-cut-super-late-before-release-3433271/",
    "date": "2026-12-02T10:06:43Z",
    "summary": "Grand Theft Auto 6 fans are convinced that parts of the Leonida map were changed “super late” into development, as they’ve spotted changes between the release…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
-   "date": "2026-12-02T01:00:00Z",
-   "summary": "Eyeballing it. If you're the type to spend a bit too much time reading about video games online — like me!",
    "label": "Rumour"
   },
   {
