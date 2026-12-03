@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T20:29:17Z",
+ "generated_at": "2026-12-03T20:39:38Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Polygon",
@@ -473,14 +473,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Legendary Animals: How to find the unique buck",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
-   "date": "2026-12-02T00:19:07Z",
-   "summary": "Where to find the first Snapmatic animal for Bret Vogel's hunting missions.",
-   "label": "Rumour"
-  },
-  {
    "title": "Unofficial GTA 6 PC port braces for legal takedown after dev maxes out their company’s Claude subscription",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
@@ -542,6 +534,14 @@
    "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
    "date": "2026-11-30T22:17:01Z",
    "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Might Be The Best Bird-Watching Game Ever Made",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-might-be-the-best-bird-watching-game-ever-made/",
+   "date": "2026-11-30T21:11:57Z",
+   "summary": "There's a lot to do in Grand Theft Auto 6, Rockstar Games' hottest open-world crime sim.",
    "label": "Rumour"
   }
  ]
