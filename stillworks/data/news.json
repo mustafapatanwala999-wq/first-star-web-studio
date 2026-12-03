@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:39:35Z",
+ "generated_at": "2026-12-03T01:49:54Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -70,6 +70,14 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/",
    "date": "2026-12-03T01:36:53Z",
    "summary": "Open the Nova Auto Junkyard safe with this guide",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6's Ridiculous Soundtrack Cost $16 Million to License",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license",
+   "date": "2026-12-03T01:30:00Z",
+   "summary": "Turn it up. GTA 6’s soundtrack is outrageously enormous.",
    "label": "Rumour"
   },
   {
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-is-secretly-a-game-about-emotional-intelligence-according-to-psychologist-3432940/",
    "date": "2026-12-01T12:37:17Z",
    "summary": "A psychologist believes GTA 6 is a game about emotional intelligence, noting how player actions have real consequences for Jason and Lucia’s lives and those…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 dev explains how they made criminals so “reprehensible” but relatable",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/",
-   "date": "2026-12-01T11:42:58Z",
-   "summary": "A Grand Theft Auto 6 writer has explained how Rockstar made the game’s criminals “relatable” despite being “undeniably reprehensible” too.",
    "label": "Rumour"
   }
  ]
