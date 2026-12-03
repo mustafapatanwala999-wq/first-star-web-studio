@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:21:03Z",
+ "generated_at": "2026-12-03T21:31:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "Polygon",
@@ -217,14 +217,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most…",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-   "date": "2026-12-03T11:57:51Z",
-   "summary": "Rockstar had to learn \"how to find satire in a post-satire world\".",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 showing people in love \"became the most subversive thing\" Rockstar could do \"in a polarized world\"",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/",
@@ -254,14 +246,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
    "date": "2026-12-03T11:22:51Z",
    "summary": "La Cascara Motel has a safe on the top floor, in the Lieutenant Room",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to steal the Piccia Furia in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/",
-   "date": "2026-12-03T10:37:03Z",
-   "summary": "Collect this fancy car for Randy's list.",
    "label": "Rumour"
   },
   {
