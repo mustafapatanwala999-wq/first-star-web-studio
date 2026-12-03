@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:21:28Z",
+ "generated_at": "2026-12-03T17:31:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -222,14 +222,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
    "date": "2026-12-03T11:22:51Z",
    "summary": "La Cascara Motel has a safe on the top floor, in the Lieutenant Room",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Adventures in Babysitting walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-adventures-in-babysitting-walkthrough/",
-   "date": "2026-12-03T10:59:01Z",
-   "summary": "Look after Andres and escape The Vault in this GTA 6 mission",
    "label": "Rumour"
   },
   {
