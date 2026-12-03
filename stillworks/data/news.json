@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T16:48:51Z",
+ "generated_at": "2026-12-03T16:59:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -15,12 +15,12 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to find the Karin Contender in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-karin-contender-location-where-to-find-grand-theft-auto/",
+   "date": "2026-12-03T16:56:18Z",
+   "summary": "This guide explains where players can find the Karin Contender vehicle in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Fresh Evidence walkthrough: How to complete the puzzle",
    "source": "VGC",
@@ -505,14 +513,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to get the Buckingham Jubilee in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
-   "date": "2026-12-01T00:43:30Z",
-   "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
-   "label": "Rumour"
-  },
-  {
    "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
@@ -526,14 +526,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-might-be-the-best-bird-watching-game-ever-made/",
    "date": "2026-11-30T21:11:57Z",
    "summary": "There's a lot to do in Grand Theft Auto 6, Rockstar Games' hottest open-world crime sim.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6s-perfect-first-heist-is-burdened-by-one-imperfect-minigame/",
-   "date": "2026-11-30T20:20:31Z",
-   "summary": "Chapter 3 of Grand Theft Auto 6 ends with a banger of a mission, one that has Jason and Lucia participate in an elaborately planned bank robbery.",
    "label": "Rumour"
   }
  ]
