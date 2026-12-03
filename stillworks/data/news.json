@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:24:08Z",
+ "generated_at": "2026-12-03T18:34:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-best-mission-safe-word/",
+   "date": "2026-12-03T18:27:55Z",
+   "summary": "Grand Theft Auto 6 is full of great story missions, but the over-the-top Safe Word is a clear highlight.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
    "source": "Polygon",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
    "date": "2026-12-01T13:37:20Z",
    "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar Plans 'Sideways Expansion' For Grand Theft Auto 6, Not Just GTA 6 Online",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
-   "date": "2026-12-01T13:30:00Z",
-   "summary": "Comparisons to GTA's speedy PS2-era development.",
    "label": "Rumour"
   }
  ]
