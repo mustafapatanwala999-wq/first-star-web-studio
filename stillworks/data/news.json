@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:28:52Z",
+ "generated_at": "2026-12-03T14:39:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "GamesRadar+",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -135,14 +135,6 @@
    "date": "2026-12-03T12:07:26Z",
    "summary": "\"",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Has An Insane ‘33,000 Unique NPCs’, Rockstar Confirms",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-npc-depth-rockstar-confirms/",
-   "date": "2026-12-03T12:05:04Z",
-   "summary": "In a new interview, Rockstar Games has confirmed just how many unique NPCs make up the wider world in Grand Theft Auto 6.",
-   "label": "Confirmed"
   },
   {
    "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
@@ -345,14 +337,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/",
-   "date": "2026-12-02T17:09:52Z",
-   "summary": "How to complete Photo/Shoot in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/12/gta-6-is-influencing-loads-of-games-to-climb-the-xbox-charts-right-now",
@@ -542,6 +526,22 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
    "date": "2026-12-01T13:37:20Z",
    "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar Plans 'Sideways Expansion' For Grand Theft Auto 6, Not Just GTA 6 Online",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
+   "date": "2026-12-01T13:30:00Z",
+   "summary": "Comparisons to GTA's speedy PS2-era development.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to get the Buckingham Jubilee in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
+   "date": "2026-12-01T00:43:30Z",
+   "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
    "label": "Rumour"
   }
  ]
