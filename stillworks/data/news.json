@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:54:15Z",
+ "generated_at": "2026-12-03T14:06:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -337,14 +337,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
-   "date": "2026-12-02T18:48:47Z",
-   "summary": "GTA 6 may be spectacular and violent, but the game's intricately detailed wildlife has attracted hobbyists who are anything but: birdwatchers.",
-   "label": "Rumour"
-  },
-  {
    "title": "Poll: Vote for Your PS5 Game of the Month (November 2026)",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-month-november-2026",
@@ -542,6 +534,14 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-convinced-jason-and-lucia-actors-are-dating-in-real-life-3433011/",
    "date": "2026-12-01T14:56:07Z",
    "summary": "GTA 6 fans are convinced that Dylan Rourke and Manni L.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+   "date": "2026-12-01T13:37:20Z",
+   "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
    "label": "Rumour"
   }
  ]
