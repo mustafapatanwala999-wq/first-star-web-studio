@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:52:43Z",
+ "generated_at": "2026-12-03T18:03:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "Kotaku",
