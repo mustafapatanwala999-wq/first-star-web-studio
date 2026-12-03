@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T20:18:59Z",
+ "generated_at": "2026-12-03T20:29:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Polygon",
@@ -481,14 +481,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Legendary Animals: How to find the unique black bear",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
-   "date": "2026-12-02T00:14:18Z",
-   "summary": "Where to find the second Snapmatic animal for Bret Vogel's hunting missions.",
-   "label": "Rumour"
-  },
-  {
    "title": "Unofficial GTA 6 PC port braces for legal takedown after dev maxes out their company’s Claude subscription",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
@@ -542,6 +534,14 @@
    "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
    "date": "2026-12-01T13:30:00Z",
    "summary": "Comparisons to GTA's speedy PS2-era development.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+   "date": "2026-11-30T22:17:01Z",
+   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
    "label": "Rumour"
   }
  ]
