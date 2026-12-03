@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:15:50Z",
+ "generated_at": "2026-12-03T00:26:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -49,8 +49,8 @@
   },
   {
    "name": "Insider Gaming",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 6
   },
   {
    "name": "Dexerto",
@@ -89,6 +89,14 @@
    "label": "Rumour"
   },
   {
+   "title": "How to Find Arthur Morgan’s Hat in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6/",
+   "date": "2026-12-02T22:16:42Z",
+   "summary": "If you're missing the Old West as you explore Leonida in GTA 6, here's where you can buy Arthur Morgan's cowboy hat from RDR2.",
+   "label": "Rumour"
+  },
+  {
    "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/",
@@ -102,6 +110,14 @@
    "url": "https://kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728",
    "date": "2026-12-02T21:45:33Z",
    "summary": "'Many saw this as a choice between union recognition and individual bonuses'",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Music Reportedly Cost Between $11 and $16 Million",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/",
+   "date": "2026-12-02T21:10:49Z",
+   "summary": "Music makes a huge difference in the ambiance of a game.",
    "label": "Rumour"
   },
   {
@@ -137,6 +153,22 @@
    "label": "Rumour"
   },
   {
+   "title": "How to Find the Buckingham Gold Scarab Windsor in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-the-buckingham-gold-scarab-windsor-in-gta-6/",
+   "date": "2026-12-02T18:08:26Z",
+   "summary": "A quick guide on how to find the Buckingham Gold Scarab Windsort in GTA 6 for the Blinged Up challenge.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find the Ascot Queen Bee Paragon in GTA 6—Blinged Up Vehicle Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-the-ascot-queen-bee-paragon-in-gta-6/",
+   "date": "2026-12-02T18:07:44Z",
+   "summary": "A quick guide on how to find the Ascot Queen Bee Paragon in GTA 6 for the Blinged Up challenge.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6 Is An Unexpected Time Capsule For A Real-Life Town That Was Partially Destroyed",
    "source": "Kotaku",
    "url": "https://kotaku.com/gta-6-acts-as-time-capsule-for-town-partially-destroyed-by-hurricane-helene-2001002634",
@@ -158,6 +190,22 @@
    "url": "https://www.purexbox.com/news/2026/12/xbox-is-launching-two-first-party-expansions-this-week-december-1-2",
    "date": "2026-12-02T17:30:00Z",
    "summary": "Update: The time has arrived! December is often a very quiet month for new game releases, and that's particularly going to be the case in 2026 due to GTA 6 's…",
+   "label": "Rumour"
+  },
+  {
+   "title": "How To Escape the Chimp Enclosure in GTA 6—Bring Out The Chimp, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-escape-chimp-enclosure-gta-6/",
+   "date": "2026-12-02T17:27:09Z",
+   "summary": "If you've ventured into the chimp enclosure in GTA 6's Bring out the Chimp, you might have found yourself trapped...",
+   "label": "Rumour"
+  },
+  {
+   "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-nude-sex-scenes/",
+   "date": "2026-12-02T17:23:58Z",
+   "summary": "GTA 6 has an assortment of nude scenes and interactions, and we've put together a hub of all the videos you were going to find anyway.",
    "label": "Rumour"
   },
   {
@@ -494,54 +542,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
    "date": "2026-12-01T00:43:30Z",
    "summary": "Knock three cars off Randy's list from this one location on Starfish Island.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Fascinating PS5 Data Reveals Console's Most Played Games",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
-   "date": "2026-12-01T00:30:00Z",
-   "summary": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Nutria: Where to hunt the giant river rats",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/",
-   "date": "2026-12-01T00:25:21Z",
-   "summary": "How to track down the elusive nutria in Bret's Target Deck #3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
-   "date": "2026-11-30T23:10:15Z",
-   "summary": "GTA 6 is breaking records everywhere.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
-   "date": "2026-11-30T22:17:01Z",
-   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Might Be The Best Bird-Watching Game Ever Made",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-might-be-the-best-bird-watching-game-ever-made/",
-   "date": "2026-11-30T21:11:57Z",
-   "summary": "There's a lot to do in Grand Theft Auto 6, Rockstar Games' hottest open-world crime sim.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
-   "date": "2026-11-30T21:02:40Z",
-   "summary": "GTA 6 's record-breaking success has extended well beyond the game itself.",
    "label": "Rumour"
   }
  ]
