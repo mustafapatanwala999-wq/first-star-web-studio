@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:45:09Z",
+ "generated_at": "2026-12-03T18:55:45Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "Polygon",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "All makeup magazine locations for Lucia in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
+   "date": "2026-12-03T18:52:15Z",
+   "summary": "You can unlock additional makeup styles for Lucia if you scan the right magazines in GTA 6.",
+   "label": "Rumour"
+  },
+  {
+   "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
+   "date": "2026-12-03T18:44:34Z",
+   "summary": "It's a real blast from the past.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
    "source": "Polygon",
@@ -126,14 +142,6 @@
    "url": "https://www.purexbox.com/news/2026/12/the-gta-6-physical-map-is-now-available-from-rockstar-games",
    "date": "2026-12-03T17:08:00Z",
    "summary": "Be warned of the shipping costs though. Today's the day for the GTA 6 physical map!",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find the Karin Contender in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-karin-contender-location-where-to-find-grand-theft-auto/",
-   "date": "2026-12-03T16:56:18Z",
-   "summary": "This guide explains where players can find the Karin Contender vehicle in GTA 6.",
    "label": "Rumour"
   },
   {
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
    "date": "2026-12-01T15:18:20Z",
    "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
-   "date": "2026-12-01T13:37:20Z",
-   "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
    "label": "Rumour"
   }
  ]
