@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:54:30Z",
+ "generated_at": "2026-12-03T16:05:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 29
+   "kept": 28
   },
   {
    "name": "PC Gamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "I learned to love GTA 6's Criminal Profile system after staining my car with blood in a brutal fight",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-staining-my-car-with-blood-ive-realized-gta-6s-shifting-criminal-profile-helps-shape-my-story-rather-than-being-a-punishment/",
+   "date": "2026-12-03T16:00:00Z",
+   "summary": "Grand Theft Auto 6 doesn’t punish violence, but allows explosive moments to tell a story",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: How to meet the Cool Jet Ski Dog, all rewards",
    "source": "VGC",
@@ -334,14 +342,6 @@
    "url": "https://www.purexbox.com/news/2026/12/gta-6-is-influencing-loads-of-games-to-climb-the-xbox-charts-right-now",
    "date": "2026-12-02T17:00:00Z",
    "summary": "There's been a big spike in GTA and Red Dead interest.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find all of Wyman's cars in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/",
-   "date": "2026-12-02T16:41:30Z",
-   "summary": "Get into some classic car restoration and help repair a few of Wyman's cars in GTA 6 Ultimate Edition",
    "label": "Rumour"
   },
   {
