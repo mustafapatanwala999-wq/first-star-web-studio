@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:43:39Z",
+ "generated_at": "2026-12-03T13:54:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over $600,000 Claude AI exploit",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+   "date": "2026-12-03T13:52:45Z",
+   "summary": "The developer behind an unofficial GTA 6 PC port has allegedly been arrested after exploiting a vulnerability in Claude AI.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/",
+   "date": "2026-12-03T13:51:59Z",
+   "summary": "Rockstar's game has sold nearly physical 250,000 copies in Japan",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: All Randy’s Wish List car locations",
    "source": "VGC",
@@ -361,14 +377,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
-   "date": "2026-12-02T16:42:53Z",
-   "summary": "What is the Fresh Evidence Puzzle Solution?",
-   "label": "Rumour"
-  },
-  {
    "title": "Where to find all of Wyman's cars in GTA 6",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/",
@@ -534,14 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-convinced-jason-and-lucia-actors-are-dating-in-real-life-3433011/",
    "date": "2026-12-01T14:56:07Z",
    "summary": "GTA 6 fans are convinced that Dylan Rourke and Manni L.",
-   "label": "Rumour"
-  },
-  {
-   "title": "YouTuber reveals what GTA 6 police do when they’re not chasing you",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/youtuber-reveals-what-gta-6-police-do-when-theyre-not-chasing-you-3432984/",
-   "date": "2026-12-01T14:06:03Z",
-   "summary": "A YouTuber has revealed what police in Grand Theft Auto 6 actually do when they’re not chasing Jason and Lucia after he followed them for a good bit.",
    "label": "Rumour"
   }
  ]
