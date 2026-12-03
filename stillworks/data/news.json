@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:03:18Z",
+ "generated_at": "2026-12-03T18:13:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
+   "date": "2026-12-03T18:06:53Z",
+   "summary": "GTA 6 was rumored to have had more than two protagonists in early development, and Rockstar confirmed that to be accurate in a recent interview",
+   "label": "Confirmed"
+  },
   {
    "title": "GTA 6 Cash Injections mission walkthrough",
    "source": "VGC",
@@ -534,14 +542,6 @@
    "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
    "date": "2026-12-01T13:30:00Z",
    "summary": "Comparisons to GTA's speedy PS2-era development.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
-   "date": "2026-11-30T22:17:01Z",
-   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
    "label": "Rumour"
   }
  ]
