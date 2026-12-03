@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:10:55Z",
+ "generated_at": "2026-12-03T17:21:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -65,11 +65,19 @@
  ],
  "items": [
   {
+   "title": "GTA 6 PC Port Dev Allegedly Arrested in $600,000 Case",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-pc-port-dev-allegedly-arrested-600000-case/",
+   "date": "2026-12-03T17:17:13Z",
+   "summary": "The founder of Leonida Legacy, a GTA 6 PC port, was allegedly arrested for a Claude exploit causing $600,000 in damages.",
+   "label": "Rumour"
+  },
+  {
    "title": "The GTA 6 Physical Map Is Now Available From Rockstar Games",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/12/the-gta-6-physical-map-is-now-available-from-rockstar-games",
    "date": "2026-12-03T17:08:00Z",
-   "summary": "If you'd prefer not to download it. Today's the day for the GTA 6 physical map!",
+   "summary": "Be warned of the shipping costs though. Today's the day for the GTA 6 physical map!",
    "label": "Rumour"
   },
   {
