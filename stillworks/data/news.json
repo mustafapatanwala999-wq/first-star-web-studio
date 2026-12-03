@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:01:27Z",
+ "generated_at": "2026-12-03T15:11:57Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 28
+   "kept": 29
   },
   {
    "name": "PC Gamer",
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+   "date": "2026-12-03T15:05:00Z",
+   "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
+   "label": "Rumour"
+  },
   {
    "title": "How to Get Hurricanes, Thunderstorms & Rain in GTA 6—All Weather Conditions, Explained",
    "source": "Insider Gaming",
@@ -110,14 +118,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
    "date": "2026-12-03T12:40:43Z",
    "summary": "Alongside the, um, striking Lustrous Toros in GTA 6, there are a few other places you can boost this car",
-   "label": "Rumour"
-  },
-  {
-   "title": "Why Can’t You Get Into The Casinos in GTA 6? Locked Casino Reason, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-casino-why-cant-you-access-locked-reason/",
-   "date": "2026-12-03T12:33:34Z",
-   "summary": "There are two major casino locations in GTA 6, but you can't access either.",
    "label": "Rumour"
   },
   {
@@ -246,14 +246,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license",
    "date": "2026-12-03T01:30:00Z",
    "summary": "Turn it up. GTA 6’s soundtrack is outrageously enormous.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/",
-   "date": "2026-12-03T01:16:15Z",
-   "summary": "Open the Janjak's Garage safe with this guide",
    "label": "Rumour"
   },
   {
@@ -542,6 +534,14 @@
    "url": "https://www.gamespot.com/articles/gta-6-might-be-the-best-bird-watching-game-ever-made/",
    "date": "2026-11-30T21:11:57Z",
    "summary": "There's a lot to do in Grand Theft Auto 6, Rockstar Games' hottest open-world crime sim.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6s-perfect-first-heist-is-burdened-by-one-imperfect-minigame/",
+   "date": "2026-11-30T20:20:31Z",
+   "summary": "Chapter 3 of Grand Theft Auto 6 ends with a banger of a mission, one that has Jason and Lucia participate in an elaborately planned bank robbery.",
    "label": "Rumour"
   }
  ]
