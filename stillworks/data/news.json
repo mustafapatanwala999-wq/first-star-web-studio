@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:08:30Z",
+ "generated_at": "2026-12-03T01:18:57Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Polygon",
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/",
+   "date": "2026-12-03T01:16:15Z",
+   "summary": "Open the Janjak's Garage safe with this guide",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
+   "date": "2026-12-03T01:06:17Z",
+   "summary": "A number of other factors led to the vote failing, including the timing and concerns over expected GTA 6 bonuses.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 almost had 3 heroes, says Rockstar's Rob Nelson, but Jason and Lucia was \"the a-ha moment\"",
    "source": "GamesRadar+",
@@ -526,22 +542,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/",
    "date": "2026-12-01T11:42:58Z",
    "summary": "A Grand Theft Auto 6 writer has explained how Rockstar made the game’s criminals “relatable” despite being “undeniably reprehensible” too.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Drains PS5 Controller's Battery Faster Than Other Games",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6-drains-ps5-controllers-battery-faster-than-other-games",
-   "date": "2026-12-01T02:00:00Z",
-   "summary": "That'll be all the immersion. It shouldn’t be a huge surprise you find yourself charging your DualSense more while playing GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts",
-   "date": "2026-12-01T01:00:00Z",
-   "summary": "\"I hear there are some good tunes\". Carly Rae Jepsen’s underrated ‘ Run Away with Me ’ is back in the charts over a decade after it first released, and it’s…",
    "label": "Rumour"
   }
  ]
