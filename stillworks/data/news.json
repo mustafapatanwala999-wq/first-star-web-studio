@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:14:59Z",
+ "generated_at": "2026-12-03T23:25:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA…",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+   "date": "2026-12-03T23:18:34Z",
+   "summary": "Well, there it is.",
+   "label": "Rumour"
+  },
   {
    "title": "How to rob ATMs in GTA 6",
    "source": "Polygon",
