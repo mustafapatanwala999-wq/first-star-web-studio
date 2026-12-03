@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:27:41Z",
+ "generated_at": "2026-12-03T16:38:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -94,14 +94,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
    "date": "2026-12-03T15:05:00Z",
    "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Get Hurricanes, Thunderstorms & Rain in GTA 6—All Weather Conditions, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/hurricanes-thunderstorms-gta-6/",
-   "date": "2026-12-03T14:20:08Z",
-   "summary": "Inclement weather conditions are very possible in GTA 6, but seeing the game's thunderstorms and hurricanes can be a struggle.",
    "label": "Rumour"
   },
   {
