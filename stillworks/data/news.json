@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:27:16Z",
+ "generated_at": "2026-12-04T22:37:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -86,14 +86,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
    "date": "2026-12-04T20:07:24Z",
    "summary": "Victor Hugo, Albert Camus, and Rockstar walk into a bar",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
-   "date": "2026-12-04T20:00:18Z",
-   "summary": "There are many ways to be irresponsible in GTA 6, but gambling isn't one of them.",
    "label": "Rumour"
   },
   {
