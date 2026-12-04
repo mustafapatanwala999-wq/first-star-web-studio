@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:45:15Z",
+ "generated_at": "2026-12-04T11:00:37Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 28
+   "kept": 26
   },
   {
    "name": "PC Gamer",
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 6
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Pure Xbox",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,30 @@
   }
  ],
  "items": [
+  {
+   "title": "How To Do The Bike Glitch in GTA 6—Flying BMX Trick, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-do-the-bike-glitch-in-gta-6-flying-bmx-trick-explained/",
+   "date": "2026-12-04T10:49:35Z",
+   "summary": "There's a new GTA 6 flying BMX trick that people are trying online.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar reveals popular GTA 6 storyline was almost cut before launch",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-reveals-popular-gta-6-storyline-was-almost-cut-before-launch-3433877/",
+   "date": "2026-12-04T10:20:48Z",
+   "summary": "Rockstar Games almost cut one of Grand Theft Auto 6’s most popular storylines with Lucia before launch, as it had a “huge script” to go through.",
+   "label": "Confirmed"
+  },
+  {
+   "title": "When to sell Audacity coin in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
+   "date": "2026-12-04T10:17:08Z",
+   "summary": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
+   "label": "Rumour"
+  },
   {
    "title": "How to get the Gallivanter Baller ST-D in GTA 6",
    "source": "PC Gamer",
@@ -193,22 +217,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/",
-   "date": "2026-12-03T13:51:59Z",
-   "summary": "Rockstar's game has sold nearly physical 250,000 copies in Japan",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: All Randy’s Wish List car locations",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
-   "date": "2026-12-03T13:00:03Z",
-   "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "Where to steal a GTA 6 Pegassi Toros for Randy",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
@@ -329,14 +337,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 actor under Rockstar NDA records the moment he finally gets to tell his son he's in the game",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-actor-under-rockstar-nda-records-the-moment-he-finally-gets-to-tell-his-son-hes-in-the-game-ive-been-waiting-5-years-to-tell-him/",
-   "date": "2026-12-02T22:21:34Z",
-   "summary": "Wholesome stuff, indeed",
-   "label": "Rumour"
-  },
-  {
    "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
@@ -374,14 +374,6 @@
    "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
    "date": "2026-12-02T16:02:57Z",
    "summary": "Grand Theft Auto 6 has been out for almost two weeks, and it's selling like hotcakes.",
-   "label": "Rumour"
-  },
-  {
-   "title": "'No Disc, No Buy': GTA 6's Code-in-Box Is Already USA's Biggest Physical Release of 2026",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026",
-   "date": "2026-12-02T16:00:00Z",
-   "summary": "In fact, it's the biggest since Tears of the Kingdom.",
    "label": "Rumour"
   },
   {
