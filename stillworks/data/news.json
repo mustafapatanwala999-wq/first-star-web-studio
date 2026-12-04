@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:25:55Z",
+ "generated_at": "2026-12-04T15:36:31Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6: Ocelot Jugular vehicle location",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-ocelot-jugular-vehicle-location/",
+   "date": "2026-12-04T15:30:06Z",
+   "summary": "How to find an Ocelot Jugular that respawns over time in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 modder uncovers map that looks like Liberty City hiding in a minigame, building up DLC hopes",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
+   "date": "2026-12-04T15:29:08Z",
+   "summary": "Rockstar is just flexing at this point",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
    "source": "GameSpot",
@@ -278,14 +294,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
    "date": "2026-12-03T12:17:41Z",
    "summary": "\"PlayStation's marketing deal helped here\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "With GTA 6, Rockstar wanted \"to make money matter again,\" and Red Dead 2 helped it figure out how",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how/",
-   "date": "2026-12-03T12:07:26Z",
-   "summary": "\"",
    "label": "Rumour"
   },
   {
