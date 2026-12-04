@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:45:47Z",
+ "generated_at": "2026-12-04T20:28:01Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "name": "PC Gamer",
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -65,6 +65,62 @@
  ],
  "items": [
   {
+   "title": "GTA 6 development archives will be preserved at the National Library of France",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+   "date": "2026-12-04T20:07:24Z",
+   "summary": "Victor Hugo, Albert Camus, and Rockstar walk into a bar",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
+   "date": "2026-12-04T20:00:18Z",
+   "summary": "There are many ways to be irresponsible in GTA 6, but gambling isn't one of them.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Sheriff compares ramming stolen school bus to GTA 6 after student leads police on high-speed chase",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/sheriff-compares-ramming-stolen-school-bus-to-gta-6-after-student-leads-police-on-high-speed-chase-3434062/",
+   "date": "2026-12-04T19:39:43Z",
+   "summary": "An Arizona sheriff compared a high school student’s alleged crime spree to GTA 6 after the teen stole a school bus and led police on a high-speed chase.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
+   "date": "2026-12-04T19:25:17Z",
+   "summary": "In Grand Theft Auto 6, further through the story, you're met with a decision that you might need to make in a split second.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+   "date": "2026-12-04T19:12:30Z",
+   "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Forget the Main Missions, These 6 GTA Minigames Are Better",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/best-gta-minigames-ranked/",
+   "date": "2026-12-04T19:00:21Z",
+   "summary": "Grand Theft Auto 6 brought a selection of great new minigames, and its not the only GTA that has them.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+   "date": "2026-12-04T17:43:16Z",
+   "summary": "There are over 1,000 enterable buildings in GTA 6, and this is how to identify them on the map",
+   "label": "Rumour"
+  },
+  {
    "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
@@ -78,14 +134,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
    "date": "2026-12-04T17:27:10Z",
    "summary": "How to become a Sahara Delivery Driver in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
-   "date": "2026-12-04T17:13:24Z",
-   "summary": "Grand Theft Auto 6 is getting a new album based on tracks from CircoLoco Records.",
    "label": "Rumour"
   },
   {
@@ -193,14 +241,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6—All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables/",
-   "date": "2026-12-04T13:21:41Z",
-   "summary": "Here’s a guide to finding the Chatfield Storage & Logistics illegal operation in GTA 6 and grabbing all its key valuables.",
-   "label": "Rumour"
-  },
-  {
    "title": "How to find a nile monitor in GTA 6",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
@@ -214,14 +254,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
    "date": "2026-12-04T12:55:50Z",
    "summary": "Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "Can You Get Jason’s Car Back in GTA 6? Hidden Garage Location, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained/",
-   "date": "2026-12-04T12:53:04Z",
-   "summary": "If you're trying to find Jason's original car in GTA 6, you won't need to look for, but you do have a massive task to accomplish first...",
    "label": "Rumour"
   },
   {
@@ -257,14 +289,6 @@
    "label": "Confirmed"
   },
   {
-   "title": "When to sell Audacity coin in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
-   "date": "2026-12-04T10:17:08Z",
-   "summary": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
-   "label": "Rumour"
-  },
-  {
    "title": "How to get the Gallivanter Baller ST-D in GTA 6",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
@@ -286,14 +310,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
    "date": "2026-12-03T23:18:34Z",
    "summary": "Well, there it is.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find One-Eyed Willie's in GTA 6 for unique vehicle customizations",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/",
-   "date": "2026-12-03T17:32:23Z",
-   "summary": "The GTA 6 One-Eyed Willie's Mod Shop is exclusive to the Ultimate Edition and provides bespoke mystery paint jobs for all vehicles",
    "label": "Rumour"
   },
   {
@@ -425,14 +441,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Ex-bank robber who spent 20 years in prison points out what GTA 6 gets wrong about heists",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/ex-bank-robber-who-spent-20-years-in-prison-points-out-what-gta-6-gets-wrong-about-heists-3433351/",
-   "date": "2026-12-02T12:52:00Z",
-   "summary": "A former bank robber who spent 20 years in prison has weighed in on GTA 6’s heists, picking apart everything from how people react when Jason and Lucia pull a…",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
@@ -478,14 +486,6 @@
    "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
    "date": "2026-12-01T15:18:20Z",
    "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
-   "date": "2026-12-01T13:37:20Z",
-   "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
    "label": "Rumour"
   }
  ]
