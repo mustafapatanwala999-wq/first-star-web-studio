@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:58:23Z",
+ "generated_at": "2026-12-04T01:08:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 cheats: All the codes and how to unlock them",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/",
+   "date": "2026-12-04T01:01:39Z",
+   "summary": "All 61 GTA 6 cheats and how to unlock them, including player, combat, vehicle, environment and screen filter cheats.",
+   "label": "Rumour"
+  },
   {
    "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA…",
    "source": "PC Gamer",
