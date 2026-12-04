@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:36:31Z",
+ "generated_at": "2026-12-04T15:46:54Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to get a GTA 6 Benefactor Dubsta for Randy",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-benefactor-dubsta/",
+   "date": "2026-12-04T15:35:36Z",
+   "summary": "When you're looking for the GTA 6 Benefacta Dubsta to check off Randy's list, here's where to go",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: Ocelot Jugular vehicle location",
    "source": "VGC",
@@ -286,14 +294,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
    "date": "2026-12-03T12:40:43Z",
    "summary": "Alongside the, um, striking Lustrous Toros in GTA 6, there are a few other places you can boost this car",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 surpasses $5 billion in revenue, analyst says – with nearly 80% coming from PS5 alone",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
-   "date": "2026-12-03T12:17:41Z",
-   "summary": "\"PlayStation's marketing deal helped here\"",
    "label": "Rumour"
   },
   {
