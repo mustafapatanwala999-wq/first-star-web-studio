@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:03:03Z",
+ "generated_at": "2026-12-04T17:14:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Marvel's Iron Man physical release will have an actual disc, not a GTA 6-style code-in-box",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/action/marvels-iron-man-physical-release-will-have-an-actual-disc-not-a-gta-6-style-code-in-box/",
+   "date": "2026-12-04T17:02:05Z",
+   "summary": "It releases before Sony's cutoff, but it's still good to know",
+   "label": "Rumour"
+  },
   {
    "title": "CoD streamer refunds GTA 6 over her “morals” as clips struggling with controls go viral",
    "source": "Dexerto",
@@ -278,14 +286,6 @@
    "url": "https://www.purexbox.com/news/2026/12/the-gta-6-physical-map-is-now-available-from-rockstar-games",
    "date": "2026-12-03T17:08:00Z",
    "summary": "Be warned of the shipping costs though. Today's the day for the GTA 6 physical map!",
-   "label": "Rumour"
-  },
-  {
-   "title": "I learned to love GTA 6's Criminal Profile system after staining my car with blood in a brutal fight",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-staining-my-car-with-blood-ive-realized-gta-6s-shifting-criminal-profile-helps-shape-my-story-rather-than-being-a-punishment/",
-   "date": "2026-12-03T16:00:00Z",
-   "summary": "Grand Theft Auto 6 doesn’t punish violence, but allows explosive moments to tell a story",
    "label": "Rumour"
   },
   {
