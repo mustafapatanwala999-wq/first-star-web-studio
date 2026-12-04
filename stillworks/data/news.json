@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:28:01Z",
+ "generated_at": "2026-12-04T21:56:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
+   "date": "2026-12-04T21:08:20Z",
+   "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Audacity stock mission location and best time to sell in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
+   "date": "2026-12-04T20:55:41Z",
+   "summary": "Here's how to start the Papa Audacity quest line in GTA 6 and when you should sell your DacityCoins.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 development archives will be preserved at the National Library of France",
    "source": "GamesRadar+",
@@ -105,27 +121,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Forget the Main Missions, These 6 GTA Minigames Are Better",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/best-gta-minigames-ranked/",
-   "date": "2026-12-04T19:00:21Z",
-   "summary": "Grand Theft Auto 6 brought a selection of great new minigames, and its not the only GTA that has them.",
-   "label": "Rumour"
-  },
-  {
    "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
    "date": "2026-12-04T17:43:16Z",
    "summary": "There are over 1,000 enterable buildings in GTA 6, and this is how to identify them on the map",
-   "label": "Rumour"
-  },
-  {
-   "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
-   "date": "2026-12-04T17:28:43Z",
-   "summary": "You can permanently boost the stats of Jason and Lucia in GTA 6 with some secret missions and methods, let's show you them.",
    "label": "Rumour"
   },
   {
@@ -182,14 +182,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
    "date": "2026-12-04T16:00:04Z",
    "summary": "Meet Dr Merle and complete The Final Flush",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete the Watson Bay Safehouse Illegal Operation in GTA 6—All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-watson-bay-safehouse-all-key-valuables/",
-   "date": "2026-12-04T15:50:28Z",
-   "summary": "Here’s a guide to finding the Watson Bay Safehouse illegal operation in GTA 6 and grabbing all its key valuables.",
    "label": "Rumour"
   },
   {
@@ -470,14 +462,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
    "date": "2026-12-01T17:09:37Z",
    "summary": "To state the obvious, Grand Theft Auto 6 made bank in just its first few days of release.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
-   "date": "2026-12-01T15:29:24Z",
-   "summary": "Somehow, Grand Theft Auto 6 's first-person glitch has returned, and it's a little easier to activate.",
    "label": "Rumour"
   },
   {
