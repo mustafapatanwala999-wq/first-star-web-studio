@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T15:03:56Z",
+ "generated_at": "2026-12-04T15:25:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
+   "date": "2026-12-04T15:13:10Z",
+   "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: Gang Panther location, secret Unique Animal",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
+   "date": "2026-12-04T15:04:00Z",
+   "summary": "How to find the Beaded Leonida Panther and more loot in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar wanted GTA 6 \"to be funny,\" but had to work out \"how to find satire in a post-satire world\"",
    "source": "GamesRadar+",
@@ -214,14 +230,6 @@
    "url": "https://www.purexbox.com/news/2026/12/the-gta-6-physical-map-is-now-available-from-rockstar-games",
    "date": "2026-12-03T17:08:00Z",
    "summary": "Be warned of the shipping costs though. Today's the day for the GTA 6 physical map!",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Fresh Evidence walkthrough: How to complete the puzzle",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-walkthrough-how-to-complete-the-puzzle/",
-   "date": "2026-12-03T16:14:30Z",
-   "summary": "How to complete the Fresh Evidence puzzle and complete the mission",
    "label": "Rumour"
   },
   {
