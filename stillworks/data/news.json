@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:24:40Z",
+ "generated_at": "2026-12-04T17:35:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 7
   },
   {
    "name": "GamesRadar+",
@@ -65,6 +65,22 @@
  ],
  "items": [
   {
+   "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
+   "date": "2026-12-04T17:28:43Z",
+   "summary": "You can permanently boost the stats of Jason and Lucia in GTA 6 with some secret missions and methods, let's show you them.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Full Sahara Driver secret mission walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+   "date": "2026-12-04T17:27:10Z",
+   "summary": "How to become a Sahara Delivery Driver in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
@@ -78,6 +94,14 @@
    "url": "https://www.gamesradar.com/games/action/marvels-iron-man-physical-release-will-have-an-actual-disc-not-a-gta-6-style-code-in-box/",
    "date": "2026-12-04T17:02:05Z",
    "summary": "It releases before Sony's cutoff, but it's still good to know",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 complete walkthrough hub",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+   "date": "2026-12-04T17:00:06Z",
+   "summary": "Everything you need to know to complete GTA 6",
    "label": "Rumour"
   },
   {
@@ -198,14 +222,6 @@
    "url": "https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained/",
    "date": "2026-12-04T12:53:04Z",
    "summary": "If you're trying to find Jason's original car in GTA 6, you won't need to look for, but you do have a massive task to accomplish first...",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables/",
-   "date": "2026-12-04T12:26:05Z",
-   "summary": "Here’s a guide to finding the Leonida Carrier Warehouse illegal operation in GTA 6 and grabbing all its key valuables.",
    "label": "Rumour"
   },
   {
