@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T02:52:49Z",
+ "generated_at": "2026-12-04T03:03:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Pure Xbox",
@@ -382,14 +382,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
    "date": "2026-12-02T15:00:00Z",
    "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
-   "date": "2026-12-02T14:30:00Z",
-   "summary": "Thanksgiving referenced in new radio ads.",
    "label": "Rumour"
   },
   {
