@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:08:32Z",
+ "generated_at": "2026-12-04T23:18:57Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
+   "date": "2026-12-04T23:13:16Z",
+   "summary": "Geoff Keighley announced The Music of Grand Theft Auto 6, a one-night-only live performance at The Game Awards on Thursday, December 10.",
+   "label": "Rumour"
+  },
   {
    "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
    "source": "GameSpot",
