@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:05:44Z",
+ "generated_at": "2026-12-04T04:16:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to get the Ascot Paragon in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+   "date": "2026-12-04T04:09:36Z",
+   "summary": "Randy's request sends you to the cultish grounds of Chateau Cellerica.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 cheats: All the codes and how to unlock them",
    "source": "VGC",
