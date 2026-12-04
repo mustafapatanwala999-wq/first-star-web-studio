@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:14:12Z",
+ "generated_at": "2026-12-04T17:24:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+   "date": "2026-12-04T17:13:24Z",
+   "summary": "Grand Theft Auto 6 is getting a new album based on tracks from CircoLoco Records.",
+   "label": "Rumour"
+  },
   {
    "title": "Marvel's Iron Man physical release will have an actual disc, not a GTA 6-style code-in-box",
    "source": "GamesRadar+",
