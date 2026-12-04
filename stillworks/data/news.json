@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-04T12:19:46Z",
+ "generated_at": "2026-12-04T15:03:56Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 26
+   "kept": 24
   },
   {
    "name": "PC Gamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -40,12 +40,12 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Insider Gaming",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -65,20 +65,68 @@
  ],
  "items": [
   {
-   "title": "Where is the ‘Alien Building’ in GTA 6? Alien Bunker Code & Puzzle, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained/",
-   "date": "2026-12-04T11:28:21Z",
-   "summary": "There's a secret alien bunker in GTA 6, but where is it, what's the code to get in, and how do you resolve the puzzle inside?",
+   "title": "Rockstar wanted GTA 6 \"to be funny,\" but had to work out \"how to find satire in a post-satire world\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-be-funny-but-had-to-work-out-how-to-find-satire-in-a-post-satire-world/",
+   "date": "2026-12-04T14:54:26Z",
+   "summary": "\"We're all older now, and especially now, nihilism just felt like a poor fit\"",
    "label": "Rumour"
   },
   {
-   "title": "Where To Find Lucia’s Original ‘Leak’ Outfit in GTA 6",
+   "title": "How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6—All Key Valuables",
    "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/",
-   "date": "2026-12-04T11:02:22Z",
-   "summary": "Lucia's iconic blue and pink 'leak outfit' from GTA 6 can be bought in a cheap and easy store, but where is it?",
-   "label": "Leak"
+   "url": "https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables/",
+   "date": "2026-12-04T13:21:41Z",
+   "summary": "Here’s a guide to finding the Chatfield Storage & Logistics illegal operation in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to find a nile monitor in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
+   "date": "2026-12-04T13:07:06Z",
+   "summary": "Here's where you need to look to find Nile monitors for Bret in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: Full Giant Crab mission walkthrough, secret Unique Animal",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+   "date": "2026-12-04T12:55:50Z",
+   "summary": "Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Can You Get Jason’s Car Back in GTA 6? Hidden Garage Location, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained/",
+   "date": "2026-12-04T12:53:04Z",
+   "summary": "If you're trying to find Jason's original car in GTA 6, you won't need to look for, but you do have a massive task to accomplish first...",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables/",
+   "date": "2026-12-04T12:26:05Z",
+   "summary": "Here’s a guide to finding the Leonida Carrier Warehouse illegal operation in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 had to draw the line with realism to avoid \"boring\" features, says Rockstar boss",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay/",
+   "date": "2026-12-04T12:25:16Z",
+   "summary": "Moments of role-play have to feel \"additive,\" otherwise they \"would be an annoying level of realism\"",
+   "label": "Confirmed"
+  },
+  {
+   "title": "Where to get a GTA 6 Bravado Banshee for Randy",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/",
+   "date": "2026-12-04T12:15:12Z",
+   "summary": "If you're looking to pick up a Bravado Banshee in GTA 6, there's one in particular that I recommend",
+   "label": "Rumour"
   },
   {
    "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
@@ -86,14 +134,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882/",
    "date": "2026-12-04T10:49:46Z",
    "summary": "Take-Two has hinted at a possible GTA 6 PC release in a GitHub takedown notice targeting a project that aimed to run the game on PC.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Do The Bike Glitch in GTA 6—Flying BMX Trick, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-do-the-bike-glitch-in-gta-6-flying-bmx-trick-explained/",
-   "date": "2026-12-04T10:49:35Z",
-   "summary": "There's a new GTA 6 flying BMX trick that people are trying online.",
    "label": "Rumour"
   },
   {
@@ -193,14 +233,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6: How to meet the Cool Jet Ski Dog, all rewards",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-cool-dog-jet-ski-rewards/",
-   "date": "2026-12-03T15:39:12Z",
-   "summary": "How to meet the jet ski-riding Cool Dog in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
@@ -257,14 +289,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 showing people in love \"became the most subversive thing\" Rockstar could do \"in a polarized world\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/",
-   "date": "2026-12-03T11:48:24Z",
-   "summary": "In a world of hate, Grand Theft Auto is bringing the love",
-   "label": "Rumour"
-  },
-  {
    "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
@@ -278,14 +302,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes",
    "date": "2026-12-03T11:45:00Z",
    "summary": "00 available now. Sony has issued yet another PS5 firmware update for owners to download today, and it's also the first since the release of GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "What is the safe code for La Cascara Motel Lieutenant Room in GTA 6?",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
-   "date": "2026-12-03T11:22:51Z",
-   "summary": "La Cascara Motel has a safe on the top floor, in the Lieutenant Room",
    "label": "Rumour"
   },
   {
@@ -313,14 +329,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 almost had 3 heroes, says Rockstar's Rob Nelson, but Jason and Lucia was \"the a-ha moment\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/",
-   "date": "2026-12-03T01:01:34Z",
-   "summary": "'\"",
-   "label": "Confirmed"
-  },
-  {
    "title": "GTA 6 Had a Profound Impact on Other AAA PS5 Games",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games",
@@ -342,14 +350,6 @@
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
    "date": "2026-12-02T20:26:20Z",
    "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Poll: Vote for Your PS5 Game of the Month (November 2026)",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-month-november-2026",
-   "date": "2026-12-02T18:00:00Z",
-   "summary": "Decide Push Square's GOTM. Right, before we even begin, I want to make something very clear: GTA 6 wasn't the only PS5 game to release in November.",
    "label": "Rumour"
   },
   {
@@ -417,22 +417,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 fans convinced parts of map were cut “super late” before release",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-fans-convinced-parts-of-map-were-cut-super-late-before-release-3433271/",
-   "date": "2026-12-02T10:06:43Z",
-   "summary": "Grand Theft Auto 6 fans are convinced that parts of the Leonida map were changed “super late” into development, as they’ve spotted changes between the release…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Unofficial GTA 6 PC port braces for legal takedown after dev maxes out their company’s Claude subscription",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
-   "date": "2026-12-01T21:21:23Z",
-   "summary": "Foxhound’s developer lost access to Claude at work and is now setting up a backup for the GTA 6 fan port’s Discord after Take-Two targeted related projects.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
@@ -470,22 +454,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
    "date": "2026-12-01T13:37:20Z",
    "summary": "5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar Plans 'Sideways Expansion' For Grand Theft Auto 6, Not Just GTA 6 Online",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
-   "date": "2026-12-01T13:30:00Z",
-   "summary": "Comparisons to GTA's speedy PS2-era development.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
-   "date": "2026-11-30T22:17:01Z",
-   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
    "label": "Rumour"
   }
  ]
