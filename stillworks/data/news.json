@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:00:37Z",
+ "generated_at": "2026-12-04T11:30:03Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Insider Gaming",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -65,11 +65,11 @@
  ],
  "items": [
   {
-   "title": "How To Do The Bike Glitch in GTA 6—Flying BMX Trick, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-do-the-bike-glitch-in-gta-6-flying-bmx-trick-explained/",
-   "date": "2026-12-04T10:49:35Z",
-   "summary": "There's a new GTA 6 flying BMX trick that people are trying online.",
+   "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882/",
+   "date": "2026-12-04T10:49:46Z",
+   "summary": "Take-Two has hinted at a possible GTA 6 PC release in a GitHub takedown notice targeting a project that aimed to run the game on PC.",
    "label": "Rumour"
   },
   {
@@ -126,14 +126,6 @@
    "url": "https://www.polygon.com/gta-6-how-to-rob-atms-grand-theft-auto/",
    "date": "2026-12-03T22:40:30Z",
    "summary": "Robbing ATMs in GTA 6 requires a special truck mod and an item to disable dye packs, but you can rob ATMs on foot, too",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Tops Famitsu Japan Sales Chart for a Second Week",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-famitsu-japan-sales-second-week/",
-   "date": "2026-12-03T22:23:15Z",
-   "summary": "GTA 6 sold an estimated 48,124 copies in Japan from Nov.",
    "label": "Rumour"
   },
   {
