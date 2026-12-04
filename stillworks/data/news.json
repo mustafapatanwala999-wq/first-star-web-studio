@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:08:09Z",
+ "generated_at": "2026-12-04T16:19:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -65,11 +65,35 @@
  ],
  "items": [
   {
+   "title": "CoD streamer refunds GTA 6 over her “morals” as clips struggling with controls go viral",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/cod-streamer-refunds-gta-6-over-her-morals-as-clips-struggling-with-controls-go-viral-3434012/",
+   "date": "2026-12-04T16:17:07Z",
+   "summary": "Streamer PrincessUnicorn has decided to return GTA 6 after five hours, citing content concerns as clips of her struggling with its controls go viral.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+   "date": "2026-12-04T16:08:57Z",
+   "summary": "How to open the Frampton Islands bunker",
+   "label": "Rumour"
+  },
+  {
    "title": "Where to find a GTA 6 Buckingham Jubilee for Randy",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buckingham-jubilee/",
    "date": "2026-12-04T16:03:56Z",
    "summary": "You can pick up a bubblegum pink version of the British-inspired Buckingham Jubilee in GTA 6 - here's where",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
+   "date": "2026-12-04T16:00:04Z",
+   "summary": "Meet Dr Merle and complete The Final Flush",
    "label": "Rumour"
   },
   {
@@ -225,27 +249,11 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 cheats: All the codes and how to unlock them",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/",
-   "date": "2026-12-04T01:01:39Z",
-   "summary": "All 61 GTA 6 cheats and how to unlock them, including player, combat, vehicle, environment and screen filter cheats.",
-   "label": "Rumour"
-  },
-  {
    "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA…",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
    "date": "2026-12-03T23:18:34Z",
    "summary": "Well, there it is.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Cash Injections mission walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough/",
-   "date": "2026-12-03T17:44:09Z",
-   "summary": "Here's how to complete Cash Injection with Nate in GTA 6",
    "label": "Rumour"
   },
   {
