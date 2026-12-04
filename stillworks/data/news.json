@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:50:54Z",
+ "generated_at": "2026-12-04T12:19:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -142,14 +142,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
    "date": "2026-12-03T23:18:34Z",
    "summary": "Well, there it is.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to rob ATMs in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-how-to-rob-atms-grand-theft-auto/",
-   "date": "2026-12-03T22:40:30Z",
-   "summary": "Robbing ATMs in GTA 6 requires a special truck mod and an item to disable dye packs, but you can rob ATMs on foot, too",
    "label": "Rumour"
   },
   {
