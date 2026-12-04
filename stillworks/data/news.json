@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:19:23Z",
+ "generated_at": "2026-12-04T16:30:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 24
+   "kept": 23
   },
   {
    "name": "PC Gamer",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -350,14 +350,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
    "date": "2026-12-03T09:32:20Z",
    "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Ridiculous Soundtrack Cost $16 Million to License",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license",
-   "date": "2026-12-03T01:30:00Z",
-   "summary": "Turn it up. GTA 6’s soundtrack is outrageously enormous.",
    "label": "Rumour"
   },
   {
