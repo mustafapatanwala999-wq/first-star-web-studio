@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:57:32Z",
+ "generated_at": "2026-12-05T19:07:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -110,14 +110,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
    "date": "2026-12-05T14:46:05Z",
    "summary": "\"It's lots of different scenarios\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "The 5 Best GTA 6 Story Missions, Ranked",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-best-missions-ranked/",
-   "date": "2026-12-05T13:00:19Z",
-   "summary": "Grand Theft Auto 6 features 100 thrilling story missions.",
    "label": "Rumour"
   },
   {
