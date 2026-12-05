@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:51:57Z",
+ "generated_at": "2026-12-05T16:07:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,30 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
+   "date": "2026-12-05T15:53:48Z",
+   "summary": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
+   "date": "2026-12-05T15:29:00Z",
+   "summary": "A master guide on how to find every single car location in GTA 6 on Randy's wishlist.",
+   "label": "Rumour"
+  },
+  {
+   "title": "The Walking Dead Star Reveals GTA 6 Role",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal/",
+   "date": "2026-12-05T15:16:13Z",
+   "summary": "One of the most beloved actors from The Walking Dead has confirmed they provided days of voice work for GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "Game of the Month: Grand Theft Auto 6 (November 2026)",
    "source": "Push Square",
@@ -134,14 +158,6 @@
    "url": "https://www.dexerto.com/gta/sheriff-compares-ramming-stolen-school-bus-to-gta-6-after-student-leads-police-on-high-speed-chase-3434062/",
    "date": "2026-12-04T19:39:43Z",
    "summary": "An Arizona sheriff compared a high school student’s alleged crime spree to GTA 6 after the teen stole a school bus and led police on a high-speed chase.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
-   "date": "2026-12-04T19:25:17Z",
-   "summary": "In Grand Theft Auto 6, further through the story, you're met with a decision that you might need to make in a split second.",
    "label": "Rumour"
   },
   {
