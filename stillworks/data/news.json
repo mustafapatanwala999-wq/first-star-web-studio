@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:18:26Z",
+ "generated_at": "2026-12-05T19:28:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+   "date": "2026-12-05T19:00:00Z",
+   "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the…",
+   "label": "Rumour"
+  },
   {
    "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
    "source": "PC Gamer",
@@ -478,14 +486,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
    "date": "2026-12-01T18:01:30Z",
    "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
-   "date": "2026-12-01T17:09:37Z",
-   "summary": "To state the obvious, Grand Theft Auto 6 made bank in just its first few days of release.",
    "label": "Rumour"
   },
   {
