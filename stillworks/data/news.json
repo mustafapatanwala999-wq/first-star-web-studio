@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:41:35Z",
+ "generated_at": "2026-12-05T14:51:57Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Game of the Month: Grand Theft Auto 6 (November 2026)",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/features/game-of-the-month-grand-theft-auto-6-november-2026",
+   "date": "2026-12-05T15:00:00Z",
+   "summary": "As voted by you. Right, before we even begin, I want to make something very clear: GTA 6 wasn't the only PS5 game to release in November.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+   "date": "2026-12-05T14:46:05Z",
+   "summary": "\"It's lots of different scenarios\"",
+   "label": "Rumour"
+  },
   {
    "title": "The 5 Best GTA 6 Story Missions, Ranked",
    "source": "Polygon",
@@ -263,14 +279,6 @@
    "date": "2026-12-04T12:55:50Z",
    "summary": "Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab in Grand Theft Auto 6",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 had to draw the line with realism to avoid \"boring\" features, says Rockstar boss",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay/",
-   "date": "2026-12-04T12:25:16Z",
-   "summary": "Moments of role-play have to feel \"additive,\" otherwise they \"would be an annoying level of realism\"",
-   "label": "Confirmed"
   },
   {
    "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
