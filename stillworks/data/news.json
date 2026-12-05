@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:07:11Z",
+ "generated_at": "2026-12-05T17:10:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+   "date": "2026-12-05T17:00:00Z",
+   "summary": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
    "source": "Polygon",
