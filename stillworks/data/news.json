@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:00:13Z",
+ "generated_at": "2026-12-05T14:10:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -39,8 +39,8 @@
   },
   {
    "name": "Push Square",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -78,6 +78,14 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/",
    "date": "2026-12-05T12:49:18Z",
    "summary": "\"You've got to figure out something entertaining to do\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "Talking Point: What Are You Playing This Weekend? - Issue 661",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
+   "date": "2026-12-05T01:00:00Z",
+   "summary": "A legendary issue. How are we feeling about GTA 6 now it's been out a couple of weeks?",
    "label": "Rumour"
   },
   {
