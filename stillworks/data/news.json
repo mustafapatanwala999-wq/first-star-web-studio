@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:58:10Z",
+ "generated_at": "2026-12-05T13:08:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The 5 Best GTA 6 Story Missions, Ranked",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-best-missions-ranked/",
+   "date": "2026-12-05T13:00:19Z",
+   "summary": "Grand Theft Auto 6 features 100 thrilling story missions.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission",
    "source": "GamesRadar+",
