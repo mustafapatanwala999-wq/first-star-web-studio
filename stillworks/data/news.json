@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:59:42Z",
+ "generated_at": "2026-12-05T20:10:00Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s Brian Voice Actor Recorded 15,000 Lines of ADR",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/",
+   "date": "2026-12-05T20:01:21Z",
+   "summary": "Emmy-winning actor Stephen Root says he recorded 15,000 lines of ADR (additional dialogue replacement) as Brian Heder in GTA 6 to cover its many scenarios.",
+   "label": "Rumour"
+  },
   {
    "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
    "source": "GameSpot",
