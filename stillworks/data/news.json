@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:52:14Z",
+ "generated_at": "2026-12-06T17:02:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Proves More Games Need to Embrace Failure",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
+   "date": "2026-12-06T17:00:17Z",
+   "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
+   "label": "Rumour"
+  },
   {
    "title": "Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained",
    "source": "Insider Gaming",
