@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:20:44Z",
+ "generated_at": "2026-12-06T21:31:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -115,7 +115,7 @@
   {
    "title": "MrBeast contestant falls 43 seconds short of $166K in 100 hour GTA 6 challenge",
    "source": "Dexerto",
-   "url": "https://www.dexerto.com/uncategorized/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
+   "url": "https://www.dexerto.com/youtube/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
    "date": "2026-12-06T17:02:49Z",
    "summary": "Darius earned $166,000 in GTA 6 for his mom’s cake business, and one final police chase determined how much she’d take home.",
    "label": "Rumour"
@@ -457,22 +457,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 soundtrack cost revealed as 17 leaked songs were cut",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-soundtrack-cost-revealed-as-17-leaked-songs-were-cut-3433673/",
-   "date": "2026-12-03T13:56:04Z",
-   "summary": "A new report has revealed the estimated cost of the Grand Theft Auto 6 soundtrack, but at least 15 songs didn’t make the final cut.",
-   "label": "Leak"
-  },
-  {
-   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over $600,000 Claude AI exploit",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-   "date": "2026-12-03T13:52:45Z",
-   "summary": "The developer behind an unofficial GTA 6 PC port has allegedly been arrested after exploiting a vulnerability in Claude AI.",
-   "label": "Rumour"
-  },
-  {
    "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
@@ -542,6 +526,14 @@
    "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
    "date": "2026-12-02T10:29:50Z",
    "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year…",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
+   "date": "2026-12-01T18:01:30Z",
+   "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could…",
    "label": "Rumour"
   }
  ]
