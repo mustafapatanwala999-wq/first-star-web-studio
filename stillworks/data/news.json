@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:35:43Z",
+ "generated_at": "2026-12-06T20:20:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Polygon",
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,38 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/",
+   "date": "2026-12-06T20:02:50Z",
+   "summary": "Here's how to rescue Rafa, escape the kidnappers, chase Gustavo and earn the Family Matters trophy",
+   "label": "Rumour"
+  },
+  {
+   "title": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6/",
+   "date": "2026-12-06T20:02:39Z",
+   "summary": "Here's what happens if you shoot Gustavo or don't in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
+   "date": "2026-12-06T20:00:41Z",
+   "summary": "Writer Elizabeth Gauvey-Kern says GTA 6 is still very much GTA but built around persistent stakes.",
+   "label": "Confirmed"
+  },
+  {
+   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players…",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+   "date": "2026-12-06T19:39:10Z",
+   "summary": "It's a weird time for enjoying games on the personal computer.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Amateur Hour mission walkthrough",
    "source": "VGC",
@@ -105,7 +137,7 @@
    "label": "Rumour"
   },
   {
-   "title": "Should Lucia Take Steroids in GTA 6? VCIA Gym Missions, Explained",
+   "title": "Should You Take Steroids in GTA 6? Lucia Gym Missions, Explained",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained/",
    "date": "2026-12-06T15:27:43Z",
@@ -158,14 +190,6 @@
    "url": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
    "date": "2026-12-05T22:20:24Z",
    "summary": "Developers reveal that GTA 6’s quiet, nonviolent missions were the hardest to build.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s Brian Voice Actor Recorded 15,000 Lines of ADR",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/",
-   "date": "2026-12-05T20:01:21Z",
-   "summary": "Emmy-winning actor Stephen Root says he recorded 15,000 lines of ADR (additional dialogue replacement) as Brian Heder in GTA 6 to cover its many scenarios.",
    "label": "Rumour"
   },
   {
@@ -518,14 +542,6 @@
    "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
    "date": "2026-12-02T10:29:50Z",
    "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
-   "date": "2026-12-01T18:01:30Z",
-   "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could…",
    "label": "Rumour"
   }
  ]
