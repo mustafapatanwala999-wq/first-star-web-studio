@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:02:30Z",
+ "generated_at": "2026-12-06T17:12:49Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "MrBeast contestant falls 43 seconds short of $166K in 100 hour GTA 6 challenge",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/uncategorized/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
+   "date": "2026-12-06T17:02:49Z",
+   "summary": "Darius earned $166,000 in GTA 6 for his mom’s cake business, and one final police chase determined how much she’d take home.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Proves More Games Need to Embrace Failure",
    "source": "Polygon",
