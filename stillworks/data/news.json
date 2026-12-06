@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:56:22Z",
+ "generated_at": "2026-12-06T16:10:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,17 +10,17 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "name": "Kotaku",
@@ -45,12 +45,12 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Dexerto",
@@ -65,19 +65,59 @@
  ],
  "items": [
   {
+   "title": "Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained/",
+   "date": "2026-12-06T15:36:34Z",
+   "summary": "If you climb the Cellerichain in GTA 6, you'll eventually be asked by Cecilia to kill Andy, but should you?",
+   "label": "Rumour"
+  },
+  {
+   "title": "Should Lucia Take Steroids in GTA 6? VCIA Gym Missions, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained/",
+   "date": "2026-12-06T15:27:43Z",
+   "summary": "In Chapter Four of GTA 6, Lucia is offered steroids in the gym, but should she take them?",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
+   "date": "2026-12-06T13:41:46Z",
+   "summary": "Lucia and Jason have something else on their mind",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 players convinced postcard Easter egg confirms GTA 7’s setting",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+   "date": "2026-12-06T12:17:22Z",
+   "summary": "Liberty City, Rockstar’s fictional take on New York City, has been the setting for several games, but hasn’t been seen in a mainline entry since GTA 4 in 2008.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+   "date": "2026-12-06T12:14:50Z",
+   "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different…",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+   "date": "2026-12-06T11:39:09Z",
+   "summary": "\"You can actually call yourself on the phone.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6 Snow Weather Showcased in Clips Online",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
    "date": "2026-12-06T00:29:08Z",
    "summary": "In a series of clips circulating on social media, we've seen what GTA 6's snowy weather mechanics look like.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
-   "date": "2026-12-05T23:01:18Z",
-   "summary": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists.",
    "label": "Rumour"
   },
   {
@@ -118,14 +158,6 @@
    "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
    "date": "2026-12-05T16:35:26Z",
    "summary": "’",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
-   "date": "2026-12-05T15:29:00Z",
-   "summary": "A master guide on how to find every single car location in GTA 6 on Randy's wishlist.",
    "label": "Rumour"
   },
   {
@@ -305,14 +337,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to find a nile monitor in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
-   "date": "2026-12-04T13:07:06Z",
-   "summary": "Here's where you need to look to find Nile monitors for Bret in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6: Full Giant Crab mission walkthrough, secret Unique Animal",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
@@ -417,14 +441,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Rockstar confirms GTA 6 almost had 3 main characters as leak uncovers missing man",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-says-they-considered-third-gta-6-character-but-he-was-scrapped-pretty-early-3433591/",
-   "date": "2026-12-03T10:17:07Z",
-   "summary": "Rockstar Games has confirmed that Grand Theft Auto 6 almost had a third main character after players uncovered a scrapped male protagonist in a leaked file.",
-   "label": "Leak"
-  },
-  {
    "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
@@ -446,22 +462,6 @@
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
    "date": "2026-12-02T20:26:20Z",
    "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Xbox Is Launching Two First-Party Expansions This Week (December 1-2)",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/xbox-is-launching-two-first-party-expansions-this-week-december-1-2",
-   "date": "2026-12-02T17:30:00Z",
-   "summary": "Update: The time has arrived! December is often a very quiet month for new game releases, and that's particularly going to be the case in 2026 due to GTA 6 's…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/gta-6-is-influencing-loads-of-games-to-climb-the-xbox-charts-right-now",
-   "date": "2026-12-02T17:00:00Z",
-   "summary": "There's been a big spike in GTA and Red Dead interest.",
    "label": "Rumour"
   },
   {
@@ -502,14 +502,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
    "date": "2026-12-01T18:01:30Z",
    "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
-   "date": "2026-12-01T15:18:20Z",
-   "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet.",
    "label": "Rumour"
   }
  ]
