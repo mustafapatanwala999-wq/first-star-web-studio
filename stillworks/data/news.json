@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:51:29Z",
+ "generated_at": "2026-12-06T03:01:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -110,6 +110,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
    "date": "2026-12-05T17:00:00Z",
    "summary": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Carly Rae Jepsen plays GTA 6 after game sends her 2015 song back up the charts",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
+   "date": "2026-12-05T16:35:26Z",
+   "summary": "’",
    "label": "Rumour"
   },
   {
