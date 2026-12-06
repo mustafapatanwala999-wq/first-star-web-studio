@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:31:12Z",
+ "generated_at": "2026-12-06T23:50:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "GamesRadar+",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Headliners: Best VIP guests to choose and how to maximise your earnings",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-headliners-best-vip-guests-to-choose-and-how-to-maximise-your-earnings/",
+   "date": "2026-12-06T23:33:25Z",
+   "summary": "Here's who to pick in the Headliners mission in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Power Play walkthrough: How to get the $40,000",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/",
+   "date": "2026-12-06T22:03:42Z",
+   "summary": "Here's how to complete Power Play in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
    "source": "VGC",
@@ -182,14 +198,6 @@
    "url": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
    "date": "2026-12-06T00:29:08Z",
    "summary": "In a series of clips circulating on social media, we've seen what GTA 6's snowy weather mechanics look like.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Developers: Quiet Missions Were Hardest to Make",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
-   "date": "2026-12-05T22:20:24Z",
-   "summary": "Developers reveal that GTA 6’s quiet, nonviolent missions were the hardest to build.",
    "label": "Rumour"
   },
   {
@@ -374,14 +382,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
    "date": "2026-12-04T15:13:10Z",
    "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Gang Panther location, secret Unique Animal",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
-   "date": "2026-12-04T15:04:00Z",
-   "summary": "How to find the Beaded Leonida Panther and more loot in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
