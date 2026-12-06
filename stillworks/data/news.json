@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:26:04Z",
+ "generated_at": "2026-12-06T00:36:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Snow Weather Showcased in Clips Online",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+   "date": "2026-12-06T00:29:08Z",
+   "summary": "In a series of clips circulating on social media, we've seen what GTA 6's snowy weather mechanics look like.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
    "source": "Polygon",
