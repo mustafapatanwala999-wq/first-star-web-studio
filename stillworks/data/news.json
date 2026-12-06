@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:35:16Z",
+ "generated_at": "2026-12-06T19:35:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Amateur Hour mission walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-amateur-hour-walkthrough/",
+   "date": "2026-12-06T19:24:08Z",
+   "summary": "Here's how to complete Amateur Hour in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
    "source": "PC Gamer",
@@ -358,14 +366,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-be-funny-but-had-to-work-out-how-to-find-satire-in-a-post-satire-world/",
    "date": "2026-12-04T14:54:26Z",
    "summary": "\"We're all older now, and especially now, nihilism just felt like a poor fit\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Full Giant Crab mission walkthrough, secret Unique Animal",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
-   "date": "2026-12-04T12:55:50Z",
-   "summary": "Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
