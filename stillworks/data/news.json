@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:24:56Z",
+ "generated_at": "2026-12-06T18:35:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+   "date": "2026-12-06T18:27:58Z",
+   "summary": "Neat.",
+   "label": "Rumour"
+  },
   {
    "title": "MrBeast contestant falls 43 seconds short of $166K in 100 hour GTA 6 challenge",
    "source": "Dexerto",
