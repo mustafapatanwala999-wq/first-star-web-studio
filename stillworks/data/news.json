@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:15:42Z",
+ "generated_at": "2026-12-06T00:26:04Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -110,14 +110,6 @@
    "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
    "date": "2026-12-05T15:29:00Z",
    "summary": "A master guide on how to find every single car location in GTA 6 on Randy's wishlist.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Walking Dead Star Reveals GTA 6 Role",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal/",
-   "date": "2026-12-05T15:16:13Z",
-   "summary": "One of the most beloved actors from The Walking Dead has confirmed they provided days of voice work for GTA 6.",
    "label": "Rumour"
   },
   {
