@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:24:24Z",
+ "generated_at": "2026-12-07T12:34:49Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -174,14 +174,6 @@
    "url": "https://www.dexerto.com/youtube/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
    "date": "2026-12-06T17:02:49Z",
    "summary": "Darius earned $166,000 in GTA 6 for his mom’s cake business, and one final police chase determined how much she’d take home.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained/",
-   "date": "2026-12-06T15:36:34Z",
-   "summary": "If you climb the Cellerichain in GTA 6, you'll eventually be asked by Cecilia to kill Andy, but should you?",
    "label": "Rumour"
   },
   {
