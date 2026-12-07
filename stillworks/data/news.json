@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:49:17Z",
+ "generated_at": "2026-12-07T18:59:39Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with Christopher Nolan on budgets",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
+   "date": "2026-12-07T18:51:31Z",
+   "summary": "Grand Theft Auto 6's development budget is expected to be above $1 billion",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find and Complete the Palmer Fishing Warehouse Illegal Operation in GTA 6—All Key Valuables",
    "source": "Insider Gaming",
@@ -366,14 +374,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
    "date": "2026-12-05T14:46:05Z",
    "summary": "\"It's lots of different scenarios\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/",
-   "date": "2026-12-05T12:49:18Z",
-   "summary": "\"You've got to figure out something entertaining to do\"",
    "label": "Rumour"
   },
   {
