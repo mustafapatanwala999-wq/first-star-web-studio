@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:01:58Z",
+ "generated_at": "2026-12-07T12:13:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "GamesRadar+",
@@ -142,14 +142,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-headliners-best-vip-guests-to-choose-and-how-to-maximise-your-earnings/",
    "date": "2026-12-06T23:33:25Z",
    "summary": "Here's who to pick in the Headliners mission in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Power Play walkthrough: How to get the $40,000",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/",
-   "date": "2026-12-06T22:03:42Z",
-   "summary": "Here's how to complete Power Play in GTA 6",
    "label": "Rumour"
   },
   {
