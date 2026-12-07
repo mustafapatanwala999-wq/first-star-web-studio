@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:35:56Z",
+ "generated_at": "2026-12-07T17:46:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Should you take steroids in the GTA 6 Making Gainz mission?",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/",
+   "date": "2026-12-07T17:40:28Z",
+   "summary": "Nate offers Lucia steroids, but are there are drawbacks to taking them?",
+   "label": "Rumour"
+  },
   {
    "title": "Where to find the Bravado Gauntlet Hellfire in GTA 6",
    "source": "Polygon",
@@ -374,14 +382,6 @@
    "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
    "date": "2026-12-04T19:12:30Z",
    "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too…",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
-   "date": "2026-12-04T17:43:16Z",
-   "summary": "There are over 1,000 enterable buildings in GTA 6, and this is how to identify them on the map",
    "label": "Rumour"
   },
   {
