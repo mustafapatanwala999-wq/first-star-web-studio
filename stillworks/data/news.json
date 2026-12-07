@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:30:57Z",
+ "generated_at": "2026-12-07T19:41:21Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "name": "PC Gamer",
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 4
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar Dominates PS5, PS4 Download Charts with GTA 6 and Red Dead Redemption 2",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/rockstar-dominates-ps5-ps4-download-charts-with-gta-6-and-red-dead-redemption-2",
+   "date": "2026-12-07T19:30:00Z",
+   "summary": "Double-barrelled. Well, it's safe to say that November was a very profitable month for Rockstar Games.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with Christopher Nolan on budgets",
    "source": "GamesRadar+",
@@ -137,14 +145,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Game Awards 2026: All Game of the Year Nominees and Predictions",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/game-of-the-year-goty-game-awards-2026-frontrunners/",
-   "date": "2026-12-07T17:12:41Z",
-   "summary": "We rank the contenders for GOTY 2026 at TGAs, including GTA 6 and Zelda: Ocarina of Time",
-   "label": "Rumour"
-  },
-  {
    "title": "How to Change Your Outfit Without Vehicles in GTA 6—Lose Outfit Heat Fast, Explained",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles/",
@@ -158,14 +158,6 @@
    "url": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
    "date": "2026-12-07T16:53:44Z",
    "summary": "The attention to detail in Rockstar's Grand Theft Auto 6 is, in many instances, frankly absurd--but the game also takes some creative liberties in areas.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to rob a bank in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-rob-bank-how-to-open-vault/",
-   "date": "2026-12-07T16:42:22Z",
-   "summary": "Here's how to rob banks and open bank vaults in GTA 6",
    "label": "Rumour"
   },
   {
@@ -358,14 +350,6 @@
    "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
    "date": "2026-12-05T16:35:26Z",
    "summary": "’",
-   "label": "Rumour"
-  },
-  {
-   "title": "Game of the Month: Grand Theft Auto 6 (November 2026)",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/features/game-of-the-month-grand-theft-auto-6-november-2026",
-   "date": "2026-12-05T15:00:00Z",
-   "summary": "As voted by you. Right, before we even begin, I want to make something very clear: GTA 6 wasn't the only PS5 game to release in November.",
    "label": "Rumour"
   },
   {
