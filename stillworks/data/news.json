@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:56:18Z",
+ "generated_at": "2026-12-07T16:30:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,54 @@
   }
  ],
  "items": [
+  {
+   "title": "Replay's December theme is GTA 6 because no one is playing anything else. Send your clips in for a chance to win TWO £/$250 Amazon vouchers!",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/replays-december-theme-is-gta-6-because-no-one-is-playing-anything-else-send-your-clips-in-for-a-chance-to-win-two-gbp-usd250-amazon-vouchers/",
+   "date": "2026-12-07T16:27:06Z",
+   "summary": "December is all about GTA 6. Have you heard of it?",
+   "label": "Rumour"
+  },
+  {
+   "title": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
+   "date": "2026-12-07T16:18:36Z",
+   "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at…",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 VCIA Takedown walkthrough: All rewards and missable weapons",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-weapons/",
+   "date": "2026-12-07T16:06:21Z",
+   "summary": "Here's how to complete VCIA Takedown in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to find bulletproof cars in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
+   "date": "2026-12-07T15:51:13Z",
+   "summary": "The Devil's Rope Gauntlet and Bourbon Windsor are two GTA 6 bulletproof cars you can steal from gang hideouts",
+   "label": "Rumour"
+  },
+  {
+   "title": "Jason and Lucia's improvised night-long robbery spree across Vice City was the best date I've had in GTA 6 so far",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/jason-and-lucias-improvised-night-long-robbery-spree-across-vice-city-was-the-best-date-ive-had-in-gta-6-so-far/",
+   "date": "2026-12-07T15:00:00Z",
+   "summary": "Pushing Grand Theft Auto 6's core open-world mechanics and systems to their limits results in memorable romps, not uncontrolled chaos",
+   "label": "Rumour"
+  },
+  {
+   "title": "Red Dead Redemption 2’s biggest mystery continues in GTA 6 as new clues discovered",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/",
+   "date": "2026-12-07T14:51:53Z",
+   "summary": "Red Dead Redemption 2’s infamous Spider Dream Mystery has seemingly carried over into GTA 6, with players discovering a series of clues.",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar revealed GTA 6's big early game plot twist months ago, but almost nobody noticed",
    "source": "GamesRadar+",
@@ -142,14 +190,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-dirty-work-walkthrough/",
    "date": "2026-12-07T00:11:24Z",
    "summary": "Here's how to complete Dirty Work in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Headliners walkthrough: Pick the best VIP table guests",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-headliners-walkthrough-pick-the-best-vip-table-guests/",
-   "date": "2026-12-07T00:07:59Z",
-   "summary": "Here's how to complete Headliners and pick the best VIPs",
    "label": "Rumour"
   },
   {
@@ -305,35 +345,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Marvel's Iron Man physical release will have an actual disc, not a GTA 6-style code-in-box",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/action/marvels-iron-man-physical-release-will-have-an-actual-disc-not-a-gta-6-style-code-in-box/",
-   "date": "2026-12-04T17:02:05Z",
-   "summary": "It releases before Sony's cutoff, but it's still good to know",
-   "label": "Rumour"
-  },
-  {
    "title": "CoD streamer refunds GTA 6 over her “morals” as clips struggling with controls go viral",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/cod-streamer-refunds-gta-6-over-her-morals-as-clips-struggling-with-controls-go-viral-3434012/",
    "date": "2026-12-04T16:17:07Z",
    "summary": "Streamer PrincessUnicorn has decided to return GTA 6 after five hours, citing content concerns as clips of her struggling with its controls go viral.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find a GTA 6 Buckingham Jubilee for Randy",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buckingham-jubilee/",
-   "date": "2026-12-04T16:03:56Z",
-   "summary": "You can pick up a bubblegum pink version of the British-inspired Buckingham Jubilee in GTA 6 - here's where",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to get a GTA 6 Benefactor Dubsta for Randy",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-benefactor-dubsta/",
-   "date": "2026-12-04T15:35:36Z",
-   "summary": "When you're looking for the GTA 6 Benefacta Dubsta to check off Randy's list, here's where to go",
    "label": "Rumour"
   },
   {
@@ -470,14 +486,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
    "date": "2026-12-02T11:38:30Z",
    "summary": "Something unusual is happening in Grand Theft Auto 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
-   "date": "2026-12-01T18:01:30Z",
-   "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could…",
    "label": "Rumour"
   }
  ]
