@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:59:39Z",
+ "generated_at": "2026-12-07T19:10:05Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Polygon",
@@ -40,12 +40,12 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Insider Gaming",
@@ -377,14 +377,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Talking Point: What Are You Playing This Weekend? - Issue 661",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
-   "date": "2026-12-05T01:00:00Z",
-   "summary": "A legendary issue. How are we feeling about GTA 6 now it's been out a couple of weeks?",
-   "label": "Rumour"
-  },
-  {
    "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
@@ -449,27 +441,11 @@
    "label": "Rumour"
   },
   {
-   "title": "How to get the Ascot Paragon in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
-   "date": "2026-12-04T04:09:36Z",
-   "summary": "Randy's request sends you to the cultish grounds of Chateau Cellerica.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/",
    "date": "2026-12-03T17:27:09Z",
    "summary": "We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're in for a treat when you hop on a pocket rocket.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The GTA 6 Physical Map Is Now Available From Rockstar Games",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/the-gta-6-physical-map-is-now-available-from-rockstar-games",
-   "date": "2026-12-03T17:08:00Z",
-   "summary": "Be warned of the shipping costs though. Today's the day for the GTA 6 physical map!",
    "label": "Rumour"
   },
   {
