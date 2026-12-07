@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:04:03Z",
+ "generated_at": "2026-12-07T17:15:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Game Awards 2026: All Game of the Year Nominees and Predictions",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/game-of-the-year-goty-game-awards-2026-frontrunners/",
+   "date": "2026-12-07T17:12:41Z",
+   "summary": "We rank the contenders for GOTY 2026 at TGAs, including GTA 6 and Zelda: Ocarina of Time",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to Change Your Outfit Without Vehicles in GTA 6—Lose Outfit Heat Fast, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles/",
+   "date": "2026-12-07T17:01:36Z",
+   "summary": "Here's a guide explaining three ways players can change their outfits in GTA 6 without using their vehicles.",
+   "label": "Rumour"
+  },
   {
    "title": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
    "source": "GameSpot",
