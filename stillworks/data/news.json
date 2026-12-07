@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:40:28Z",
+ "generated_at": "2026-12-07T21:50:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Girlfriend creates GTA 6-style chore app to send boyfriends on real-life missions",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/girlfriend-creates-gta-6-style-chore-app-to-send-boyfriends-on-real-life-missions-3434781/",
+   "date": "2026-12-07T21:42:50Z",
+   "summary": "A woman has found a creative way to get her GTA 6-obsessed boyfriend to run errands by developing an app that turns everyday tasks into missions.",
+   "label": "Rumour"
+  },
   {
    "title": "Clothing store locations and options in GTA 6",
    "source": "Polygon",
