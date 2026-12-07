@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:51:56Z",
+ "generated_at": "2026-12-07T20:02:24Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -142,14 +142,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/",
    "date": "2026-12-07T17:40:28Z",
    "summary": "Nate offers Lucia steroids, but are there are drawbacks to taking them?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find the Bravado Gauntlet Hellfire in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-bravado-gauntlet-hellfire-location-where-to-find-grand-theft-auto/",
-   "date": "2026-12-07T17:29:17Z",
-   "summary": "This is a guide explaining where all the locations are that you can find a Bravado Gauntlet Hellfire in GTA 6.",
    "label": "Rumour"
   },
   {
