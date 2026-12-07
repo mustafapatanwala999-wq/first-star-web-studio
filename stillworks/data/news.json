@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:47:25Z",
+ "generated_at": "2026-12-07T14:56:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar revealed GTA 6's big early game plot twist months ago, but almost nobody noticed",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-revealed-gta-6s-big-early-game-plot-twist-months-ago-but-almost-nobody-noticed-how-did-we-miss-this/",
+   "date": "2026-12-07T14:51:29Z",
+   "summary": "Hidden in plain sight",
+   "label": "Confirmed"
+  },
+  {
+   "title": "Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6-npcs-are-so-angry-because-theyre-a-funny-version-of-the-world-that-we-all-live-in-today/",
+   "date": "2026-12-07T14:11:40Z",
+   "summary": "The science goes back to Red Dead Redemption 2",
+   "label": "Confirmed"
+  },
   {
    "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
    "source": "Dexerto",
@@ -135,14 +151,6 @@
    "date": "2026-12-07T00:07:59Z",
    "summary": "Here's how to complete Headliners and pick the best VIPs",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
-   "date": "2026-12-06T20:00:41Z",
-   "summary": "Writer Elizabeth Gauvey-Kern says GTA 6 is still very much GTA but built around persistent stakes.",
-   "label": "Confirmed"
   },
   {
    "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players…",
@@ -329,27 +337,11 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 modder uncovers map that looks like Liberty City hiding in a minigame, building up DLC hopes",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
-   "date": "2026-12-04T15:29:08Z",
-   "summary": "Rockstar is just flexing at this point",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
    "date": "2026-12-04T15:13:10Z",
    "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar wanted GTA 6 \"to be funny,\" but had to work out \"how to find satire in a post-satire world\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-be-funny-but-had-to-work-out-how-to-find-satire-in-a-post-satire-world/",
-   "date": "2026-12-04T14:54:26Z",
-   "summary": "\"We're all older now, and especially now, nihilism just felt like a poor fit\"",
    "label": "Rumour"
   },
   {
