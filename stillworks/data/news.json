@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:41:14Z",
+ "generated_at": "2026-12-07T16:51:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to rob a bank in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-rob-bank-how-to-open-vault/",
+   "date": "2026-12-07T16:42:22Z",
+   "summary": "Here's how to rob banks and open bank vaults in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Sunset walkthrough: PSA for GTA 6 Chapter 4 Point of No Return",
    "source": "VGC",
