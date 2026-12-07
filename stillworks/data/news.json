@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-07T20:12:43Z",
+ "generated_at": "2026-12-07T21:19:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "name": "PC Gamer",
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Clothing store locations and options in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
+   "date": "2026-12-07T21:13:26Z",
+   "summary": "GTA 6's clothing stores give you dozens of outfit options.",
+   "label": "Rumour"
+  },
+  {
+   "title": "The Best GTA 6 Easter Eggs",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-easter-eggs/",
+   "date": "2026-12-07T20:51:27Z",
+   "summary": "Grand Theft Auto 6 features tons of celebrity cameos, pop-culture references, and nods to past Rockstar games.",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find and Complete the Parlor Apartments Illegal Operation in GTA 6—All Key Valuables",
    "source": "Insider Gaming",
@@ -401,22 +417,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882/",
-   "date": "2026-12-04T10:49:46Z",
-   "summary": "Take-Two has hinted at a possible GTA 6 PC release in a GitHub takedown notice targeting a project that aimed to run the game on PC.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar reveals popular GTA 6 storyline was almost cut before launch",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-reveals-popular-gta-6-storyline-was-almost-cut-before-launch-3433877/",
-   "date": "2026-12-04T10:20:48Z",
-   "summary": "Rockstar Games almost cut one of Grand Theft Auto 6’s most popular storylines with Lucia before launch, as it had a “huge script” to go through.",
-   "label": "Confirmed"
-  },
-  {
    "title": "How to get the Gallivanter Baller ST-D in GTA 6",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
@@ -462,14 +462,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
    "date": "2026-12-03T09:32:20Z",
    "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
-   "label": "Rumour"
-  },
-  {
-   "title": "PETA Protests Real-Life GTA 6 Restaurant Using GTA’s In-Game Activist Group",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/",
-   "date": "2026-12-02T23:22:04Z",
-   "summary": "To promote GTA 6, Rockstar Games and Miami's Skinny Louie restaurant have launched an official pop-up burger joint using the same name and imagery as the…",
    "label": "Rumour"
   },
   {
