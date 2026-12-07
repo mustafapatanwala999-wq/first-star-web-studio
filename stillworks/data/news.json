@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:17:49Z",
+ "generated_at": "2026-12-07T18:28:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All meditation spot locations in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-all-meditation-spot-location/",
+   "date": "2026-12-07T18:22:11Z",
+   "summary": "Here's you learn where you can find all meditation spots in GTA 6, how to meditate, and the prerequisites to complete the meditation log",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Starting From Zero walkthrough",
    "source": "VGC",
