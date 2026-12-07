@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:16:05Z",
+ "generated_at": "2026-12-07T11:27:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 25
+   "kept": 24
   },
   {
    "name": "PC Gamer",
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "GamesRadar+",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/gta-6-actor-reveals-rockstar-had-him-record-15000-lines-of-dialogue-for-brian-3434407/",
+   "date": "2026-12-07T11:26:25Z",
+   "summary": "Root explained that he had to record different variations of conversations to accommodate player choices, including simple optional events.",
+   "label": "Confirmed"
+  },
+  {
+   "title": "GTA 6 snow weather found in game files as modder reveals what it looks like",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/",
+   "date": "2026-12-07T11:13:21Z",
+   "summary": "A GTA 6 modder has shown off what snowy weather could look like in Leonida, and it looks absolutely stunning.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
    "source": "Eurogamer",
@@ -137,14 +153,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/",
-   "date": "2026-12-06T20:02:50Z",
-   "summary": "Here's how to rescue Rafa, escape the kidnappers, chase Gustavo and earn the Family Matters trophy",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
@@ -182,14 +190,6 @@
    "url": "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained/",
    "date": "2026-12-06T15:36:34Z",
    "summary": "If you climb the Cellerichain in GTA 6, you'll eventually be asked by Cecilia to kill Andy, but should you?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should You Take Steroids in GTA 6? Lucia Gym Missions, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained/",
-   "date": "2026-12-06T15:27:43Z",
-   "summary": "In Chapter Four of GTA 6, Lucia is offered steroids in the gym, but should she take them?",
    "label": "Rumour"
   },
   {
