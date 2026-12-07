@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:25:34Z",
+ "generated_at": "2026-12-07T17:35:56Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,12 +15,12 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to find the Bravado Gauntlet Hellfire in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-bravado-gauntlet-hellfire-location-where-to-find-grand-theft-auto/",
+   "date": "2026-12-07T17:29:17Z",
+   "summary": "This is a guide explaining where all the locations are that you can find a Bravado Gauntlet Hellfire in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "Game Awards 2026: All Game of the Year Nominees and Predictions",
    "source": "Polygon",
@@ -422,14 +430,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
    "date": "2026-12-04T04:09:36Z",
    "summary": "Randy's request sends you to the cultish grounds of Chateau Cellerica.",
-   "label": "Rumour"
-  },
-  {
-   "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA…",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-   "date": "2026-12-03T23:18:34Z",
-   "summary": "Well, there it is.",
    "label": "Rumour"
   },
   {
