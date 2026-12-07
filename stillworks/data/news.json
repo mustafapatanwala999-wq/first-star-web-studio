@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T16:51:41Z",
+ "generated_at": "2026-12-07T17:04:03Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Eurogamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
+   "date": "2026-12-07T16:53:44Z",
+   "summary": "The attention to detail in Rockstar's Grand Theft Auto 6 is, in many instances, frankly absurd--but the game also takes some creative liberties in areas.",
+   "label": "Rumour"
+  },
   {
    "title": "How to rob a bank in GTA 6",
    "source": "Polygon",
