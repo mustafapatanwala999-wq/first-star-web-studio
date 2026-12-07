@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:34:28Z",
+ "generated_at": "2026-12-07T23:44:49Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to get the Buckingham Windsor Drop in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
+   "date": "2026-12-07T23:37:10Z",
+   "summary": "This stately ride is another luxury car on Randy's wishlist.",
+   "label": "Rumour"
+  },
   {
    "title": "How to get the Pfister Growler in GTA 6",
    "source": "PC Gamer",
