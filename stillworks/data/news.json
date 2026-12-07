@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:41:21Z",
+ "generated_at": "2026-12-07T19:51:56Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find and Complete the Parlor Apartments Illegal Operation in GTA 6—All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-parlor-apartments-all-key-valuables/",
+   "date": "2026-12-07T19:45:50Z",
+   "summary": "Here’s a guide to finding the Parlor Apartments illegal operation in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar Dominates PS5, PS4 Download Charts with GTA 6 and Red Dead Redemption 2",
    "source": "Push Square",
