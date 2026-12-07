@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T21:30:09Z",
+ "generated_at": "2026-12-07T21:40:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "Eurogamer",
@@ -70,6 +70,14 @@
    "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
    "date": "2026-12-07T21:13:26Z",
    "summary": "GTA 6's clothing stores give you dozens of outfit options.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
+   "date": "2026-12-07T21:07:37Z",
+   "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the…",
    "label": "Rumour"
   },
   {
