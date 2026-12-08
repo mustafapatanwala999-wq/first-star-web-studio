@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:00:14Z",
+ "generated_at": "2026-12-08T11:20:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 9
+   "kept": 7
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -40,17 +40,17 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 1
+   "kept": 3
   },
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,46 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 December 8 Update—Full Patch Notes & Download Size",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size/",
+   "date": "2026-12-08T11:14:58Z",
+   "summary": "Here's everything you need to know about December 8's patch notes for Grand Theft Auto 6, including file size and changes.",
+   "label": "Rumour"
+  },
+  {
+   "title": "New GTA 6 Update Today Features Several Key Mission and Autosave Fixes",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game/",
+   "date": "2026-12-08T11:14:41Z",
+   "summary": "Rockstar Games has published a fresh GTA 6 update, pulling more optimizations and improvements into the game a week after the last one.",
+   "label": "Confirmed"
+  },
+  {
+   "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+   "date": "2026-12-08T10:47:00Z",
+   "summary": "A smattering of fixes. It's time for another GTA 6 update!",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+   "date": "2026-12-08T10:45:00Z",
+   "summary": "001 does. 001. It'll be rolling out throughout the day, so keep checking for updates.",
+   "label": "Rumour"
+  },
+  {
+   "title": "After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay",
+   "date": "2026-12-08T02:00:00Z",
+   "summary": "Pre-order packs available on PS Store today.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Operation Savage Glory walkthrough",
    "source": "VGC",
@@ -177,14 +217,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find and Complete the Parlor Apartments Illegal Operation in GTA 6—All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-parlor-apartments-all-key-valuables/",
-   "date": "2026-12-07T19:45:50Z",
-   "summary": "Here’s a guide to finding the Parlor Apartments illegal operation in GTA 6 and grabbing all its key valuables.",
-   "label": "Rumour"
-  },
-  {
    "title": "Rockstar Dominates PS5, PS4 Download Charts with GTA 6 and Red Dead Redemption 2",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/rockstar-dominates-ps5-ps4-download-charts-with-gta-6-and-red-dead-redemption-2",
@@ -198,14 +230,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
    "date": "2026-12-07T18:51:31Z",
    "summary": "Grand Theft Auto 6's development budget is expected to be above $1 billion",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete the Palmer Fishing Warehouse Illegal Operation in GTA 6—All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-palmer-fishing-warehouse-all-key-valuables/",
-   "date": "2026-12-07T18:44:43Z",
-   "summary": "Here’s a guide to finding the Palmer Fishing Warehouse illegal operation in GTA 6 and grabbing all its key valuables.",
    "label": "Rumour"
   },
   {
@@ -249,27 +273,11 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Change Your Outfit Without Vehicles in GTA 6—Lose Outfit Heat Fast, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles/",
-   "date": "2026-12-07T17:01:36Z",
-   "summary": "Here's a guide explaining three ways players can change their outfits in GTA 6 without using their vehicles.",
-   "label": "Rumour"
-  },
-  {
    "title": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
    "date": "2026-12-07T16:53:44Z",
    "summary": "The attention to detail in Rockstar's Grand Theft Auto 6 is, in many instances, frankly absurd--but the game also takes some creative liberties in areas.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Sunset walkthrough: PSA for GTA 6 Chapter 4 Point of No Return",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/",
-   "date": "2026-12-07T16:37:33Z",
-   "summary": "Here's how to complete Sunset in GTA 6, including what you need to know about the point of no return",
    "label": "Rumour"
   },
   {
@@ -286,14 +294,6 @@
    "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
    "date": "2026-12-07T16:18:36Z",
    "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 VCIA Takedown walkthrough: All rewards and missable weapons",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-weapons/",
-   "date": "2026-12-07T16:06:21Z",
-   "summary": "Here's how to complete VCIA Takedown in GTA 6",
    "label": "Rumour"
   },
   {
@@ -382,14 +382,6 @@
    "url": "https://www.dexerto.com/youtube/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
    "date": "2026-12-06T17:02:49Z",
    "summary": "Darius earned $166,000 in GTA 6 for his mom’s cake business, and one final police chase determined how much she’d take home.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
-   "date": "2026-12-06T13:41:46Z",
-   "summary": "Lucia and Jason have something else on their mind",
    "label": "Rumour"
   },
   {
