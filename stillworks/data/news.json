@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T12:30:32Z",
+ "generated_at": "2026-12-08T12:40:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Eurogamer",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -81,11 +81,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Ad expert says GTA 6 is missing out by not selling real ad space in-game",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/ad-expert-says-gta-6-is-missing-out-by-not-selling-real-ad-space-in-game-3434866/",
-   "date": "2026-12-08T12:04:16Z",
-   "summary": "A marketing expert says that other marketers are “pissed” that Grand Theft Auto 6 won’t sell ad space for real-life adverts in-game.",
+   "title": "Ananta’s New Trailer Is Full Of Kung Fu, Bunny Girls, And Questionable Career Choices",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/",
+   "date": "2026-12-08T12:05:54Z",
+   "summary": "Any open-world game following in the wake of GTA 6 will have a high bar to clear, but Ananta has a few things going for it: anime-inspired weirdness, a story…",
    "label": "Rumour"
   },
   {
