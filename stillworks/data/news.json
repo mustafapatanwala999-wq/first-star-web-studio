@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T13:55:35Z",
+ "generated_at": "2026-12-08T14:07:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 11
+   "kept": 0
   },
   {
    "name": "Eurogamer",
@@ -89,14 +89,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
-   "date": "2026-12-08T13:09:57Z",
-   "summary": "As impressive as GTA 6 is out of the box, an open-world game this size isn't without a few glitches.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Patch Fixes Autosave Bug that Caused Players to Lose Hours of Progress",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-grand-theft-auto-autosave-bug-dec-8-patch/",
@@ -134,14 +126,6 @@
    "url": "https://insider-gaming.com/family-savings-gta-6/",
    "date": "2026-12-08T12:07:19Z",
    "summary": "GTA 6 encourages you to save money through the game, but find out what it actually does and if you really need to.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Ananta’s New Trailer Is Full Of Kung Fu, Bunny Girls, And Questionable Career Choices",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/",
-   "date": "2026-12-08T12:05:54Z",
-   "summary": "Any open-world game following in the wake of GTA 6 will have a high bar to clear, but Ananta has a few things going for it: anime-inspired weirdness, a story…",
    "label": "Rumour"
   },
   {
@@ -305,14 +289,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
-   "date": "2026-12-07T21:07:37Z",
-   "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the…",
-   "label": "Rumour"
-  },
-  {
    "title": "Rockstar Dominates PS5, PS4 Download Charts with GTA 6 and Red Dead Redemption 2",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/rockstar-dominates-ps5-ps4-download-charts-with-gta-6-and-red-dead-redemption-2",
@@ -337,22 +313,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Is Bigger Than Christmas (Music)",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/",
-   "date": "2026-12-07T17:59:30Z",
-   "summary": "The latest Billboard charts have landed, and Grand Theft Auto 6' s official album remained No.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s Bulletproof Car Hype Is A Little Overblown",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-bulletproof-car-hype-is-a-little-overblown/",
-   "date": "2026-12-07T17:50:36Z",
-   "summary": "The best car in GTA 6 comes down to personal taste--unless you prefer motorcycles because you're cool --but in terms of durability, don't expect even the…",
-   "label": "Rumour"
-  },
-  {
    "title": "Should you take steroids in the GTA 6 Making Gainz mission?",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/",
@@ -361,27 +321,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
-   "date": "2026-12-07T16:53:44Z",
-   "summary": "The attention to detail in Rockstar's Grand Theft Auto 6 is, in many instances, frankly absurd--but the game also takes some creative liberties in areas.",
-   "label": "Rumour"
-  },
-  {
    "title": "Replay's December theme is GTA 6 because no one is playing anything else. Send your clips in for a chance to win TWO £/$250 Amazon vouchers!",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/replays-december-theme-is-gta-6-because-no-one-is-playing-anything-else-send-your-clips-in-for-a-chance-to-win-two-gbp-usd250-amazon-vouchers/",
    "date": "2026-12-07T16:27:06Z",
    "summary": "December is all about GTA 6. Have you heard of it?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
-   "date": "2026-12-07T16:18:36Z",
-   "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at…",
    "label": "Rumour"
   },
   {
@@ -489,14 +433,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
-   "date": "2026-12-05T19:00:00Z",
-   "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the…",
-   "label": "Rumour"
-  },
-  {
    "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
@@ -510,14 +446,6 @@
    "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
    "date": "2026-12-05T16:35:26Z",
    "summary": "’",
-   "label": "Rumour"
-  },
-  {
-   "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
-   "date": "2026-12-04T21:08:20Z",
-   "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares.",
    "label": "Rumour"
   },
   {
@@ -537,11 +465,51 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-   "date": "2026-12-04T15:13:10Z",
-   "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards.",
+   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+   "date": "2026-12-03T15:05:00Z",
+   "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
+   "date": "2026-12-03T11:58:00Z",
+   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
+   "date": "2026-12-03T11:47:00Z",
+   "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+   "date": "2026-12-03T09:32:20Z",
+   "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+   "date": "2026-12-02T20:26:20Z",
+   "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
+   "label": "Rumour"
+  },
+  {
+   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
+   "date": "2026-12-02T15:00:00Z",
+   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
    "label": "Rumour"
   }
  ]
