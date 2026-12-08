@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T20:34:08Z",
+ "generated_at": "2026-12-08T20:44:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Eurogamer",
@@ -462,14 +462,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
    "date": "2026-12-06T11:39:09Z",
    "summary": "\"You can actually call yourself on the phone.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
-   "date": "2026-12-05T19:00:00Z",
-   "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the…",
    "label": "Rumour"
   },
   {
