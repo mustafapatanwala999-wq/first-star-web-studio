@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:03:16Z",
+ "generated_at": "2026-12-08T13:13:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -110,6 +110,14 @@
    "url": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/",
    "date": "2026-12-08T12:05:54Z",
    "summary": "Any open-world game following in the wake of GTA 6 will have a high bar to clear, but Ananta has a few things going for it: anime-inspired weirdness, a story…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Ad expert says GTA 6 is missing out by not selling real ad space in-game",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/ad-expert-says-gta-6-is-missing-out-by-not-selling-real-ad-space-in-game-3434866/",
+   "date": "2026-12-08T12:04:16Z",
+   "summary": "A marketing expert says that other marketers are “pissed” that Grand Theft Auto 6 won’t sell ad space for real-life adverts in-game.",
    "label": "Rumour"
   },
   {
@@ -262,14 +270,6 @@
    "url": "https://www.dexerto.com/gta/girlfriend-creates-gta-6-style-chore-app-to-send-boyfriends-on-real-life-missions-3434781/",
    "date": "2026-12-07T21:42:50Z",
    "summary": "A woman has found a creative way to get her GTA 6-obsessed boyfriend to run errands by developing an app that turns everyday tasks into missions.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Clothing store locations and options in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
-   "date": "2026-12-07T21:13:26Z",
-   "summary": "GTA 6's clothing stores give you dozens of outfit options.",
    "label": "Rumour"
   },
   {
@@ -513,14 +513,6 @@
    "label": "Rumour"
   },
   {
-   "title": "CoD streamer refunds GTA 6 over her “morals” as clips struggling with controls go viral",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/cod-streamer-refunds-gta-6-over-her-morals-as-clips-struggling-with-controls-go-viral-3434012/",
-   "date": "2026-12-04T16:17:07Z",
-   "summary": "Streamer PrincessUnicorn has decided to return GTA 6 after five hours, citing content concerns as clips of her struggling with its controls go viral.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
@@ -542,6 +534,14 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
    "date": "2026-12-03T15:05:00Z",
    "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
+   "date": "2026-12-03T11:58:00Z",
+   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
    "label": "Rumour"
   }
  ]
