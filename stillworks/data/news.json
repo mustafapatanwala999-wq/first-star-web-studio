@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:19:40Z",
+ "generated_at": "2026-12-08T12:30:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+   "date": "2026-12-08T12:21:30Z",
+   "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the…",
+   "label": "Confirmed"
+  },
   {
    "title": "What Do Family Savings Do in GTA 6—Should You Save $2 Million in BuckMe?",
    "source": "Insider Gaming",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
    "date": "2026-12-03T11:58:00Z",
    "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
-   "date": "2026-12-03T11:47:00Z",
-   "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by…",
    "label": "Rumour"
   }
  ]
