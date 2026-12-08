@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:45:26Z",
+ "generated_at": "2026-12-08T11:57:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "GamesRadar+",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
+   "date": "2026-12-08T11:55:01Z",
+   "summary": "001 patch is available now",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/",
+   "date": "2026-12-08T11:46:02Z",
+   "summary": "It looks like the GTA 6 stash bag glitch people were using to make loads of cash has been patched out by Rockstar Games.",
+   "label": "Rumour"
+  },
   {
    "title": "New GTA 6 update fixes progression blockers and more",
    "source": "GamesRadar+",
@@ -526,22 +542,6 @@
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
    "date": "2026-12-02T20:26:20Z",
    "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
-   "label": "Rumour"
-  },
-  {
-   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-   "date": "2026-12-02T15:00:00Z",
-   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-   "date": "2026-12-02T11:38:30Z",
-   "summary": "Something unusual is happening in Grand Theft Auto 6.",
    "label": "Rumour"
   }
  ]
