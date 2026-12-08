@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:13:44Z",
+ "generated_at": "2026-12-08T13:24:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All Bulletproof Car Locations In GTA 6 & Where To Find Them",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/bulletproof-car-locations-gta-6/",
+   "date": "2026-12-08T13:19:13Z",
+   "summary": "Here's where to find every registerable bulletproof car in Grand Theft Auto 6, as well as how to ensure they stay bulletproof.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Patch Fixes Autosave Bug that Caused Players to Lose Hours of Progress",
    "source": "Polygon",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
    "date": "2026-12-03T15:05:00Z",
    "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
-   "date": "2026-12-03T11:58:00Z",
-   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
    "label": "Rumour"
   }
  ]
