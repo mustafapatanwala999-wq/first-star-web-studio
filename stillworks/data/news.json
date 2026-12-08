@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:08:06Z",
+ "generated_at": "2026-12-08T12:19:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "What Do Family Savings Do in GTA 6—Should You Save $2 Million in BuckMe?",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/family-savings-gta-6/",
+   "date": "2026-12-08T12:07:19Z",
+   "summary": "GTA 6 encourages you to save money through the game, but find out what it actually does and if you really need to.",
+   "label": "Rumour"
+  },
   {
    "title": "Ad expert says GTA 6 is missing out by not selling real ad space in-game",
    "source": "Dexerto",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
    "date": "2026-12-03T11:47:00Z",
    "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
-   "date": "2026-12-03T09:32:20Z",
-   "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
    "label": "Rumour"
   }
  ]
