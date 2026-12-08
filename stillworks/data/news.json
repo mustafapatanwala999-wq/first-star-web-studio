@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:32:43Z",
+ "generated_at": "2026-12-08T11:45:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "New GTA 6 update fixes progression blockers and more",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone/",
+   "date": "2026-12-08T11:30:41Z",
+   "summary": "Jason and Lucia can no longer clip through the map when using their phones, either",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 December 8 Update—Full Patch Notes & Download Size",
    "source": "Insider Gaming",
