@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:20:42Z",
+ "generated_at": "2026-12-08T23:31:35Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -44,8 +44,8 @@
   },
   {
    "name": "Pure Xbox",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Insider Gaming",
@@ -118,14 +118,6 @@
    "url": "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/",
    "date": "2026-12-08T18:40:14Z",
    "summary": "Here's where to find the Black Eagle warehouse safe code in GTA 6 and how to get the Black Eagle Import M306 TMR rifle",
-   "label": "Rumour"
-  },
-  {
-   "title": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
-   "date": "2026-12-08T18:20:00Z",
-   "summary": "\". When GTA 6 launched back in mid-November, Xbox revealed that cloud gaming support would be available on the Xbox One alone, and that you wouldn't be able…",
    "label": "Rumour"
   },
   {
@@ -310,14 +302,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone/",
    "date": "2026-12-08T11:30:41Z",
    "summary": "Jason and Lucia can no longer clip through the map when using their phones, either",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
-   "date": "2026-12-08T10:47:00Z",
-   "summary": "A smattering of fixes. It's time for another GTA 6 update!",
    "label": "Rumour"
   },
   {
