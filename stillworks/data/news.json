@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:26:19Z",
+ "generated_at": "2026-12-08T21:36:38Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
+   "date": "2026-12-08T21:26:40Z",
+   "summary": "\"It's how Lucia greets you when you come home or when Jason greets you\"",
+   "label": "Rumour"
+  },
   {
    "title": "All facial hair magazine locations for Jason in GTA 6",
    "source": "Polygon",
@@ -446,14 +454,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
    "date": "2026-12-06T18:27:58Z",
    "summary": "Neat.",
-   "label": "Rumour"
-  },
-  {
-   "title": "MrBeast contestant falls 43 seconds short of $166K in 100 hour GTA 6 challenge",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/youtube/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
-   "date": "2026-12-06T17:02:49Z",
-   "summary": "Darius earned $166,000 in GTA 6 for his mom’s cake business, and one final police chase determined how much she’d take home.",
    "label": "Rumour"
   },
   {
