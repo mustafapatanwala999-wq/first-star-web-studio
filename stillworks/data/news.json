@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:07:51Z",
+ "generated_at": "2026-12-08T22:18:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to find bulletproof cars in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/",
+   "date": "2026-12-08T22:16:32Z",
+   "summary": "GTA 6's bulletproof cars make it easier to ride out difficult situations.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
    "source": "GamesRadar+",
