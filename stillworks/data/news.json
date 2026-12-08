@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:44:32Z",
+ "generated_at": "2026-12-08T20:54:56Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All facial hair magazine locations for Jason in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-jason-facial-hair-magazine-locations-all/",
+   "date": "2026-12-08T20:50:17Z",
+   "summary": "In this guide, we explain how to unlock all the secret facial hairstyles in GTA 6 for Jason and where to find them.",
+   "label": "Rumour"
+  },
   {
    "title": "Xbox makes GTA 6 playable without a console or Game Pass subscription",
    "source": "Dexerto",
