@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:19:32Z",
+ "generated_at": "2026-12-08T14:30:00Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "All Ways to Spend Money in GTA 6—Best Things to Buy in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/spend-money-gta-6/",
+   "date": "2026-12-08T14:28:52Z",
+   "summary": "GTA 6 gives you so many ways to make money, so let's see every way you can spend your hard-earned dollars in the game.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: Buckingham Windsor Drop vehicle location",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-buckingham-windsor-drop-vehicle-location/",
+   "date": "2026-12-08T14:20:50Z",
+   "summary": "Where to find a Buckingham Windsor Drop in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: Bravado Gauntlet Hellfire vehicle location",
    "source": "VGC",
@@ -265,14 +281,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Bird in the Hand walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-bird-in-the-hand-walkthrough/",
-   "date": "2026-12-07T22:13:12Z",
-   "summary": "Chapter 5 kicks off with Bird in the Hand",
-   "label": "Rumour"
-  },
-  {
    "title": "Girlfriend creates GTA 6-style chore app to send boyfriends on real-life missions",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/girlfriend-creates-gta-6-style-chore-app-to-send-boyfriends-on-real-life-missions-3434781/",
@@ -438,6 +446,14 @@
    "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
    "date": "2026-12-05T16:35:26Z",
    "summary": "’",
+   "label": "Rumour"
+  },
+  {
+   "title": "Sheriff compares ramming stolen school bus to GTA 6 after student leads police on high-speed chase",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/sheriff-compares-ramming-stolen-school-bus-to-gta-6-after-student-leads-police-on-high-speed-chase-3434062/",
+   "date": "2026-12-04T19:39:43Z",
+   "summary": "An Arizona sheriff compared a high school student’s alleged crime spree to GTA 6 after the teen stole a school bus and led police on a high-speed chase.",
    "label": "Rumour"
   },
   {
