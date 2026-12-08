@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:26:45Z",
+ "generated_at": "2026-12-08T00:37:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-capri-rich-boomers/",
+   "date": "2026-12-08T00:30:17Z",
+   "summary": "GTA 6’s fanciest small town, Capri, located on the west coast of Leonida, is indulgent, infuriating, and enviable at once.",
+   "label": "Rumour"
+  },
   {
    "title": "How to get the Buckingham Windsor Drop in GTA 6",
    "source": "PC Gamer",
