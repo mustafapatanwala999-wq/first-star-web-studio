@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:57:09Z",
+ "generated_at": "2026-12-08T12:08:06Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Ad expert says GTA 6 is missing out by not selling real ad space in-game",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/ad-expert-says-gta-6-is-missing-out-by-not-selling-real-ad-space-in-game-3434866/",
+   "date": "2026-12-08T12:04:16Z",
+   "summary": "A marketing expert says that other marketers are “pissed” that Grand Theft Auto 6 won’t sell ad space for real-life adverts in-game.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Here's what you can do with GTA 6 watches",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+   "date": "2026-12-08T11:55:52Z",
+   "summary": "Watches in GTA 6 aren't a type of loot that can be sold",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
    "source": "VGC",
@@ -353,14 +369,6 @@
    "label": "Confirmed"
   },
   {
-   "title": "Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6-npcs-are-so-angry-because-theyre-a-funny-version-of-the-world-that-we-all-live-in-today/",
-   "date": "2026-12-07T14:11:40Z",
-   "summary": "The science goes back to Red Dead Redemption 2",
-   "label": "Confirmed"
-  },
-  {
    "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gaming/gta-6-actor-reveals-rockstar-had-him-record-15000-lines-of-dialogue-for-brian-3434407/",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
    "date": "2026-12-03T09:32:20Z",
    "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-   "date": "2026-12-02T20:26:20Z",
-   "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
    "label": "Rumour"
   }
  ]
