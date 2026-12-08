@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:23:44Z",
+ "generated_at": "2026-12-08T20:34:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Xbox makes GTA 6 playable without a console or Game Pass subscription",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/",
+   "date": "2026-12-08T19:45:11Z",
+   "summary": "Xbox has made Grand Theft Auto 6 available to stream on Samsung Smart TVs, allowing players to experience Rockstar’s latest game without owning a console.",
+   "label": "Rumour"
+  },
   {
    "title": "Samsung Now Lets You Play GTA 6 Without A Console",
    "source": "GameSpot",
