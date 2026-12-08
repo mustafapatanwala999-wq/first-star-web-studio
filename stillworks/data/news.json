@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:52:08Z",
+ "generated_at": "2026-12-08T13:03:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,30 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Patch Fixes Autosave Bug that Caused Players to Lose Hours of Progress",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-grand-theft-auto-autosave-bug-dec-8-patch/",
+   "date": "2026-12-08T12:55:50Z",
+   "summary": "Rockstar has rolled out a GTA 6 patch that is expected to fix the autosave glitch, preventing players from losing progress.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: All Scarface easter eggs and references",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references/",
+   "date": "2026-12-08T12:53:39Z",
+   "summary": "All Scarface easter eggs and the cosmetics that let you cosplay as Tony Montana in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch/",
+   "date": "2026-12-08T12:50:54Z",
+   "summary": "A GTA 6 glitch that allowed players to clip through walls has been fixed, and it undoes several key exploits.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
    "source": "Eurogamer",
@@ -257,14 +281,6 @@
    "label": "Rumour"
   },
   {
-   "title": "The Best GTA 6 Easter Eggs",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-easter-eggs/",
-   "date": "2026-12-07T20:51:27Z",
-   "summary": "Grand Theft Auto 6 features tons of celebrity cameos, pop-culture references, and nods to past Rockstar games.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order & Point Of No Return",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/",
@@ -286,14 +302,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
    "date": "2026-12-07T18:51:31Z",
    "summary": "Grand Theft Auto 6's development budget is expected to be above $1 billion",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Starting From Zero walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-starting-from-zero-walkthrough/",
-   "date": "2026-12-07T18:03:43Z",
-   "summary": "Here's how to complete Starting From Zero, the final mission GTA 6 Chapter 4",
    "label": "Rumour"
   },
   {
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
    "date": "2026-12-03T15:05:00Z",
    "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
-   "date": "2026-12-03T11:58:00Z",
-   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
    "label": "Rumour"
   }
  ]
