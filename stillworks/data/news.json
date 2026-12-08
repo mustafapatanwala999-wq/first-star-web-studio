@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:37:07Z",
+ "generated_at": "2026-12-08T00:47:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,30 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Operation Savage Glory walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-operation-savage-glory-walkthrough/",
+   "date": "2026-12-08T00:46:54Z",
+   "summary": "Here's how to complete Operation Savage Glory in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Doggie Bag walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-doggie-bag-walkthrough/",
+   "date": "2026-12-08T00:45:06Z",
+   "summary": "How to complete Doggie Bag and rescue Rocco",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-feel-timeless-tonally-which-is-why-it-passed-on-6-7-memes-in-favor-of-classics-from-the-60s-and-70s/",
+   "date": "2026-12-08T00:41:09Z",
+   "summary": "\"The trickiest stuff to play with is the most modern stuff that may age poorly, but Michael Mann?",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
    "source": "Polygon",
@@ -270,14 +294,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-weapons/",
    "date": "2026-12-07T16:06:21Z",
    "summary": "Here's how to complete VCIA Takedown in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Paranormal, Hidden and Secret missions in GTA 6",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
-   "date": "2026-12-07T16:00:06Z",
-   "summary": "All of GTA 6's weird and creepy missions",
    "label": "Rumour"
   },
   {
