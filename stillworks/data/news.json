@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:07:52Z",
+ "generated_at": "2026-12-08T14:19:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "GamesRadar+",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -273,14 +273,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 VC Baby walkthrough: Should you help Mattia?",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-vc-baby-walkthrough-should-you-help-mattia/",
-   "date": "2026-12-07T22:12:59Z",
-   "summary": "Should you trust Mattia in VC Baby?",
-   "label": "Rumour"
-  },
-  {
    "title": "Girlfriend creates GTA 6-style chore app to send boyfriends on real-life missions",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/girlfriend-creates-gta-6-style-chore-app-to-send-boyfriends-on-real-life-missions-3434781/",
@@ -446,14 +438,6 @@
    "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
    "date": "2026-12-05T16:35:26Z",
    "summary": "’",
-   "label": "Rumour"
-  },
-  {
-   "title": "Sheriff compares ramming stolen school bus to GTA 6 after student leads police on high-speed chase",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/sheriff-compares-ramming-stolen-school-bus-to-gta-6-after-student-leads-police-on-high-speed-chase-3434062/",
-   "date": "2026-12-04T19:39:43Z",
-   "summary": "An Arizona sheriff compared a high school student’s alleged crime spree to GTA 6 after the teen stole a school bus and led police on a high-speed chase.",
    "label": "Rumour"
   },
   {
