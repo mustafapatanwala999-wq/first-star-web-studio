@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:05:55Z",
+ "generated_at": "2026-12-08T00:16:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -414,14 +414,6 @@
    "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
    "date": "2026-12-05T16:35:26Z",
    "summary": "’",
-   "label": "Rumour"
-  },
-  {
-   "title": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
-   "date": "2026-12-05T14:46:05Z",
-   "summary": "\"It's lots of different scenarios\"",
    "label": "Rumour"
   },
   {
