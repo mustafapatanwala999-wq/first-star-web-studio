@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:06:46Z",
+ "generated_at": "2026-12-09T19:17:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/",
+   "date": "2026-12-09T19:16:47Z",
+   "summary": "GTA 6 players have discovered a mysterious reference to Liberty City hidden on a cargo ship, sparking theories of a GTA 4 remake or DLC.",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar boss says you can play GTA 6 \"exactly the way\" you played older Grand Theft Auto games",
    "source": "GamesRadar+",
@@ -97,7 +105,7 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 PC speculation picks up after Rockstar test apps appear on Steam",
+   "title": "GTA 6 PC reveal rumor falls apart after SteamDB listings point to GTA 5",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
    "date": "2026-12-09T16:25:52Z",
