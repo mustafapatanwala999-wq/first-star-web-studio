@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:38:35Z",
+ "generated_at": "2026-12-09T01:48:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find and Throw the Easter Egg in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-easter-egg-throw/",
+   "date": "2026-12-09T01:41:50Z",
+   "summary": "GTA 6 has an easter egg where you need to find and throw a literal easter egg to trigger a cutscene.",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More",
    "source": "Insider Gaming",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
    "date": "2026-12-03T09:32:20Z",
    "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-   "date": "2026-12-02T20:26:20Z",
-   "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
    "label": "Rumour"
   }
  ]
