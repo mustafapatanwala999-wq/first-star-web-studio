@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T21:01:10Z",
+ "generated_at": "2026-12-09T21:11:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Eurogamer",
@@ -359,14 +359,6 @@
    "date": "2026-12-08T12:21:30Z",
    "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the…",
    "label": "Confirmed"
-  },
-  {
-   "title": "Ananta’s New Trailer Is Full Of Kung Fu, Bunny Girls, And Questionable Career Choices",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/",
-   "date": "2026-12-08T12:05:54Z",
-   "summary": "Any open-world game following in the wake of GTA 6 will have a high bar to clear, but Ananta has a few things going for it: anime-inspired weirdness, a story…",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
