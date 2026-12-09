@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:30:11Z",
+ "generated_at": "2026-12-09T20:40:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Polygon",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-lucia-nude-report-pornhub-searches-gta/",
+   "date": "2026-12-09T20:29:21Z",
+   "summary": "Grand Theft Auto skyrocketed on PornHub this year thanks to everyone wanting to see Lucia nude all over the place.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
    "source": "Eurogamer",
@@ -361,14 +369,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Ad expert says GTA 6 is missing out by not selling real ad space in-game",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/ad-expert-says-gta-6-is-missing-out-by-not-selling-real-ad-space-in-game-3434866/",
-   "date": "2026-12-08T12:04:16Z",
-   "summary": "A marketing expert says that other marketers are “pissed” that Grand Theft Auto 6 won’t sell ad space for real-life adverts in-game.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
@@ -406,14 +406,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
    "date": "2026-12-06T19:39:10Z",
    "summary": "It's a weird time for enjoying games on the personal computer.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
-   "date": "2026-12-06T18:27:58Z",
-   "summary": "Neat.",
    "label": "Rumour"
   },
   {
