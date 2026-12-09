@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:54:32Z",
+ "generated_at": "2026-12-09T16:05:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Pure Xbox",
@@ -350,14 +350,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
    "date": "2026-12-08T10:45:00Z",
    "summary": "001 does. 001. It'll be rolling out throughout the day, so keep checking for updates.",
-   "label": "Rumour"
-  },
-  {
-   "title": "After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay",
-   "date": "2026-12-08T02:00:00Z",
-   "summary": "Pre-order packs available on PS Store today.",
    "label": "Rumour"
   },
   {
