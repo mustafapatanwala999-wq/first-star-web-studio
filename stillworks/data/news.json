@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T15:02:23Z",
+ "generated_at": "2026-12-09T15:12:49Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Eurogamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -65,6 +65,30 @@
  ],
  "items": [
   {
+   "title": "GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one/",
+   "date": "2026-12-09T15:03:52Z",
+   "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Full GTA 6 Cellerica questline guide and all choices explained",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cellerica-andy/",
+   "date": "2026-12-09T15:01:47Z",
+   "summary": "Here's how you complete all Andy and Cellerica-related missions in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Game Awards 2026 predictions: GTA 6 on PC, Divinity, and a new Warlock trailer make my top 10 shortlist",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions/",
+   "date": "2026-12-09T14:59:41Z",
+   "summary": "From Resident Evil Veronica to GTA 6, I'm making 10 predictions for The Game Awards 2026 to help you know what to look out for",
+   "label": "Rumour"
+  },
+  {
    "title": "Should you buy Eddie's NFT in GTA 6?",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/",
@@ -78,14 +102,6 @@
    "url": "https://www.gamespot.com/articles/with-gta-6-rockstar-intentionally-avoided-6-7-memes-and-covid-references/",
    "date": "2026-12-09T14:19:28Z",
    "summary": "\" That meant no 6-7 memes or references to COVID.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete the Mario & Luigi Easter Egg in GTA 6—Free Caps Reward",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-mario-luigi-easter-egg-free-caps/",
-   "date": "2026-12-09T13:21:13Z",
-   "summary": "Rockstar Games has added an easter egg in GTA 6 that pays tribute to Mario and Luigi, and completing it rewards you with free caps.",
    "label": "Rumour"
   },
   {
