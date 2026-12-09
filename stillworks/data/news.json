@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:47:31Z",
+ "generated_at": "2026-12-09T22:57:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Insider Gaming",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch",
+   "date": "2026-12-09T22:50:00Z",
+   "summary": "Via a new report from Kotaku. Following the ultra-successful release of GTA 6 last month, it's no surprise that fans are already speculating on when the…",
+   "label": "Rumour"
+  },
   {
    "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
    "source": "Insider Gaming",
