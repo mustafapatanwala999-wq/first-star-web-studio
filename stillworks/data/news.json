@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:19:42Z",
+ "generated_at": "2026-12-09T14:30:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Should you buy Eddie's NFT in GTA 6?",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/",
+   "date": "2026-12-09T14:22:58Z",
+   "summary": "This is a guide explaining whether you should spend $20,000 on Eddie Acosta's NFT or refuse during the \"Say Yes To Yield\" mission in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find and Complete the Mario & Luigi Easter Egg in GTA 6—Free Caps Reward",
    "source": "Insider Gaming",
@@ -159,14 +167,6 @@
    "date": "2026-12-09T10:48:49Z",
    "summary": "Rockstar Games’ Rob Nelson has explained why NPCs in GTA 6 are so quick to call the police on you, and why officers look for you so quickly.",
    "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/bafta-2027-game-awards-finalists/",
-   "date": "2026-12-09T10:40:32Z",
-   "summary": "The 2027 BAFTA Games Awards longlist sees GTA 6 and 007 First Light appear in its major categories",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6: Should you shoot Mendez in GTA 6?",
