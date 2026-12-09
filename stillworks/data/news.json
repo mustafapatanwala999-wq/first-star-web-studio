@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:56:22Z",
+ "generated_at": "2026-12-09T01:06:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
+   "date": "2026-12-09T01:00:00Z",
+   "summary": "They will appreciate this. Lucia appreciates it when you do the little things for her in GTA 6, but wouldn’t it be nice if your real-life partner went the…",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 is a horror game now that its spookiest unsolved mystery is beaming through car radios",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/",
+   "date": "2026-12-09T00:56:57Z",
+   "summary": "\"There's a road that shouldn’t be, A town you should not see\"",
+   "label": "Rumour"
+  },
   {
    "title": "How To Rob Bank Vaults in GTA 6—Best Method and Missions, Explained",
    "source": "Insider Gaming",
@@ -526,14 +542,6 @@
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
    "date": "2026-12-02T20:26:20Z",
    "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
-   "label": "Rumour"
-  },
-  {
-   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-   "date": "2026-12-02T15:00:00Z",
-   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
    "label": "Rumour"
   }
  ]
