@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:32:34Z",
+ "generated_at": "2026-12-09T10:43:37Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/bafta-2027-game-awards-finalists/",
+   "date": "2026-12-09T10:40:32Z",
+   "summary": "The 2027 BAFTA Games Awards longlist sees GTA 6 and 007 First Light appear in its major categories",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: Should you shoot Mendez in GTA 6?",
    "source": "VGC",
@@ -534,14 +542,6 @@
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
    "date": "2026-12-02T20:26:20Z",
    "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
-   "label": "Rumour"
-  },
-  {
-   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-   "date": "2026-12-02T15:00:00Z",
-   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
    "label": "Rumour"
   }
  ]
