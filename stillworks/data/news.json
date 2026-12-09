@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:28:00Z",
+ "generated_at": "2026-12-09T19:38:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All Vice Beach standout vehicles in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-beach-locations-list-grand-theft-auto/",
+   "date": "2026-12-09T19:28:25Z",
+   "summary": "This is a guide listing all the standout vehicles in Vice Beach in GTA 6 and where to find them.",
+   "label": "Rumour"
+  },
   {
    "title": "Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
    "source": "Dexerto",
