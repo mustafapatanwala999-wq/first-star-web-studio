@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:10:11Z",
+ "generated_at": "2026-12-09T17:20:37Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,12 +20,12 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "GamesRadar+",
@@ -129,14 +129,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Should you kill or spare Kyle in GTA 6?",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk/",
-   "date": "2026-12-09T15:21:53Z",
-   "summary": "Here's what happens to Kyle McKittrick if you spare his life in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s Stephen Root Reflects On Being In The Biggest Game Ever And Working On It For Three Years",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6s-stephen-root-reflects-on-being-in-the-biggest-game-ever-and-working-on-it-for-three-years/",
@@ -231,14 +223,6 @@
    "date": "2026-12-09T10:48:49Z",
    "summary": "Rockstar Games’ Rob Nelson has explained why NPCs in GTA 6 are so quick to call the police on you, and why officers look for you so quickly.",
    "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6: Should you shoot Mendez in GTA 6?",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-should-you-shoot-mendez-in-gta-6/",
-   "date": "2026-12-09T09:40:07Z",
-   "summary": "Should you shoot Mendez or take his deal in GTA 6?",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
