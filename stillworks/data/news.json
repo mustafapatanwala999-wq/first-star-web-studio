@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:22:11Z",
+ "generated_at": "2026-12-09T12:32:39Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -65,6 +65,22 @@
  ],
  "items": [
   {
+   "title": "GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/",
+   "date": "2026-12-09T12:31:08Z",
+   "summary": "Following a slew of unidentified updates landing in Rockstar's yard on Steam, users now believe a GTA 6 PC reveal is about to happen.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Game Awards 2026: All Game of the Year Nominees and Predictions",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/game-of-the-year-goty-game-awards-2026-frontrunners/",
+   "date": "2026-12-09T12:21:31Z",
+   "summary": "We rank the contenders for GOTY 2026 at TGAs, including GTA 6 and Zelda: Ocarina of Time",
+   "label": "Rumour"
+  },
+  {
    "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
@@ -121,14 +137,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find and Throw the Easter Egg in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-easter-egg-throw/",
-   "date": "2026-12-09T01:41:50Z",
-   "summary": "GTA 6 has an easter egg where you need to find and throw a literal easter egg to trigger a cutscene.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
@@ -142,14 +150,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/",
    "date": "2026-12-09T00:56:57Z",
    "summary": "\"There's a road that shouldn’t be, A town you should not see\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find bulletproof cars in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/",
-   "date": "2026-12-08T22:16:32Z",
-   "summary": "GTA 6's bulletproof cars make it easier to ride out difficult situations.",
    "label": "Rumour"
   },
   {
