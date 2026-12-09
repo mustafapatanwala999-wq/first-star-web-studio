@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:38:22Z",
+ "generated_at": "2026-12-09T19:48:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to get the Pegassi Toros in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+   "date": "2026-12-09T19:39:00Z",
+   "summary": "Randy wants you to steal it, so here's a couple great spots to find one.",
+   "label": "Rumour"
+  },
   {
    "title": "All Vice Beach standout vehicles in GTA 6",
    "source": "Polygon",
