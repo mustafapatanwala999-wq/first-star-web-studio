@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-09T20:09:26Z",
+ "generated_at": "2026-12-09T20:19:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "name": "PC Gamer",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
+   "date": "2026-12-09T20:19:10Z",
+   "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Online Reportedly Won’t Release Until At Least Summer 2027",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
+   "date": "2026-12-09T20:17:18Z",
+   "summary": "GTA 6 Online is highly anticipated, but reports state that it may not release until the summer of 2027, six months after the game released.",
+   "label": "Rumour"
+  },
   {
    "title": "How to get the Pegassi Toros in GTA 6",
    "source": "PC Gamer",
@@ -377,14 +393,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
-   "date": "2026-12-07T21:07:37Z",
-   "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the…",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
@@ -446,14 +454,6 @@
    "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
    "date": "2026-12-03T11:47:00Z",
    "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
-   "date": "2026-12-03T09:32:20Z",
-   "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
    "label": "Rumour"
   }
  ]
