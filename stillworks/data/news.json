@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:04:25Z",
+ "generated_at": "2026-12-09T13:14:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to watch The Game Awards 2026 and what we're expecting including The Witcher 4 and Resident Evil Veronica",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/events-conferences/how-to-watch-the-game-awards-2026-and-what-were-expecting-including-the-witcher-4-and-resident-evil-veronica/",
+   "date": "2026-12-09T13:06:50Z",
+   "summary": "GTA 6 seems likely to win big with nine nominations",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards",
    "source": "GamesRadar+",
