@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T02:40:49Z",
+ "generated_at": "2026-12-09T02:51:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -54,8 +54,8 @@
   },
   {
    "name": "Dexerto",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -134,6 +134,14 @@
    "url": "https://www.polygon.com/gta-6-jason-facial-hair-magazine-locations-all/",
    "date": "2026-12-08T20:50:17Z",
    "summary": "In this guide, we explain how to unlock all the secret facial hairstyles in GTA 6 for Jason and where to find them.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Xbox makes GTA 6 playable without a console or Game Pass subscription",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/",
+   "date": "2026-12-08T19:45:11Z",
+   "summary": "Xbox has made Grand Theft Auto 6 available to stream on Samsung Smart TVs, allowing players to experience Rockstar’s latest game without owning a console.",
    "label": "Rumour"
   },
   {
@@ -217,6 +225,14 @@
    "label": "Rumour"
   },
   {
+   "title": "Rockstar deliberately left 6-7 memes out of GTA 6 to keep the game timeless",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-deliberately-left-6-7-memes-out-of-gta-6-to-keep-the-game-timeless-3435005/",
+   "date": "2026-12-08T16:52:45Z",
+   "summary": "The lengthy process of writing GTA 6’s narrative and designing its missions also influenced how Rockstar approached topical subjects.",
+   "label": "Rumour"
+  },
+  {
    "title": "Spending too much money on Jason and Lucia creates a narrative dissonance in GTA 6, but I don't care",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/spending-too-much-money-on-jason-and-lucia-creates-a-narrative-dissonance-in-gta-6-but-i-dont-care/",
@@ -230,6 +246,14 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gallivanter-baller-st-d/",
    "date": "2026-12-08T15:51:26Z",
    "summary": "If you want a GTA 6 Gallivanter Baller ST-D for Randy, here's where you need to look",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
+   "date": "2026-12-08T15:38:18Z",
+   "summary": "Unofficial PC ports for GTA 6 have been shown running on handheld devices with SteamOS and Windows, even though there have been clampdowns from Take-Two.",
    "label": "Rumour"
   },
   {
@@ -265,6 +289,14 @@
    "label": "Rumour"
   },
   {
+   "title": "GTA 6 boss explains why some “realism” was left out including toilet breaks and more",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-boss-explains-why-some-realism-was-left-out-including-toilet-breaks-and-more-3434918/",
+   "date": "2026-12-08T14:19:45Z",
+   "summary": "Rockstar Games’ Rob Nelson has revealed where they drew the line with “annoying realism” in Grand Theft Auto 6, even though other parts made it in.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
@@ -286,6 +318,14 @@
    "url": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/",
    "date": "2026-12-08T12:05:54Z",
    "summary": "Any open-world game following in the wake of GTA 6 will have a high bar to clear, but Ananta has a few things going for it: anime-inspired weirdness, a story…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Ad expert says GTA 6 is missing out by not selling real ad space in-game",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/ad-expert-says-gta-6-is-missing-out-by-not-selling-real-ad-space-in-game-3434866/",
+   "date": "2026-12-08T12:04:16Z",
+   "summary": "A marketing expert says that other marketers are “pissed” that Grand Theft Auto 6 won’t sell ad space for real-life adverts in-game.",
    "label": "Rumour"
   },
   {
@@ -345,6 +385,14 @@
    "label": "Rumour"
   },
   {
+   "title": "Girlfriend creates GTA 6-style chore app to send boyfriends on real-life missions",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/girlfriend-creates-gta-6-style-chore-app-to-send-boyfriends-on-real-life-missions-3434781/",
+   "date": "2026-12-07T21:42:50Z",
+   "summary": "A woman has found a creative way to get her GTA 6-obsessed boyfriend to run errands by developing an app that turns everyday tasks into missions.",
+   "label": "Rumour"
+  },
+  {
    "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
@@ -390,6 +438,30 @@
    "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
    "date": "2026-12-07T16:18:36Z",
    "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Red Dead Redemption 2’s biggest mystery continues in GTA 6 as new clues discovered",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/",
+   "date": "2026-12-07T14:51:53Z",
+   "summary": "Red Dead Redemption 2’s infamous Spider Dream Mystery has seemingly carried over into GTA 6, with players discovering a series of clues.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/gta-6-actor-reveals-rockstar-had-him-record-15000-lines-of-dialogue-for-brian-3434407/",
+   "date": "2026-12-07T11:26:25Z",
+   "summary": "Root explained that he had to record different variations of conversations to accommodate player choices, including simple optional events.",
+   "label": "Confirmed"
+  },
+  {
+   "title": "GTA 6 snow weather found in game files as modder reveals what it looks like",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/",
+   "date": "2026-12-07T11:13:21Z",
+   "summary": "A GTA 6 modder has shown off what snowy weather could look like in Leonida, and it looks absolutely stunning.",
    "label": "Rumour"
   },
   {
@@ -470,22 +542,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
    "date": "2026-12-03T09:32:20Z",
    "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-   "date": "2026-12-02T20:26:20Z",
-   "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
-   "label": "Rumour"
-  },
-  {
-   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-   "date": "2026-12-02T15:00:00Z",
-   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
    "label": "Rumour"
   }
  ]
