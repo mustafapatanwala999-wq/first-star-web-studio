@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:25:19Z",
+ "generated_at": "2026-12-09T13:35:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -289,14 +289,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Dev makes GTA 6-inspired app to send her boyfriend on real missions – and you can use it too",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/dev-makes-gta-6-inspired-app-to-send-her-boyfriend-on-real-missions-like-getting-her-coffee-and-you-can-use-it-too/",
-   "date": "2026-12-08T15:24:00Z",
-   "summary": "Your partner will appreciate this",
-   "label": "Rumour"
-  },
-  {
    "title": "'It's Definitely a Justice Album': Justice Talk About Their GTA 6 Music Score in Fascinating Interview",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/its-definitely-a-justice-album-justice-talk-about-their-gta-6-music-score-in-fascinating-interview",
@@ -430,14 +422,6 @@
    "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
    "date": "2026-12-07T16:18:36Z",
    "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Red Dead Redemption 2’s biggest mystery continues in GTA 6 as new clues discovered",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/",
-   "date": "2026-12-07T14:51:53Z",
-   "summary": "Red Dead Redemption 2’s infamous Spider Dream Mystery has seemingly carried over into GTA 6, with players discovering a series of clues.",
    "label": "Rumour"
   },
   {
