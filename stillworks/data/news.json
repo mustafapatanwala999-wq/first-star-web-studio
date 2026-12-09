@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T16:38:06Z",
+ "generated_at": "2026-12-09T16:48:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Eurogamer",
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Polygon",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to find a GTA 6 Ascot Paragon for Randy",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ascot-paragon/",
+   "date": "2026-12-09T16:42:20Z",
+   "summary": "Randy might give you a location for the GTA 6 Ascot Paragon, but there are a few places to look",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Catch Me If You Can trophy and achievement guide",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
+   "date": "2026-12-09T16:39:44Z",
+   "summary": "How to unlock the Catch Me If You Can trophy and achievement in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 PC speculation picks up after Rockstar test apps appear on Steam",
    "source": "Dexerto",
@@ -249,14 +265,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
-   "date": "2026-12-08T21:26:40Z",
-   "summary": "\"It's how Lucia greets you when you come home or when Jason greets you\"",
-   "label": "Rumour"
-  },
-  {
    "title": "Xbox makes GTA 6 playable without a console or Game Pass subscription",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/",
@@ -278,14 +286,6 @@
    "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
    "date": "2026-12-08T18:20:00Z",
    "summary": "\". When GTA 6 launched back in mid-November, Xbox revealed that cloud gaming support would be available on the Xbox One alone, and that you wouldn't be able…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Protective Custody walkthrough: Should you proceed or postpone?",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-protective-custody-walkthrough-should-you-proceed-or-postpone/",
-   "date": "2026-12-08T17:32:06Z",
-   "summary": "What happens if you proceed or postpone Protective Custody in GTA 6",
    "label": "Rumour"
   },
   {
@@ -393,14 +393,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Is Bigger Than Christmas (Music)",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/",
-   "date": "2026-12-07T17:59:30Z",
-   "summary": "The latest Billboard charts have landed, and Grand Theft Auto 6' s official album remained No.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
@@ -430,14 +422,6 @@
    "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
    "date": "2026-12-06T12:14:50Z",
    "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different…",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
-   "date": "2026-12-06T11:39:09Z",
-   "summary": "\"You can actually call yourself on the phone.",
    "label": "Rumour"
   },
   {
