@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:56:36Z",
+ "generated_at": "2026-12-09T14:08:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -270,14 +270,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/spending-too-much-money-on-jason-and-lucia-creates-a-narrative-dissonance-in-gta-6-but-i-dont-care/",
    "date": "2026-12-08T16:30:00Z",
    "summary": "I'm in no rush to leave Vice City, so I'm choosing to fill up the wardrobe as our joint BuckMe account languishes",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to get a GTA 6 Gallivanter Baller ST-D",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gallivanter-baller-st-d/",
-   "date": "2026-12-08T15:51:26Z",
-   "summary": "If you want a GTA 6 Gallivanter Baller ST-D for Randy, here's where you need to look",
    "label": "Rumour"
   },
   {
