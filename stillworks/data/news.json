@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:53:57Z",
+ "generated_at": "2026-12-09T11:04:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar explains why GTA 6 NPCs call police so quickly to report your crimes",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-explains-why-gta-6-npcs-call-police-so-quickly-to-report-your-crimes-3435172/",
+   "date": "2026-12-09T10:48:49Z",
+   "summary": "Rockstar Games’ Rob Nelson has explained why NPCs in GTA 6 are so quick to call the police on you, and why officers look for you so quickly.",
+   "label": "Confirmed"
+  },
   {
    "title": "GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists",
    "source": "Polygon",
@@ -121,14 +129,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find the Teenage Mutant Ninja Turtles Easter Egg in GTA 6—Location, Triggers, and More",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-teenage-mutant-ninja-turtles-easter-egg/",
-   "date": "2026-12-09T00:21:57Z",
-   "summary": "GTA 6 has a Teenage Mutant Ninja Turtles easter egg and this guide explains how you can find and trigger it in the game.",
-   "label": "Rumour"
-  },
-  {
    "title": "Where to find bulletproof cars in GTA 6",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/",
@@ -142,14 +142,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
    "date": "2026-12-08T21:26:40Z",
    "summary": "\"It's how Lucia greets you when you come home or when Jason greets you\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "All facial hair magazine locations for Jason in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-jason-facial-hair-magazine-locations-all/",
-   "date": "2026-12-08T20:50:17Z",
-   "summary": "In this guide, we explain how to unlock all the secret facial hairstyles in GTA 6 for Jason and where to find them.",
    "label": "Rumour"
   },
   {
@@ -329,14 +321,6 @@
    "label": "Rumour"
   },
   {
-   "title": "New GTA 6 update fixes progression blockers and more",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone/",
-   "date": "2026-12-08T11:30:41Z",
-   "summary": "Jason and Lucia can no longer clip through the map when using their phones, either",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
@@ -441,22 +425,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gaming/gta-6-actor-reveals-rockstar-had-him-record-15000-lines-of-dialogue-for-brian-3434407/",
-   "date": "2026-12-07T11:26:25Z",
-   "summary": "Root explained that he had to record different variations of conversations to accommodate player choices, including simple optional events.",
-   "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6 snow weather found in game files as modder reveals what it looks like",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/",
-   "date": "2026-12-07T11:13:21Z",
-   "summary": "A GTA 6 modder has shown off what snowy weather could look like in Leonida, and it looks absolutely stunning.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
@@ -542,6 +510,14 @@
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
    "date": "2026-12-02T20:26:20Z",
    "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
+   "label": "Rumour"
+  },
+  {
+   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
+   "date": "2026-12-02T15:00:00Z",
+   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
    "label": "Rumour"
   }
  ]
