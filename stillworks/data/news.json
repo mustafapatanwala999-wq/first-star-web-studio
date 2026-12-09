@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:21:55Z",
+ "generated_at": "2026-12-09T22:06:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,12 +15,12 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -97,19 +97,19 @@
    "label": "Rumour"
   },
   {
+   "title": "GTA 6 Online reportedly still in development and won’t arrive until at least summer 2027",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
+   "date": "2026-12-09T20:14:15Z",
+   "summary": "Grand Theft Auto 6 players could be waiting until at least summer 2027 to get their hands on the game’s multiplayer mode.",
+   "label": "Rumour"
+  },
+  {
    "title": "How to get the Pegassi Toros in GTA 6",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
    "date": "2026-12-09T19:39:00Z",
    "summary": "Randy wants you to steal it, so here's a couple great spots to find one.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Vice Beach standout vehicles in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-beach-locations-list-grand-theft-auto/",
-   "date": "2026-12-09T19:28:25Z",
-   "summary": "This is a guide listing all the standout vehicles in Vice Beach in GTA 6 and where to find them.",
    "label": "Rumour"
   },
   {
@@ -390,14 +390,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
    "date": "2026-12-07T09:21:20Z",
    "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6, snow is not among them.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players…",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-   "date": "2026-12-06T19:39:10Z",
-   "summary": "It's a weird time for enjoying games on the personal computer.",
    "label": "Rumour"
   },
   {
