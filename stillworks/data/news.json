@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:43:05Z",
+ "generated_at": "2026-12-09T12:53:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/",
+   "date": "2026-12-09T12:48:04Z",
+   "summary": "These apparent changes aren't quite as new as you might expect",
+   "label": "Rumour"
+  },
   {
    "title": "All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Game & Secret Mushroom Hideout",
    "source": "Insider Gaming",
@@ -217,7 +225,7 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nods",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
    "date": "2026-12-08T17:10:10Z",
