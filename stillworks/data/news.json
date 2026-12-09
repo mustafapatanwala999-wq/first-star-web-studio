@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:16:20Z",
+ "generated_at": "2026-12-09T16:27:35Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -382,14 +382,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
    "date": "2026-12-07T22:47:19Z",
    "summary": "Randy wants this car and it's one of the easiest to get.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Girlfriend creates GTA 6-style chore app to send boyfriends on real-life missions",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/girlfriend-creates-gta-6-style-chore-app-to-send-boyfriends-on-real-life-missions-3434781/",
-   "date": "2026-12-07T21:42:50Z",
-   "summary": "A woman has found a creative way to get her GTA 6-obsessed boyfriend to run errands by developing an app that turns everyday tasks into missions.",
    "label": "Rumour"
   },
   {
