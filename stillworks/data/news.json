@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:27:35Z",
+ "generated_at": "2026-12-09T16:38:06Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 PC speculation picks up after Rockstar test apps appear on Steam",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
+   "date": "2026-12-09T16:25:52Z",
+   "summary": "GTA 6 fans thought they’d found a clue pointing to a PC reveal at The Game Awards, but the SteamDB listings behind the rumor link back to GTA 5 and include…",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
    "source": "GamesRadar+",
@@ -278,14 +286,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-protective-custody-walkthrough-should-you-proceed-or-postpone/",
    "date": "2026-12-08T17:32:06Z",
    "summary": "What happens if you proceed or postpone Protective Custody in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Ten Pin trophy and achievement guide",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/",
-   "date": "2026-12-08T17:11:07Z",
-   "summary": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
