@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:14:17Z",
+ "generated_at": "2026-12-09T00:25:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find the Teenage Mutant Ninja Turtles Easter Egg in GTA 6—Location, Triggers, and More",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-teenage-mutant-ninja-turtles-easter-egg/",
+   "date": "2026-12-09T00:21:57Z",
+   "summary": "GTA 6 has a Teenage Mutant Ninja Turtles easter egg and this guide explains how you can find and trigger it in the game.",
+   "label": "Rumour"
+  },
   {
    "title": "Where to find bulletproof cars in GTA 6",
    "source": "Polygon",
