@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T15:12:49Z",
+ "generated_at": "2026-12-09T15:23:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -65,11 +65,11 @@
  ],
  "items": [
   {
-   "title": "GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one/",
-   "date": "2026-12-09T15:03:52Z",
-   "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have…",
+   "title": "Should you kill or spare Kyle in GTA 6?",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk/",
+   "date": "2026-12-09T15:21:53Z",
+   "summary": "Here's what happens to Kyle McKittrick if you spare his life in GTA 6",
    "label": "Rumour"
   },
   {
@@ -254,14 +254,6 @@
    "url": "https://www.dexerto.com/gta/rockstar-deliberately-left-6-7-memes-out-of-gta-6-to-keep-the-game-timeless-3435005/",
    "date": "2026-12-08T16:52:45Z",
    "summary": "The lengthy process of writing GTA 6’s narrative and designing its missions also influenced how Rockstar approached topical subjects.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Spending too much money on Jason and Lucia creates a narrative dissonance in GTA 6, but I don't care",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/spending-too-much-money-on-jason-and-lucia-creates-a-narrative-dissonance-in-gta-6-but-i-dont-care/",
-   "date": "2026-12-08T16:30:00Z",
-   "summary": "I'm in no rush to leave Vice City, so I'm choosing to fill up the wardrobe as our joint BuckMe account languishes",
    "label": "Rumour"
   },
   {
