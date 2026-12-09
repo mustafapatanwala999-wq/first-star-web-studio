@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T13:35:53Z",
+ "generated_at": "2026-12-09T13:46:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -414,14 +414,6 @@
    "url": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
    "date": "2026-12-07T16:53:44Z",
    "summary": "The attention to detail in Rockstar's Grand Theft Auto 6 is, in many instances, frankly absurd--but the game also takes some creative liberties in areas.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
-   "date": "2026-12-07T16:18:36Z",
-   "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at…",
    "label": "Rumour"
   },
   {
