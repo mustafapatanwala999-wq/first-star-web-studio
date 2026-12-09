@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:08:47Z",
+ "generated_at": "2026-12-09T14:19:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -238,14 +238,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/",
    "date": "2026-12-08T17:11:07Z",
    "summary": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nods",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
-   "date": "2026-12-08T17:10:10Z",
-   "summary": "The winners will be announced in April",
    "label": "Rumour"
   },
   {
