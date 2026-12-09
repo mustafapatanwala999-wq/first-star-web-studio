@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:58:55Z",
+ "generated_at": "2026-12-09T17:10:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -166,14 +166,6 @@
    "url": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions/",
    "date": "2026-12-09T14:59:41Z",
    "summary": "From Resident Evil Veronica to GTA 6, I'm making 10 predictions for The Game Awards 2026 to help you know what to look out for",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you buy Eddie's NFT in GTA 6?",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/",
-   "date": "2026-12-09T14:22:58Z",
-   "summary": "This is a guide explaining whether you should spend $20,000 on Eddie Acosta's NFT or refuse during the \"Say Yes To Yield\" mission in GTA 6.",
    "label": "Rumour"
   },
   {
