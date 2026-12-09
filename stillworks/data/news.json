@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:59:26Z",
+ "generated_at": "2026-12-09T12:10:59Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+   "date": "2026-12-09T12:02:10Z",
+   "summary": "If you want an idea of what kind of developer Rockstar Games might be, consider the backflip.",
+   "label": "Rumour"
+  },
   {
    "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
    "source": "Eurogamer",
@@ -494,14 +502,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
    "date": "2026-12-03T09:32:20Z",
    "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-   "date": "2026-12-02T20:26:20Z",
-   "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
    "label": "Rumour"
   }
  ]
