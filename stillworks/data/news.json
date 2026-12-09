@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:53:43Z",
+ "generated_at": "2026-12-09T13:04:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Pure Xbox",
@@ -233,14 +233,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6: Sneakthief trophy and achievement guide",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-sneakthief-trophy-achievement-guide/",
-   "date": "2026-12-08T17:09:11Z",
-   "summary": "How to unlock the Sneakthief trophy and achievement in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
@@ -390,14 +382,6 @@
    "url": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
    "date": "2026-12-07T21:07:37Z",
    "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar Dominates PS5, PS4 Download Charts with GTA 6 and Red Dead Redemption 2",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/rockstar-dominates-ps5-ps4-download-charts-with-gta-6-and-red-dead-redemption-2",
-   "date": "2026-12-07T19:30:00Z",
-   "summary": "Double-barrelled. Well, it's safe to say that November was a very profitable month for Rockstar Games.",
    "label": "Rumour"
   },
   {
