@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:31:20Z",
+ "generated_at": "2026-12-09T17:41:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar boss says you can play GTA 6 \"exactly the way\" you played older Grand Theft Auto games",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-you-can-play-gta-6-exactly-the-way-you-played-older-grand-theft-auto-games-the-new-stuff-is-meant-to-ask-do-you-care/",
+   "date": "2026-12-09T17:34:28Z",
+   "summary": "There are just added ramifications to your choices now",
+   "label": "Confirmed"
+  },
+  {
+   "title": "GTA 6 The End of the Road walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/",
+   "date": "2026-12-09T17:32:07Z",
+   "summary": "Here's how to complete the final mission in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "Where to find a GTA 6 Ascot Paragon for Randy",
    "source": "GamesRadar+",
@@ -225,14 +241,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 is a horror game now that its spookiest unsolved mystery is beaming through car radios",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/",
-   "date": "2026-12-09T00:56:57Z",
-   "summary": "\"There's a road that shouldn’t be, A town you should not see\"",
-   "label": "Rumour"
-  },
-  {
    "title": "Xbox makes GTA 6 playable without a console or Game Pass subscription",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/",
@@ -326,14 +334,6 @@
    "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
    "date": "2026-12-08T10:47:00Z",
    "summary": "A smattering of fixes. It's time for another GTA 6 update!",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
-   "date": "2026-12-08T10:45:00Z",
-   "summary": "001 does. 001. It'll be rolling out throughout the day, so keep checking for updates.",
    "label": "Rumour"
   },
   {
