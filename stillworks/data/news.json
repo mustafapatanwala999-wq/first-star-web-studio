@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:10:59Z",
+ "generated_at": "2026-12-09T12:22:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
@@ -214,14 +214,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-sneakthief-trophy-achievement-guide/",
    "date": "2026-12-08T17:09:11Z",
    "summary": "How to unlock the Sneakthief trophy and achievement in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: In The Beginning… trophy and achievement guide",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-in-the-beginning-trophy-achievement-guide/",
-   "date": "2026-12-08T17:06:12Z",
-   "summary": "How to unlock the In The Beginning... trophy and achievement in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
