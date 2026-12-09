@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:04:30Z",
+ "generated_at": "2026-12-09T11:14:50Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-and-trigger-the-scarface-easter-egg-in-gta-6-little-friend-w-10-smg-free-shirt-vehicle/",
+   "date": "2026-12-09T11:09:36Z",
+   "summary": "This guide explains how to find and trigger the Scarface Easter eggs in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar explains why GTA 6 NPCs call police so quickly to report your crimes",
    "source": "Dexerto",
@@ -118,14 +126,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/",
    "date": "2026-12-09T00:56:57Z",
    "summary": "\"There's a road that shouldn’t be, A town you should not see\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Rob Bank Vaults in GTA 6—Best Method and Missions, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/",
-   "date": "2026-12-09T00:54:11Z",
-   "summary": "Are you trying to rob bank vaults in GTA 6 but hitting a wall?",
    "label": "Rumour"
   },
   {
@@ -254,14 +254,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/dev-makes-gta-6-inspired-app-to-send-her-boyfriend-on-real-missions-like-getting-her-coffee-and-you-can-use-it-too/",
    "date": "2026-12-08T15:24:00Z",
    "summary": "Your partner will appreciate this",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Pfister Growler vehicle location",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/",
-   "date": "2026-12-08T14:34:22Z",
-   "summary": "Where to find a Pfister Growler for free in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
