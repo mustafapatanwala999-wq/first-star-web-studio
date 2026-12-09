@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:11:50Z",
+ "generated_at": "2026-12-09T10:22:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "GamesRadar+",
@@ -270,14 +270,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/its-definitely-a-justice-album-justice-talk-about-their-gta-6-music-score-in-fascinating-interview",
    "date": "2026-12-08T14:30:00Z",
    "summary": "Star crossed. When it was first revealed that Justice were doing the original score for GTA 6, I joked to the lads here at Push Square that I was looking…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Buckingham Windsor Drop vehicle location",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-buckingham-windsor-drop-vehicle-location/",
-   "date": "2026-12-08T14:20:50Z",
-   "summary": "Where to find a Buckingham Windsor Drop in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
@@ -542,6 +534,14 @@
    "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
    "date": "2026-12-02T20:26:20Z",
    "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US.",
+   "label": "Rumour"
+  },
+  {
+   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
+   "date": "2026-12-02T15:00:00Z",
+   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds.",
    "label": "Rumour"
   }
  ]
