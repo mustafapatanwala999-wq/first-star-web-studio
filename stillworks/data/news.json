@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:14:51Z",
+ "generated_at": "2026-12-09T13:25:19Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find and Complete the Mario & Luigi Easter Egg in GTA 6—Free Caps Reward",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-mario-luigi-easter-egg-free-caps/",
+   "date": "2026-12-09T13:21:13Z",
+   "summary": "Rockstar Games has added an easter egg in GTA 6 that pays tribute to Mario and Luigi, and completing it rewards you with free caps.",
+   "label": "Rumour"
+  },
   {
    "title": "How to watch The Game Awards 2026 and what we're expecting including The Witcher 4 and Resident Evil Veronica",
    "source": "GamesRadar+",
