@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T15:23:16Z",
+ "generated_at": "2026-12-09T15:33:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Eurogamer",
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -65,11 +65,27 @@
  ],
  "items": [
   {
+   "title": "GTA 6 Activities: Master of None trophy and achievement guide",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+   "date": "2026-12-09T15:32:59Z",
+   "summary": "Every activity for the Master of None trophy and achievement in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
    "title": "Should you kill or spare Kyle in GTA 6?",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk/",
    "date": "2026-12-09T15:21:53Z",
    "summary": "Here's what happens to Kyle McKittrick if you spare his life in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one/",
+   "date": "2026-12-09T15:03:52Z",
+   "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have…",
    "label": "Rumour"
   },
   {
