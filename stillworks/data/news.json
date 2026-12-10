@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:39:17Z",
+ "generated_at": "2026-12-10T11:50:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -113,14 +113,6 @@
    "label": "Rumour"
   },
   {
-   "title": "The moment Mandy went viral... - GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
-   "date": "2026-12-10T00:22:55Z",
-   "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/12/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch",
@@ -142,14 +134,6 @@
    "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
    "date": "2026-12-09T20:19:10Z",
    "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Online Reportedly Won’t Release Until At Least Summer 2027",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
-   "date": "2026-12-09T20:17:18Z",
-   "summary": "GTA 6 Online is highly anticipated, but reports state that it may not release until the summer of 2027, six months after the game released.",
    "label": "Rumour"
   },
   {
