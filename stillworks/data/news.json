@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:58:59Z",
+ "generated_at": "2026-12-10T14:11:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 boss reveals Lucia almost had a different story for Chapter 2",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-boss-reveals-lucia-almost-had-a-different-story-for-chapter-2-3435671/",
+   "date": "2026-12-10T14:03:41Z",
+   "summary": "Rockstar Games boss Rob Nelson has revealed that the start of Chapter 2 and Lucia’s story almost took a different direction in Grand Theft Auto 6.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: Benefactor Schafter S vehicle location",
    "source": "VGC",
@@ -366,14 +374,6 @@
    "url": "https://www.dexerto.com/gta/rockstar-deliberately-left-6-7-memes-out-of-gta-6-to-keep-the-game-timeless-3435005/",
    "date": "2026-12-08T16:52:45Z",
    "summary": "The lengthy process of writing GTA 6’s narrative and designing its missions also influenced how Rockstar approached topical subjects.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
-   "date": "2026-12-08T15:38:18Z",
-   "summary": "Unofficial PC ports for GTA 6 have been shown running on handheld devices with SteamOS and Windows, even though there have been clampdowns from Take-Two.",
    "label": "Rumour"
   },
   {
