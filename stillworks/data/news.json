@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:09:29Z",
+ "generated_at": "2026-12-10T16:20:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -97,7 +97,7 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Is Now Reportedly One Of The Top 10 Best-Selling Games Ever",
+   "title": "GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
    "date": "2026-12-10T14:30:39Z",
@@ -118,14 +118,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-benefactor-schafter-s-vehicle-location/",
    "date": "2026-12-10T13:54:58Z",
    "summary": "Where to find the Benefactor Schafter S in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "10 Game Awards Announcement Predictions, Ranked from Least to Most Likely",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/game-awards-announcement-predictions/",
-   "date": "2026-12-10T13:01:18Z",
-   "summary": "Predicting the reveals and trailers we're most likely to see at TGA 2026, from GTA 6 PC to the KOTOR remake",
    "label": "Rumour"
   },
   {
@@ -262,14 +254,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/",
    "date": "2026-12-09T17:32:07Z",
    "summary": "Here's how to complete the final mission in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find a GTA 6 Ascot Paragon for Randy",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ascot-paragon/",
-   "date": "2026-12-09T16:42:20Z",
-   "summary": "Randy might give you a location for the GTA 6 Ascot Paragon, but there are a few places to look",
    "label": "Rumour"
   },
   {
