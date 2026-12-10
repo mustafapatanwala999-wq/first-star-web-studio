@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:38:32Z",
+ "generated_at": "2026-12-10T18:50:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Polygon",
@@ -374,14 +374,6 @@
    "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
    "date": "2026-12-08T10:47:00Z",
    "summary": "A smattering of fixes. It's time for another GTA 6 update!",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to get the Buckingham Windsor Drop in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
-   "date": "2026-12-07T23:37:10Z",
-   "summary": "This stately ride is another luxury car on Randy's wishlist.",
    "label": "Rumour"
   },
   {
