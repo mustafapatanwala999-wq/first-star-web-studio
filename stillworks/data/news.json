@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:54:48Z",
+ "generated_at": "2026-12-10T15:05:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Should you help Mattia in GTA 6?",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-mattia-help-or-refuse-shoot-spare/",
+   "date": "2026-12-10T14:57:51Z",
+   "summary": "Here's what happens when you shoot, spare, or help Mattia in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "Where to find a GTA 6 Piccia Furia",
    "source": "GamesRadar+",
