@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:44:27Z",
+ "generated_at": "2026-12-10T23:54:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 All Endings Explained: How to Get Every Ending",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/",
+   "date": "2026-12-10T23:49:11Z",
+   "summary": "Here's every ending in GTA 6 and how to unlock them",
+   "label": "Rumour"
+  },
   {
    "title": "All kitty litter lab locations in GTA 6",
    "source": "Polygon",
