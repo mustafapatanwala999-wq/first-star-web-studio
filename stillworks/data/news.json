@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T22:09:53Z",
+ "generated_at": "2026-12-10T22:20:38Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Eurogamer",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 leak claiming Chapter 5 was in “development hell” resurfaces after nailing almost every detail",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-leak-claiming-chapter-5-was-in-development-hell-resurfaces-after-nailing-almost-every-detail-3435796/",
+   "date": "2026-12-10T21:09:09Z",
+   "summary": "A resurfaced GTA 6 leak from 2025 that correctly revealed numerous details may explain why so many players have been disappointed with its final chapter.",
+   "label": "Leak"
+  },
   {
    "title": "How to Find and Complete the Industrial Weed Grow Illegal Operation in GTA 6—Location & All Key Valuables",
    "source": "Insider Gaming",
@@ -367,14 +375,6 @@
    "date": "2026-12-09T10:48:49Z",
    "summary": "Rockstar Games’ Rob Nelson has explained why NPCs in GTA 6 are so quick to call the police on you, and why officers look for you so quickly.",
    "label": "Confirmed"
-  },
-  {
-   "title": "Samsung Now Lets You Play GTA 6 Without A Console",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
-   "date": "2026-12-08T18:51:42Z",
-   "summary": "Just before The Game Awards kicks off and Rockstar Games' latest open-world crime sim likely sweeps up the competition, Samsung is giving everyone the…",
-   "label": "Rumour"
   },
   {
    "title": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming",
