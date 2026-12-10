@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T14:11:16Z",
+ "generated_at": "2026-12-10T14:22:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Eurogamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -297,14 +297,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Full GTA 6 Cellerica questline guide and all choices explained",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cellerica-andy/",
-   "date": "2026-12-09T15:01:47Z",
-   "summary": "Here's how you complete all Andy and Cellerica-related missions in GTA 6",
-   "label": "Rumour"
-  },
-  {
    "title": "With GTA 6, Rockstar Intentionally Avoided 6-7 Memes And COVID References",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/with-gta-6-rockstar-intentionally-avoided-6-7-memes-and-covid-references/",
@@ -374,14 +366,6 @@
    "url": "https://www.dexerto.com/gta/rockstar-deliberately-left-6-7-memes-out-of-gta-6-to-keep-the-game-timeless-3435005/",
    "date": "2026-12-08T16:52:45Z",
    "summary": "The lengthy process of writing GTA 6’s narrative and designing its missions also influenced how Rockstar approached topical subjects.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
-   "date": "2026-12-08T13:09:57Z",
-   "summary": "As impressive as GTA 6 is out of the box, an open-world game this size isn't without a few glitches.",
    "label": "Rumour"
   },
   {
