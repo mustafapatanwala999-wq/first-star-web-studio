@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:01:31Z",
+ "generated_at": "2026-12-10T19:12:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Pure Xbox",
@@ -70,6 +70,14 @@
    "url": "https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/",
    "date": "2026-12-10T19:00:18Z",
    "summary": "PS5 stats, alongside viral TikTok and Reddit posts show GTA 6 fans are refusing to leave a specific part of Rockstar's open-world game",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
+   "date": "2026-12-10T19:00:00Z",
+   "summary": "Next-gen finally arrives for some. PS5 has faced many challenges during the generation, but one issue it’s had to overcome is convincing incumbent PS4 owners…",
    "label": "Rumour"
   },
   {
