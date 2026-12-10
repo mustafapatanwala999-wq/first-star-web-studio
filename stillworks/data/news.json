@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:45:25Z",
+ "generated_at": "2026-12-10T12:55:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "name": "PC Gamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+   "date": "2026-12-10T12:55:00Z",
+   "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in…",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
    "source": "VGC",
@@ -289,14 +297,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Game Awards 2026 predictions: GTA 6 on PC, Divinity, and a new Warlock trailer make my top 10 shortlist",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions/",
-   "date": "2026-12-09T14:59:41Z",
-   "summary": "From Resident Evil Veronica to GTA 6, I'm making 10 predictions for The Game Awards 2026 to help you know what to look out for",
-   "label": "Rumour"
-  },
-  {
    "title": "With GTA 6, Rockstar Intentionally Avoided 6-7 Memes And COVID References",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/with-gta-6-rockstar-intentionally-avoided-6-7-memes-and-covid-references/",
@@ -454,14 +454,6 @@
    "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
    "date": "2026-12-03T11:58:00Z",
    "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
-   "date": "2026-12-03T11:47:00Z",
-   "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by…",
    "label": "Rumour"
   }
  ]
