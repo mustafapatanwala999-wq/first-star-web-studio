@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:41:32Z",
+ "generated_at": "2026-12-10T22:51:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,12 +20,12 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -79,6 +79,14 @@
    "date": "2026-12-10T21:09:09Z",
    "summary": "A resurfaced GTA 6 leak from 2025 that correctly revealed numerous details may explain why so many players have been disappointed with its final chapter.",
    "label": "Leak"
+  },
+  {
+   "title": "Grand Theft Auto 6 complete walkthrough hub",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+   "date": "2026-12-10T21:00:06Z",
+   "summary": "Everything you need to know to complete GTA 6",
+   "label": "Rumour"
   },
   {
    "title": "How to Find and Complete the Industrial Weed Grow Illegal Operation in GTA 6—Location & All Key Valuables",
@@ -142,14 +150,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
    "date": "2026-12-10T17:14:13Z",
    "summary": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/",
-   "date": "2026-12-10T16:37:22Z",
-   "summary": "According to Alinea Analytics, Grand Theft Auto 6 has already sold 60 million copies, putting it right outside the top 10 selling games of all time.",
    "label": "Rumour"
   },
   {
