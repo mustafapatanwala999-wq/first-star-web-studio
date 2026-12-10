@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:31:51Z",
+ "generated_at": "2026-12-10T00:42:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Polygon",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "How to pull off the perfect Cartel Heist in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+   "date": "2026-12-10T00:41:20Z",
+   "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+   "date": "2026-12-10T00:30:00Z",
+   "summary": "Sit it out. GTA 6 is an immense and enormous game, but I suspect some of you may be eager to know what’s next.",
+   "label": "Rumour"
+  },
   {
    "title": "The moment Mandy went viral... - GTA 6",
    "source": "Polygon",
@@ -342,14 +358,6 @@
    "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
    "date": "2026-12-08T15:38:18Z",
    "summary": "Unofficial PC ports for GTA 6 have been shown running on handheld devices with SteamOS and Windows, even though there have been clampdowns from Take-Two.",
-   "label": "Rumour"
-  },
-  {
-   "title": "'It's Definitely a Justice Album': Justice Talk About Their GTA 6 Music Score in Fascinating Interview",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/its-definitely-a-justice-album-justice-talk-about-their-gta-6-music-score-in-fascinating-interview",
-   "date": "2026-12-08T14:30:00Z",
-   "summary": "Star crossed. When it was first revealed that Justice were doing the original score for GTA 6, I joked to the lads here at Push Square that I was looking…",
    "label": "Rumour"
   },
   {
