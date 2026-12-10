@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:25:15Z",
+ "generated_at": "2026-12-10T10:35:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -366,14 +366,6 @@
    "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
    "date": "2026-12-08T15:38:18Z",
    "summary": "Unofficial PC ports for GTA 6 have been shown running on handheld devices with SteamOS and Windows, even though there have been clampdowns from Take-Two.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 boss explains why some “realism” was left out including toilet breaks and more",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-boss-explains-why-some-realism-was-left-out-including-toilet-breaks-and-more-3434918/",
-   "date": "2026-12-08T14:19:45Z",
-   "summary": "Rockstar Games’ Rob Nelson has revealed where they drew the line with “annoying realism” in Grand Theft Auto 6, even though other parts made it in.",
    "label": "Rumour"
   },
   {
