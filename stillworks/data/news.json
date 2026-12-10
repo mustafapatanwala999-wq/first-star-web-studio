@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:51:27Z",
+ "generated_at": "2026-12-10T17:02:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -342,14 +342,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
    "date": "2026-12-09T01:00:00Z",
    "summary": "They will appreciate this. Lucia appreciates it when you do the little things for her in GTA 6, but wouldn’t it be nice if your real-life partner went the…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Xbox makes GTA 6 playable without a console or Game Pass subscription",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/",
-   "date": "2026-12-08T19:45:11Z",
-   "summary": "Xbox has made Grand Theft Auto 6 available to stream on Samsung Smart TVs, allowing players to experience Rockstar’s latest game without owning a console.",
    "label": "Rumour"
   },
   {
