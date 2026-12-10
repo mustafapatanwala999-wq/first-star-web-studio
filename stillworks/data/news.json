@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:21:34Z",
+ "generated_at": "2026-12-10T00:31:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The moment Mandy went viral... - GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
+   "date": "2026-12-10T00:22:55Z",
+   "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
    "source": "Pure Xbox",
