@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:16:58Z",
+ "generated_at": "2026-12-10T11:28:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -70,6 +70,14 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
    "date": "2026-12-10T10:46:53Z",
    "summary": "I mean, it's not impossible, but the convenience of just dropping a bag is gone",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 radio host rejected songs for his station because he actually “hates” the bands",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-radio-host-rejected-songs-for-his-station-because-he-actually-hates-the-bands-3435587/",
+   "date": "2026-12-10T10:37:04Z",
+   "summary": "”",
    "label": "Rumour"
   },
   {
