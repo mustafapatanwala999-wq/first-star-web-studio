@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:20:15Z",
+ "generated_at": "2026-12-10T16:41:00Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -65,6 +65,30 @@
  ],
  "items": [
   {
+   "title": "GTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/",
+   "date": "2026-12-10T16:37:22Z",
+   "summary": "According to Alinea Analytics, Grand Theft Auto 6 has already sold 60 million copies, putting it right outside the top 10 selling games of all time.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to find all Illegal Operations in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+   "date": "2026-12-10T16:36:47Z",
+   "summary": "Below, we lay out the location of all Illegal Operations and Robberies in GTA 6, from every major gang",
+   "label": "Rumour"
+  },
+  {
+   "title": "Nova Auto Junkyard safe code in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-nova-auto-junkyard-safe-code-location-grand-theft-auto/",
+   "date": "2026-12-10T16:24:24Z",
+   "summary": "This is a guide explaining where to find the safe code at Nova Auto Junkyard in Hamlet in GTA 6, along with the other key valuables you can find here.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6: All Bulletproof Car locations",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/",
@@ -78,14 +102,6 @@
    "url": "https://www.polygon.com/gta-6-standout-vehicles-hamlet-pelican-valley-locations-list-grand-theft-auto/",
    "date": "2026-12-10T15:28:33Z",
    "summary": "This is a guide listing all of the standout vehicles in Hamlet and Pelican Valley and where to find them in GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you help Mattia in GTA 6?",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-mattia-help-or-refuse-shoot-spare/",
-   "date": "2026-12-10T14:57:51Z",
-   "summary": "Here's what happens when you shoot, spare, or help Mattia in GTA 6",
    "label": "Rumour"
   },
   {
