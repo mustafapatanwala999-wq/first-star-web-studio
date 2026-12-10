@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:43:27Z",
+ "generated_at": "2026-12-10T19:54:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Should You Pay or Refuse Eddie Acosta in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/pay-or-refuse-eddie-acosta-gta-6/",
+   "date": "2026-12-10T19:46:39Z",
+   "summary": "Check out this guide to learn whether you should pay or refuse Eddie Acosta in GTA 6 to escape from the roof.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
    "source": "Polygon",
