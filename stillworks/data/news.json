@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:31:09Z",
+ "generated_at": "2026-12-10T22:41:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Insider Gaming",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All kitty litter lab locations in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-kitty-litter-lab-locations/",
+   "date": "2026-12-10T22:30:41Z",
+   "summary": "Finding GTA 6's kitty litter lab locations earns you some extra cash and relationship points.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 leak claiming Chapter 5 was in “development hell” resurfaces after nailing almost every detail",
    "source": "Dexerto",
@@ -391,14 +399,6 @@
    "date": "2026-12-08T12:21:30Z",
    "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the…",
    "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
-   "date": "2026-12-08T10:47:00Z",
-   "summary": "A smattering of fixes. It's time for another GTA 6 update!",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
