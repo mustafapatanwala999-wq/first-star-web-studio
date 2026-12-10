@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:26:47Z",
+ "generated_at": "2026-12-10T15:37:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All Hamlet and Pelican Valley standout vehicles in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-hamlet-pelican-valley-locations-list-grand-theft-auto/",
+   "date": "2026-12-10T15:28:33Z",
+   "summary": "This is a guide listing all of the standout vehicles in Hamlet and Pelican Valley and where to find them in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "Should you help Mattia in GTA 6?",
    "source": "Polygon",
@@ -278,14 +286,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it/",
    "date": "2026-12-09T16:13:46Z",
    "summary": "Extreme reactions to the relationship are among \"the more surprising takes that we've seen come out of this,\" says Rob Nelson",
-   "label": "Rumour"
-  },
-  {
-   "title": "A stolen GTA 6 animation has become a flashpoint for hard-to-spot gen AI slop",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/a-stolen-gta-6-animation-has-become-a-flashpoint-for-hard-to-spot-gen-ai-slop/",
-   "date": "2026-12-09T16:04:51Z",
-   "summary": "Grand Theft Auto 6 protagonists Jason and Lucia star in a very different brawl",
    "label": "Rumour"
   },
   {
