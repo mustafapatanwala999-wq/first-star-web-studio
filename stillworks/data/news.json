@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:56:20Z",
+ "generated_at": "2026-12-10T18:06:49Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -263,14 +263,6 @@
    "date": "2026-12-09T19:16:47Z",
    "summary": "GTA 6 players have discovered a mysterious reference to Liberty City hidden on a cargo ship, sparking theories of a GTA 4 remake or DLC.",
    "label": "Rumour"
-  },
-  {
-   "title": "Rockstar boss says you can play GTA 6 \"exactly the way\" you played older Grand Theft Auto games",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-you-can-play-gta-6-exactly-the-way-you-played-older-grand-theft-auto-games-the-new-stuff-is-meant-to-ask-do-you-care/",
-   "date": "2026-12-09T17:34:28Z",
-   "summary": "There are just added ramifications to your choices now",
-   "label": "Confirmed"
   },
   {
    "title": "GTA 6 PC reveal rumor falls apart after SteamDB listings point to GTA 5",
