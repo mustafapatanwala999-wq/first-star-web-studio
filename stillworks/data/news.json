@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:28:15Z",
+ "generated_at": "2026-12-10T11:39:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to find a GTA 6 Gauntlet Hellfire",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gauntlet-hellfire/",
+   "date": "2026-12-10T11:34:56Z",
+   "summary": "Whether you want the Devil's Rope Gauntlet in GTA 6 or a standard model, here's where to find them",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one",
    "source": "GamesRadar+",
@@ -294,14 +302,6 @@
    "url": "https://www.gamesradar.com/games/events-conferences/how-to-watch-the-game-awards-2026-and-what-were-expecting-including-the-witcher-4-and-resident-evil-veronica/",
    "date": "2026-12-09T13:06:50Z",
    "summary": "GTA 6 seems likely to win big with nine nominations",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/",
-   "date": "2026-12-09T12:48:04Z",
-   "summary": "These apparent changes aren't quite as new as you might expect",
    "label": "Rumour"
   },
   {
