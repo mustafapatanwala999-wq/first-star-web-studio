@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T17:35:09Z",
+ "generated_at": "2026-12-10T17:45:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -70,6 +70,14 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
    "date": "2026-12-10T17:23:13Z",
    "summary": "Leonida is certainly a wild ride.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
+   "date": "2026-12-10T17:14:13Z",
+   "summary": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days.",
    "label": "Rumour"
   },
   {
