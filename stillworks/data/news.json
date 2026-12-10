@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:02:26Z",
+ "generated_at": "2026-12-10T17:13:35Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -263,14 +263,6 @@
    "date": "2026-12-09T17:34:28Z",
    "summary": "There are just added ramifications to your choices now",
    "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6 The End of the Road walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/",
-   "date": "2026-12-09T17:32:07Z",
-   "summary": "Here's how to complete the final mission in GTA 6",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6 PC reveal rumor falls apart after SteamDB listings point to GTA 5",
