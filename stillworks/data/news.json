@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:54:08Z",
+ "generated_at": "2026-12-10T20:04:45Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profiles-were-inspired-by-the-tension-in-the-choices-you-had-to-make-in-grand-theft-auto-4-and-5-after-a-rockstar-lead-played-through-them-again/",
+   "date": "2026-12-10T20:00:00Z",
+   "summary": "What better inspiration than Liberty City?",
+   "label": "Rumour"
+  },
   {
    "title": "Should You Pay or Refuse Eddie Acosta in GTA 6",
    "source": "Insider Gaming",
@@ -351,14 +359,6 @@
    "date": "2026-12-09T10:48:49Z",
    "summary": "Rockstar Games’ Rob Nelson has explained why NPCs in GTA 6 are so quick to call the police on you, and why officers look for you so quickly.",
    "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
-   "date": "2026-12-09T01:00:00Z",
-   "summary": "They will appreciate this. Lucia appreciates it when you do the little things for her in GTA 6, but wouldn’t it be nice if your real-life partner went the…",
-   "label": "Rumour"
   },
   {
    "title": "Samsung Now Lets You Play GTA 6 Without A Console",
