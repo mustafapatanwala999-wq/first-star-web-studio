@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:43:52Z",
+ "generated_at": "2026-12-10T09:54:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Online is reportedly still months away",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-online-summer-2027/",
+   "date": "2026-12-10T09:47:59Z",
+   "summary": "A new report from Kotaku suggests that GTA 6 Online could not be coming before summer 2027.",
+   "label": "Rumour"
+  },
   {
    "title": "How to pull off the perfect Cartel Heist in GTA 6",
    "source": "PC Gamer",
@@ -177,7 +185,7 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Catch Me If You Can trophy and achievement guide",
+   "title": "GTA 6: Catch Me If You Can trophy and achievement guide",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
    "date": "2026-12-09T16:39:44Z",
