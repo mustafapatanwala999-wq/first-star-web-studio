@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:43:51Z",
+ "generated_at": "2026-12-10T14:54:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -257,14 +257,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6: Catch Me If You Can trophy and achievement guide",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
-   "date": "2026-12-09T16:39:44Z",
-   "summary": "How to unlock the Catch Me If You Can trophy and achievement in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 PC reveal rumor falls apart after SteamDB listings point to GTA 5",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -374,14 +366,6 @@
    "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
    "date": "2026-12-08T18:20:00Z",
    "summary": "\". When GTA 6 launched back in mid-November, Xbox revealed that cloud gaming support would be available on the Xbox One alone, and that you wouldn't be able…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar deliberately left 6-7 memes out of GTA 6 to keep the game timeless",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-deliberately-left-6-7-memes-out-of-gta-6-to-keep-the-game-timeless-3435005/",
-   "date": "2026-12-08T16:52:45Z",
-   "summary": "The lengthy process of writing GTA 6’s narrative and designing its missions also influenced how Rockstar approached topical subjects.",
    "label": "Rumour"
   },
   {
