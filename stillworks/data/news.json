@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:55:55Z",
+ "generated_at": "2026-12-10T13:06:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -65,6 +65,14 @@
  ],
  "items": [
   {
+   "title": "10 Game Awards Announcement Predictions, Ranked from Least to Most Likely",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/game-awards-announcement-predictions/",
+   "date": "2026-12-10T13:01:18Z",
+   "summary": "Predicting the reveals and trailers we're most likely to see at TGA 2026, from GTA 6 PC to the KOTOR remake",
+   "label": "Rumour"
+  },
+  {
    "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
@@ -118,14 +126,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-radio-host-rejected-songs-for-his-station-because-he-actually-hates-the-bands-3435587/",
    "date": "2026-12-10T10:37:04Z",
    "summary": "”",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Online is reportedly still months away",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-online-summer-2027/",
-   "date": "2026-12-10T09:47:59Z",
-   "summary": "A new report from Kotaku suggests that GTA 6 Online could not be coming before summer 2027.",
    "label": "Rumour"
   },
   {
