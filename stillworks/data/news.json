@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:17:43Z",
+ "generated_at": "2026-12-10T18:28:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Should you kill or spare Felipe in GTA 6?",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-should-you-kill-spare-felipe-bad-driver/",
+   "date": "2026-12-10T18:26:36Z",
+   "summary": "\" mission in GTA 6",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
    "source": "PC Gamer",
