@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:12:39Z",
+ "generated_at": "2026-12-10T12:24:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+   "date": "2026-12-10T12:16:09Z",
+   "summary": "How to find and register the fastest car in Grand Theft Auto 6, the Truffade Thrax",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar had doubts over GTA 6's big early twist, lead reveals: \"I really feel bad having a good time in Vice City\"",
    "source": "GamesRadar+",
