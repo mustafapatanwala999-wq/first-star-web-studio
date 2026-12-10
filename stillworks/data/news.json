@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:47:46Z",
+ "generated_at": "2026-12-10T15:58:14Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6: All Bulletproof Car locations",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/",
+   "date": "2026-12-10T15:57:30Z",
+   "summary": "How to register a unique Bulletproof Car in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "All Hamlet and Pelican Valley standout vehicles in GTA 6",
    "source": "Polygon",
