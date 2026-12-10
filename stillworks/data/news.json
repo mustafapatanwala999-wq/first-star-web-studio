@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:33:54Z",
+ "generated_at": "2026-12-10T23:44:27Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -375,14 +375,6 @@
    "date": "2026-12-09T11:33:50Z",
    "summary": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6.",
    "label": "Rumour"
-  },
-  {
-   "title": "Rockstar explains why GTA 6 NPCs call police so quickly to report your crimes",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-explains-why-gta-6-npcs-call-police-so-quickly-to-report-your-crimes-3435172/",
-   "date": "2026-12-09T10:48:49Z",
-   "summary": "Rockstar Games’ Rob Nelson has explained why NPCs in GTA 6 are so quick to call the police on you, and why officers look for you so quickly.",
-   "label": "Confirmed"
   },
   {
    "title": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming",
