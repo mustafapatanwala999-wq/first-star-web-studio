@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:45:41Z",
+ "generated_at": "2026-12-10T17:56:20Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -110,14 +110,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/",
    "date": "2026-12-10T15:57:30Z",
    "summary": "How to register a unique Bulletproof Car in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Hamlet and Pelican Valley standout vehicles in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-hamlet-pelican-valley-locations-list-grand-theft-auto/",
-   "date": "2026-12-10T15:28:33Z",
-   "summary": "This is a guide listing all of the standout vehicles in Hamlet and Pelican Valley and where to find them in GTA 6.",
    "label": "Rumour"
   },
   {
