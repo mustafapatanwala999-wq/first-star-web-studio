@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T01:07:36Z",
+ "generated_at": "2026-12-11T01:19:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 5
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, And I Demand An Explanation",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation/",
+   "date": "2026-12-11T01:14:24Z",
+   "summary": "The Game Awards 2026 has begun, and though it'll be full of award winners and big announcements all night, for some reason, it opened with a GTA 6 spoiler.",
+   "label": "Rumour"
+  },
   {
    "title": "The Game Awards 2026 Full Winners List",
    "source": "Polygon",
@@ -129,27 +137,11 @@
    "label": "Rumour"
   },
   {
-   "title": "How to Find and Complete the Industrial Weed Grow Illegal Operation in GTA 6—Location & All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-industrial-weed-grow-all-key-valuables/",
-   "date": "2026-12-10T20:33:08Z",
-   "summary": "Here’s a guide to finding the Industrial Weed Grow illegal operation in GTA 6 and grabbing all its key valuables.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profiles-were-inspired-by-the-tension-in-the-choices-you-had-to-make-in-grand-theft-auto-4-and-5-after-a-rockstar-lead-played-through-them-again/",
    "date": "2026-12-10T20:00:00Z",
    "summary": "What better inspiration than Liberty City?",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should You Pay or Refuse Eddie Acosta in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/pay-or-refuse-eddie-acosta-gta-6/",
-   "date": "2026-12-10T19:46:39Z",
-   "summary": "Check out this guide to learn whether you should pay or refuse Eddie Acosta in GTA 6 to escape from the roof.",
    "label": "Rumour"
   },
   {
