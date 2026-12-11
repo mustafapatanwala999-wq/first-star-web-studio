@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:29:32Z",
+ "generated_at": "2026-12-11T17:40:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/",
+   "date": "2026-12-11T17:34:08Z",
+   "summary": "Slayer's guitarist knows what he enjoys",
+   "label": "Rumour"
+  },
   {
    "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
    "source": "GamesRadar+",
