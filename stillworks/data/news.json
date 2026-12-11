@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:40:17Z",
+ "generated_at": "2026-12-11T01:50:35Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
+   "date": "2026-12-11T01:40:25Z",
+   "summary": "\"Not just systems, not just AI, but people\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Star Takes Shot At AI During Game Awards Acceptance Speech",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
+   "date": "2026-12-11T01:39:13Z",
+   "summary": "The Game Awards are fully underway in a night that promises plenty of shocks, surprise reveals, and close-up shots of Hideo Kojima.",
+   "label": "Rumour"
+  },
   {
    "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real…",
    "source": "PC Gamer",
@@ -102,22 +118,6 @@
    "url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
    "date": "2026-12-11T00:31:52Z",
    "summary": "On Metacritic, one slightly negative review has allowed GTA 6 to drop into second-place in the overall rankings, behind Ocarina of Time.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Which VIPs Should You Pick in GTA 6? ‘Headliners’ Mission, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/which-vips-gta-6-headliners-mission/",
-   "date": "2026-12-11T00:17:59Z",
-   "summary": "In GTA 6, you'll need to organize VIPs in a club during a mission called Headliners, but which VIPs should you pick over the others?",
-   "label": "Rumour"
-  },
-  {
-   "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6/",
-   "date": "2026-12-10T23:53:54Z",
-   "summary": "Are you holding on to your DaCity Coin in GTA 6 for Papa Audacity and wondering when to sell?",
    "label": "Rumour"
   },
   {
@@ -214,14 +214,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-boss-reveals-lucia-almost-had-a-different-story-for-chapter-2-3435671/",
    "date": "2026-12-10T14:03:41Z",
    "summary": "Rockstar Games boss Rob Nelson has revealed that the start of Chapter 2 and Lucia’s story almost took a different direction in Grand Theft Auto 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Benefactor Schafter S vehicle location",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-benefactor-schafter-s-vehicle-location/",
-   "date": "2026-12-10T13:54:58Z",
-   "summary": "Where to find the Benefactor Schafter S in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
@@ -358,14 +350,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one/",
    "date": "2026-12-09T15:03:52Z",
    "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have…",
-   "label": "Rumour"
-  },
-  {
-   "title": "With GTA 6, Rockstar Intentionally Avoided 6-7 Memes And COVID References",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/with-gta-6-rockstar-intentionally-avoided-6-7-memes-and-covid-references/",
-   "date": "2026-12-09T14:19:28Z",
-   "summary": "\" That meant no 6-7 memes or references to COVID.",
    "label": "Rumour"
   },
   {
