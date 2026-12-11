@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:36:27Z",
+ "generated_at": "2026-12-11T00:46:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The Game Awards 2026 Full Winners List",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/the-game-awards-2026-all-winners/",
+   "date": "2026-12-11T00:41:00Z",
+   "summary": "The Game Awards 2026 winners include GTA 6, unsurprisingly, but quite a few more besides",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
    "source": "Insider Gaming",
