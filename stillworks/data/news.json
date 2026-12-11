@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:26:57Z",
+ "generated_at": "2026-12-11T16:37:21Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -102,14 +102,6 @@
    "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
    "date": "2026-12-11T15:09:20Z",
    "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best…",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Game Awards Is in Its Sweep Era",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/the-game-awards-goty-sweep-gta-6-clair-obscur/",
-   "date": "2026-12-11T14:15:53Z",
-   "summary": "After GTA 6 and Clair Obscur's across-the-board wins, is TGA now a game of winner takes all?",
    "label": "Rumour"
   },
   {
@@ -262,14 +254,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
    "date": "2026-12-09T20:14:15Z",
    "summary": "Grand Theft Auto 6 players could be waiting until at least summer 2027 to get their hands on the game’s multiplayer mode.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/",
-   "date": "2026-12-09T19:16:47Z",
-   "summary": "GTA 6 players have discovered a mysterious reference to Liberty City hidden on a cargo ship, sparking theories of a GTA 4 remake or DLC.",
    "label": "Rumour"
   },
   {
