@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:02:18Z",
+ "generated_at": "2026-12-11T15:12:59Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 16
+   "kept": 17
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+   "date": "2026-12-11T15:09:20Z",
+   "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best…",
+   "label": "Rumour"
+  },
   {
    "title": "The Game Awards Is in Its Sweep Era",
    "source": "Polygon",
@@ -318,14 +326,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
    "date": "2026-12-03T15:05:00Z",
    "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
-   "date": "2026-12-03T11:58:00Z",
-   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction.",
    "label": "Rumour"
   },
   {
