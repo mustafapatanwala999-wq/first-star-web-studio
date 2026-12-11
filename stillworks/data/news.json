@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T15:12:59Z",
+ "generated_at": "2026-12-11T15:23:27Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Eurogamer",
@@ -166,14 +166,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
    "date": "2026-12-11T01:40:25Z",
    "summary": "\"Not just systems, not just AI, but people\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Star Takes Shot At AI During The Game Awards Acceptance Speech",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
-   "date": "2026-12-11T01:39:13Z",
-   "summary": "The Game Awards are fully underway in a night that promises plenty of shocks, surprise reveals, and close-up shots of Hideo Kojima.",
    "label": "Rumour"
   },
   {
