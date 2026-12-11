@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:44:16Z",
+ "generated_at": "2026-12-11T15:54:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s Mandy actress had ‘no idea’ about her viral chapter one look",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6s-mandy-actress-had-no-idea-about-her-viral-chapter-one-look-3436080/",
+   "date": "2026-12-11T15:43:57Z",
+   "summary": "The actress behind Mandy in Grand Theft Auto 6, Lexie Shoaibi, says she had no idea that the character would look the way she looks in-game.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 players put Jason in a fursuit and cops call him ‘extremely dangerous’",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-put-jason-in-a-fursuit-and-cops-call-him-extremely-dangerous-3436071/",
+   "date": "2026-12-11T15:15:03Z",
+   "summary": "”",
+   "label": "Rumour"
+  },
   {
    "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
    "source": "Eurogamer",
@@ -246,14 +262,6 @@
    "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/",
    "date": "2026-12-09T19:16:47Z",
    "summary": "GTA 6 players have discovered a mysterious reference to Liberty City hidden on a cargo ship, sparking theories of a GTA 4 remake or DLC.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 PC reveal rumor falls apart after SteamDB listings point to GTA 5",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
-   "date": "2026-12-09T16:25:52Z",
-   "summary": "GTA 6 fans thought they’d found a clue pointing to a PC reveal at The Game Awards, but the SteamDB listings behind the rumor link back to GTA 5 and include…",
    "label": "Rumour"
   },
   {
