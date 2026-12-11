@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:33:52Z",
+ "generated_at": "2026-12-11T15:44:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Kotaku",
@@ -158,14 +158,6 @@
    "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
    "date": "2026-12-11T04:11:14Z",
    "summary": "Here's everyone who took home a prize at The Game Awards",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
-   "date": "2026-12-11T01:40:25Z",
-   "summary": "\"Not just systems, not just AI, but people\"",
    "label": "Rumour"
   },
   {
