@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:37:21Z",
+ "generated_at": "2026-12-11T16:47:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
+   "date": "2026-12-11T16:38:31Z",
+   "summary": "Rockstar had two statues going in",
+   "label": "Rumour"
+  },
   {
    "title": "All Watson Bay standout vehicles in GTA 6",
    "source": "Polygon",
