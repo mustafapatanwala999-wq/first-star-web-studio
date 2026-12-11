@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:54:40Z",
+ "generated_at": "2026-12-11T16:05:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Sony Still Takes Two Game Awards in Softer Year for PS5 First-Party",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party",
+   "date": "2026-12-11T16:00:00Z",
+   "summary": "Rockstar thanks PlayStation for support on GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6’s Mandy actress had ‘no idea’ about her viral chapter one look",
    "source": "Dexerto",
