@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:15:45Z",
+ "generated_at": "2026-12-11T00:26:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Which VIPs Should You Pick in GTA 6? ‘Headliners’ Mission, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/which-vips-gta-6-headliners-mission/",
+   "date": "2026-12-11T00:17:59Z",
+   "summary": "In GTA 6, you'll need to organize VIPs in a club during a mission called Headliners, but which VIPs should you pick over the others?",
+   "label": "Rumour"
+  },
   {
    "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
    "source": "Insider Gaming",
