@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:50:35Z",
+ "generated_at": "2026-12-11T02:01:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -110,14 +110,6 @@
    "url": "https://www.polygon.com/the-game-awards-2026-all-winners/",
    "date": "2026-12-11T00:41:00Z",
    "summary": "The Game Awards 2026 winners include GTA 6, unsurprisingly, but quite a few more besides",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
-   "date": "2026-12-11T00:31:52Z",
-   "summary": "On Metacritic, one slightly negative review has allowed GTA 6 to drop into second-place in the overall rankings, behind Ocarina of Time.",
    "label": "Rumour"
   },
   {
