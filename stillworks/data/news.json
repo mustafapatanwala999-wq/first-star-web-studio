@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:05:47Z",
+ "generated_at": "2026-12-11T16:16:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -69,7 +69,7 @@
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party",
    "date": "2026-12-11T16:00:00Z",
-   "summary": "Rockstar thanks PlayStation for support on GTA 6.",
+   "summary": "Rockstar thanks PlayStation for partnership on GTA 6.",
    "label": "Rumour"
   },
   {
@@ -110,14 +110,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/",
    "date": "2026-12-11T14:13:12Z",
    "summary": "Rockstar's GTA 6 won eight total awards at The Game Awards, including overall Game of the Year.",
-   "label": "Rumour"
-  },
-  {
-   "title": "'GTA 6' Fans Should Check Out Florida’s Funniest Crime Thrillers",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-carl-hiaasen-florida-crime-thriller/",
-   "date": "2026-12-11T13:00:18Z",
-   "summary": "Pick up one of Carl Hiaasen's bestselling novel or watch an acclaimed TV adaptation",
    "label": "Rumour"
   },
   {
