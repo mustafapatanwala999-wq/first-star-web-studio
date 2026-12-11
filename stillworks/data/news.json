@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:57:06Z",
+ "generated_at": "2026-12-11T01:07:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -166,14 +166,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
    "date": "2026-12-10T19:00:00Z",
    "summary": "Next-gen finally arrives for some. PS5 has faced many challenges during the generation, but one issue it’s had to overcome is convincing incumbent PS4 owners…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you kill or spare Felipe in GTA 6?",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-should-you-kill-spare-felipe-bad-driver/",
-   "date": "2026-12-10T18:26:36Z",
-   "summary": "\" mission in GTA 6",
    "label": "Rumour"
   },
   {
