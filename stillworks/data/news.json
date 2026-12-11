@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:54:43Z",
+ "generated_at": "2026-12-11T00:05:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6/",
+   "date": "2026-12-10T23:53:54Z",
+   "summary": "Are you holding on to your DaCity Coin in GTA 6 for Papa Audacity and wondering when to sell?",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 All Endings Explained: How to Get Every Ending",
    "source": "VGC",
