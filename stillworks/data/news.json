@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:50:44Z",
+ "generated_at": "2026-12-11T13:03:03Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -65,6 +65,14 @@
  ],
  "items": [
   {
+   "title": "'GTA 6' Fans Should Check Out Florida’s Funniest Crime Thrillers",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-carl-hiaasen-florida-crime-thriller/",
+   "date": "2026-12-11T13:00:18Z",
+   "summary": "Pick up one of Carl Hiaasen's bestselling novel or watch an acclaimed TV adaptation",
+   "label": "Rumour"
+  },
+  {
    "title": "How to sell and register cars with advanced trackers in GTA 6",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
@@ -126,14 +134,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
    "date": "2026-12-11T04:34:23Z",
    "summary": "Here's the full list of winners.",
-   "label": "Rumour"
-  },
-  {
-   "title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
-   "date": "2026-12-11T04:15:34Z",
-   "summary": "GTA 6 was nominated for eight major categories at TGA 2026, including GOTY and Best Narrative.",
    "label": "Rumour"
   },
   {
