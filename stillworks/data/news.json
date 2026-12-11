@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:56:47Z",
+ "generated_at": "2026-12-11T20:07:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
+   "date": "2026-12-11T20:00:18Z",
+   "summary": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
+   "label": "Rumour"
+  },
   {
    "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
    "source": "GamesRadar+",
