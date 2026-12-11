@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:16:32Z",
+ "generated_at": "2026-12-11T16:26:57Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All Watson Bay standout vehicles in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-watson-bay-locations-list-grand-theft-auto/",
+   "date": "2026-12-11T16:24:22Z",
+   "summary": "This is a guide explaining where to find all of the GTA 6 standout vehicles in Watson Bay.",
+   "label": "Rumour"
+  },
   {
    "title": "Sony Still Takes Two Game Awards in Softer Year for PS5 First-Party",
    "source": "Push Square",
