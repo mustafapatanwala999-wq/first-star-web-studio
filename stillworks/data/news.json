@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:36:03Z",
+ "generated_at": "2026-12-11T19:46:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
+   "date": "2026-12-11T19:34:38Z",
+   "summary": "Well when you put it like that, I understand all the hype",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore",
    "source": "Polygon",
