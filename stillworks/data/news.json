@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:15:20Z",
+ "generated_at": "2026-12-11T13:26:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Polygon",
@@ -214,14 +214,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-radio-host-rejected-songs-for-his-station-because-he-actually-hates-the-bands-3435587/",
    "date": "2026-12-10T10:37:04Z",
    "summary": "”",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to pull off the perfect Cartel Heist in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-   "date": "2026-12-10T00:41:20Z",
-   "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences.",
    "label": "Rumour"
   },
   {
