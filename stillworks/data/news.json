@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:32:27Z",
+ "generated_at": "2026-12-11T18:42:50Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -94,14 +94,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
    "date": "2026-12-11T16:38:31Z",
    "summary": "Rockstar had two statues going in",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Watson Bay standout vehicles in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-watson-bay-locations-list-grand-theft-auto/",
-   "date": "2026-12-11T16:24:22Z",
-   "summary": "This is a guide explaining where to find all of the GTA 6 standout vehicles in Watson Bay.",
    "label": "Rumour"
   },
   {
