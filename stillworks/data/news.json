@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:01:07Z",
+ "generated_at": "2026-12-11T02:11:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,12 +20,12 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "GamesRadar+",
@@ -105,14 +105,6 @@
    "label": "Rumour"
   },
   {
-   "title": "The Game Awards 2026 Full Winners List",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/the-game-awards-2026-all-winners/",
-   "date": "2026-12-11T00:41:00Z",
-   "summary": "The Game Awards 2026 winners include GTA 6, unsurprisingly, but quite a few more besides",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 All Endings Explained: How to Get Every Ending",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/",
@@ -174,14 +166,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
    "date": "2026-12-10T16:36:47Z",
    "summary": "Below, we lay out the location of all Illegal Operations and Robberies in GTA 6, from every major gang",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: All Bulletproof Car locations",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/",
-   "date": "2026-12-10T15:57:30Z",
-   "summary": "How to register a unique Bulletproof Car in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
