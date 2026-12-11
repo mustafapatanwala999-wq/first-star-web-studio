@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:42:29Z",
+ "generated_at": "2026-12-11T02:53:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -214,14 +214,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
    "date": "2026-12-10T00:41:20Z",
    "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
-   "date": "2026-12-10T00:30:00Z",
-   "summary": "Sit it out. GTA 6 is an immense and enormous game, but I suspect some of you may be eager to know what’s next.",
    "label": "Rumour"
   },
   {
