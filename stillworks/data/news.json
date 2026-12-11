@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:03:03Z",
+ "generated_at": "2026-12-11T13:15:20Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -134,14 +134,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
    "date": "2026-12-11T04:34:23Z",
    "summary": "Here's the full list of winners.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 Wins Game of the Year at The Game Awards",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
-   "date": "2026-12-11T04:11:27Z",
-   "summary": "The Game of the Year category at this year's iteration of The Game Awards was absolutely stacked, but there could only be one winner.",
    "label": "Rumour"
   },
   {
