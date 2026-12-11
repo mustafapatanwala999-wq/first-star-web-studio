@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-11T03:03:45Z",
+ "generated_at": "2026-12-11T12:38:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 4
+   "kept": 1
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 19
+   "kept": 16
   },
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 2
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "GamesRadar+",
@@ -40,22 +40,22 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,94 @@
   }
  ],
  "items": [
+  {
+   "title": "How to sell and register cars with advanced trackers in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
+   "date": "2026-12-11T11:53:29Z",
+   "summary": "Advanced tracker cars in GTA 6 are a pain to deal with, and the ability to register them isn't available until late in the game",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 beats Clair Obsur’s record at The Game Awards, but there’s a catch",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-beats-clair-obsurs-record-at-the-game-awards-but-theres-a-catch-3435993/",
+   "date": "2026-12-11T11:44:43Z",
+   "summary": "Grand Theft Auto 6 has beaten Clair Obscur: Expedition 33’s nine wins at The Game Awards, but it had some help from the last few years",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that/",
+   "date": "2026-12-11T11:38:35Z",
+   "summary": "\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 wins 8 Game Awards – full list of winners",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374/",
+   "date": "2026-12-11T09:13:38Z",
+   "summary": "GTA 6 took home Game of the Year at The Game Awards 2026, beating Resident Evil Requiem, Control Resonant, and The Legend of Zelda: Ocarina of Time to the…",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to get the Devil's Rope Gauntlet in GTA 6",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+   "date": "2026-12-11T06:04:45Z",
+   "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
+   "label": "Rumour"
+  },
+  {
+   "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
+   "date": "2026-12-11T05:31:17Z",
+   "summary": "Doja Cat had to give Rockstar props for its musical decisions in GTA 6, which is awkward for an unexpected reason",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
+   "date": "2026-12-11T04:56:16Z",
+   "summary": "Rockstar all but sweeped the evening",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+   "date": "2026-12-11T04:34:23Z",
+   "summary": "Here's the full list of winners.",
+   "label": "Rumour"
+  },
+  {
+   "title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+   "date": "2026-12-11T04:15:34Z",
+   "summary": "GTA 6 was nominated for eight major categories at TGA 2026, including GOTY and Best Narrative.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 Wins Game of the Year at The Game Awards",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
+   "date": "2026-12-11T04:11:27Z",
+   "summary": "The Game of the Year category at this year's iteration of The Game Awards was absolutely stacked, but there could only be one winner.",
+   "label": "Rumour"
+  },
+  {
+   "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+   "date": "2026-12-11T04:11:14Z",
+   "summary": "Here's everyone who took home a prize at The Game Awards",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
    "source": "GamesRadar+",
@@ -89,14 +177,6 @@
    "label": "Rumour"
   },
   {
-   "title": "The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, Which Should Be Illegal",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation/",
-   "date": "2026-12-11T01:14:24Z",
-   "summary": "The Game Awards 2026 has begun, and though it'll be full of award winners and big announcements all night, for some reason, it opened with a GTA 6 spoiler.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 leak claiming Chapter 5 was in “development hell” resurfaces after nailing almost every detail",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-leak-claiming-chapter-5-was-in-development-hell-resurfaces-after-nailing-almost-every-detail-3435796/",
@@ -105,59 +185,11 @@
    "label": "Leak"
   },
   {
-   "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profiles-were-inspired-by-the-tension-in-the-choices-you-had-to-make-in-grand-theft-auto-4-and-5-after-a-rockstar-lead-played-through-them-again/",
-   "date": "2026-12-10T20:00:00Z",
-   "summary": "What better inspiration than Liberty City?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
-   "date": "2026-12-10T19:00:00Z",
-   "summary": "Next-gen finally arrives for some. PS5 has faced many challenges during the generation, but one issue it’s had to overcome is convincing incumbent PS4 owners…",
-   "label": "Rumour"
-  },
-  {
    "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
    "date": "2026-12-10T17:23:13Z",
    "summary": "Leonida is certainly a wild ride.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
-   "date": "2026-12-10T17:14:13Z",
-   "summary": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find all Illegal Operations in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
-   "date": "2026-12-10T16:36:47Z",
-   "summary": "Below, we lay out the location of all Illegal Operations and Robberies in GTA 6, from every major gang",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find a GTA 6 Piccia Furia",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-piccia-furia/",
-   "date": "2026-12-10T14:37:12Z",
-   "summary": "Here's where to pick up a Piccia Furia, including the purrfect Big Cat special edition",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
-   "date": "2026-12-10T14:30:39Z",
-   "summary": "A new report puts GTA 6 's enormous success into further focus, claiming the game has sold about 60 million copies over its first three weeks.",
    "label": "Rumour"
   },
   {
@@ -225,14 +257,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to get the Pegassi Toros in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
-   "date": "2026-12-09T19:39:00Z",
-   "summary": "Randy wants you to steal it, so here's a couple great spots to find one.",
-   "label": "Rumour"
-  },
-  {
    "title": "Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/",
@@ -262,14 +286,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
    "date": "2026-12-09T11:33:50Z",
    "summary": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
-   "date": "2026-12-08T18:20:00Z",
-   "summary": "\". When GTA 6 launched back in mid-November, Xbox revealed that cloud gaming support would be available on the Xbox One alone, and that you wouldn't be able…",
    "label": "Rumour"
   },
   {
