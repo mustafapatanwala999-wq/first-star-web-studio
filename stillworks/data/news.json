@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:59:00Z",
+ "generated_at": "2026-12-11T21:09:20Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -78,14 +78,6 @@
    "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
    "date": "2026-12-11T19:34:38Z",
    "summary": "Well when you put it like that, I understand all the hype",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-are-jason-lucia-dating-manni-perez-dylan-rourke-tga-2026/",
-   "date": "2026-12-11T18:09:40Z",
-   "summary": "Fans say Dylan Rourke and Manni Perez are giving GTA 6's Jason and Lucia IRL based on their behavior at The Game Awards 2026",
    "label": "Rumour"
   },
   {
