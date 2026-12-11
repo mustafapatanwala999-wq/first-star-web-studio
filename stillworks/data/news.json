@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-11T02:11:28Z",
+ "generated_at": "2026-12-11T02:21:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 4
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 22
+   "kept": 19
   },
   {
    "name": "PC Gamer",
@@ -20,17 +20,17 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -73,7 +73,7 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Star Takes Shot At AI During Game Awards Acceptance Speech",
+   "title": "GTA 6 Star Takes Shot At AI During The Game Awards Acceptance Speech",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
    "date": "2026-12-11T01:39:13Z",
@@ -89,15 +89,7 @@
    "label": "Rumour"
   },
   {
-   "title": "'GTA 6' Lucia Star Manni Perez Has Something to Say After Her Big TGA Win",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-lucia-manni-perez-actor-tga-2026-best-performance/",
-   "date": "2026-12-11T01:21:52Z",
-   "summary": "The voice actor and model for Lucia Caminos in GTA 6 gave a speech at The Game Awards 2026 after winning Best Performance",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, And I Demand An Explanation",
+   "title": "The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, Which Should Be Illegal",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation/",
    "date": "2026-12-11T01:14:24Z",
@@ -119,14 +111,6 @@
    "date": "2026-12-10T21:09:09Z",
    "summary": "A resurfaced GTA 6 leak from 2025 that correctly revealed numerous details may explain why so many players have been disappointed with its final chapter.",
    "label": "Leak"
-  },
-  {
-   "title": "Grand Theft Auto 6 complete walkthrough hub",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-   "date": "2026-12-10T21:00:06Z",
-   "summary": "Everything you need to know to complete GTA 6",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
@@ -225,14 +209,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
-   "date": "2026-12-10T10:46:53Z",
-   "summary": "I mean, it's not impossible, but the convenience of just dropping a bag is gone",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 radio host rejected songs for his station because he actually “hates” the bands",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-radio-host-rejected-songs-for-his-station-because-he-actually-hates-the-bands-3435587/",
@@ -302,30 +278,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
    "date": "2026-12-09T16:25:52Z",
    "summary": "GTA 6 fans thought they’d found a clue pointing to a PC reveal at The Game Awards, but the SteamDB listings behind the rumor link back to GTA 5 and include…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Pornhub’s Top 10 Most-Searched Video Game Characters Of 2026 Includes GTA 6’s Lucia But Not Jason",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/pornhubs-top-10-most-searched-video-game-characters-of-2026-includes-gta-6s-lucia-but-not-jason/",
-   "date": "2026-12-09T15:54:31Z",
-   "summary": "It's the end of the year, and the adult website Pornhub has released its top 10 list for most-searched video game characters.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s Stephen Root Reflects On Being In The Biggest Game Ever And Working On It For Three Years",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6s-stephen-root-reflects-on-being-in-the-biggest-game-ever-and-working-on-it-for-three-years/",
-   "date": "2026-12-09T15:12:52Z",
-   "summary": "Veteran actor Stephen Root plays the drug-runner Brian Heder in GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one/",
-   "date": "2026-12-09T15:03:52Z",
-   "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have…",
    "label": "Rumour"
   },
   {
