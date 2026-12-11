@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:17:45Z",
+ "generated_at": "2026-12-11T20:28:06Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Polygon",
@@ -231,14 +231,6 @@
    "date": "2026-12-10T21:09:09Z",
    "summary": "A resurfaced GTA 6 leak from 2025 that correctly revealed numerous details may explain why so many players have been disappointed with its final chapter.",
    "label": "Leak"
-  },
-  {
-   "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-   "date": "2026-12-10T17:23:13Z",
-   "summary": "Leonida is certainly a wild ride.",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6 boss reveals Lucia almost had a different story for Chapter 2",
