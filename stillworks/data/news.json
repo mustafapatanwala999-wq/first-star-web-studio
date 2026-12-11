@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:19:31Z",
+ "generated_at": "2026-12-11T14:30:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -126,14 +126,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
    "date": "2026-12-11T06:04:45Z",
    "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
-   "label": "Rumour"
-  },
-  {
-   "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
-   "date": "2026-12-11T05:31:17Z",
-   "summary": "Doja Cat had to give Rockstar props for its musical decisions in GTA 6, which is awkward for an unexpected reason",
    "label": "Rumour"
   },
   {
