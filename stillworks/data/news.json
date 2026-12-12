@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:20:31Z",
+ "generated_at": "2026-12-12T21:30:45Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -78,14 +78,6 @@
    "url": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/",
    "date": "2026-12-12T15:39:51Z",
    "summary": "Here's a guide explaining how to find the Candy Cane Lure and catch the one of the rare Candy fishes in GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/",
-   "date": "2026-12-12T15:31:17Z",
-   "summary": "An alleged Pokémon TCG incident involving two masked men saw Anaheim police pulling out helicopters and more",
    "label": "Rumour"
   },
   {
