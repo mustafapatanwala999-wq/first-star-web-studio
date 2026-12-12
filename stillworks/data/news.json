@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:49:03Z",
+ "generated_at": "2026-12-12T10:59:20Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find and Complete Lake Tallaloko House in GTA 6—All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/",
+   "date": "2026-12-12T10:55:50Z",
+   "summary": "Here’s a detailed guide to finding the mysterious Lake Tallaloko House in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
   {
    "title": "How To Get a Camera in GTA 6—Easiest Method, Explained",
    "source": "Insider Gaming",
