@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:20:23Z",
+ "generated_at": "2026-12-12T16:30:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Polygon",
@@ -262,14 +262,6 @@
    "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
    "date": "2026-12-11T04:11:14Z",
    "summary": "Here's everyone who took home a prize at The Game Awards",
-   "label": "Rumour"
-  },
-  {
-   "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real…",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
-   "date": "2026-12-11T01:26:06Z",
-   "summary": "That's the first big award for Grand Theft Auto 6 of what will probably be many.",
    "label": "Rumour"
   },
   {
