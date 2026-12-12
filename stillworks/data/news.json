@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:55:40Z",
+ "generated_at": "2026-12-12T19:05:57Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -222,14 +222,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-beats-clair-obsurs-record-at-the-game-awards-but-theres-a-catch-3435993/",
    "date": "2026-12-11T11:44:43Z",
    "summary": "Grand Theft Auto 6 has beaten Clair Obscur: Expedition 33’s nine wins at The Game Awards, but it had some help from the last few years",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that/",
-   "date": "2026-12-11T11:38:35Z",
-   "summary": "\"",
    "label": "Rumour"
   },
   {
