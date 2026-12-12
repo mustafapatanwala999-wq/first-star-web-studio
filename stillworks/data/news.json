@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:51:21Z",
+ "generated_at": "2026-12-12T22:01:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-boat-chases/",
+   "date": "2026-12-12T22:00:17Z",
+   "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
+   "label": "Rumour"
+  },
   {
    "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
    "source": "Polygon",
