@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:01:43Z",
+ "generated_at": "2026-12-12T12:11:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Insider Gaming",
@@ -262,14 +262,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-radio-host-rejected-songs-for-his-station-because-he-actually-hates-the-bands-3435587/",
    "date": "2026-12-10T10:37:04Z",
    "summary": "”",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch",
-   "date": "2026-12-09T22:50:00Z",
-   "summary": "Via a new report from Kotaku. Following the ultra-successful release of GTA 6 last month, it's no surprise that fans are already speculating on when the…",
    "label": "Rumour"
   },
   {
