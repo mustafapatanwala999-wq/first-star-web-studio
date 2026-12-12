@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:28:29Z",
+ "generated_at": "2026-12-12T15:38:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/",
+   "date": "2026-12-12T15:31:17Z",
+   "summary": "An alleged Pokémon TCG incident involving two masked men saw Anaheim police pulling out helicopters and more",
+   "label": "Rumour"
+  },
+  {
+   "title": "Miami mayor pardons two Christmas pigs named after GTA 6’s Jason and Lucia",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/miami-mayor-pardons-two-christmas-pigs-named-after-gta-6s-jason-and-lucia-3436190/",
+   "date": "2026-12-12T15:28:53Z",
+   "summary": "Two pigs named after GTA 6 protagonists Jason and Lucia have been spared from becoming Christmas dinner after receiving a pardon from Miami-Dade County’s mayor.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
    "source": "GamesRadar+",
@@ -262,14 +278,6 @@
    "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
    "date": "2026-12-10T12:55:00Z",
    "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Comedian Bobby Lee reveals he didn’t get paid very much for his GTA 6 role",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/comedian-bobby-lee-reveals-he-didnt-get-paid-very-much-for-his-gta-6-role-3435620/",
-   "date": "2026-12-10T11:26:46Z",
-   "summary": "Comedian Bobby Lee says he didn’t get paid a whole lot for his role in Grand Theft Auto 6, even though the game has made around $5 billion at this point.",
    "label": "Rumour"
   },
   {
