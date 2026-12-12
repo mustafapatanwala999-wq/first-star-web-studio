@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:05:52Z",
+ "generated_at": "2026-12-12T14:16:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
+   "date": "2026-12-12T14:04:53Z",
+   "summary": "\"",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 mod lets players browse the internet and play Minecraft on their in-game phone",
    "source": "Dexerto",
