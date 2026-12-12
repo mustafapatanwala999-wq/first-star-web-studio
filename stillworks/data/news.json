@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:38:47Z",
+ "generated_at": "2026-12-12T15:49:05Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Catch the Candy Fish in GTA 6—Candy Cane Lure & Fishing Spot Locations",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/",
+   "date": "2026-12-12T15:39:51Z",
+   "summary": "Here's a guide explaining how to find the Candy Cane Lure and catch the one of the rare Candy fishes in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
    "source": "Polygon",
