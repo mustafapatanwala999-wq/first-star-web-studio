@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:59:35Z",
+ "generated_at": "2026-12-12T16:09:54Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
+   "date": "2026-12-12T16:00:17Z",
+   "summary": "Naughty Dog veteran sees a link between his new studio's debut game, Crossfire, and Grand Theft Auto 6.",
+   "label": "Rumour"
+  },
   {
    "title": "How to Catch the Candy Fish in GTA 6—Candy Cane Lure & Fishing Spot Locations",
    "source": "Insider Gaming",
