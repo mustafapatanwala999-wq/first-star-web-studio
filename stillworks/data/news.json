@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:20:35Z",
+ "generated_at": "2026-12-12T11:30:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -198,14 +198,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
    "date": "2026-12-11T06:04:45Z",
    "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
-   "date": "2026-12-11T04:56:16Z",
-   "summary": "Rockstar all but sweeped the evening",
    "label": "Rumour"
   },
   {
