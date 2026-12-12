@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:47:00Z",
+ "generated_at": "2026-12-12T00:57:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to Find and Complete M7 Weed Grow in GTA 6—Location & All Key Valuables",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables/",
+   "date": "2026-12-12T00:53:32Z",
+   "summary": "Here’s a detailed guide to finding the M7 Weed Grow illegal operation in GTA 6 and grabbing all its key valuables.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
    "source": "Polygon",
