@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:32:45Z",
+ "generated_at": "2026-12-12T12:43:03Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -24,8 +24,8 @@
   },
   {
    "name": "VGC",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "GamesRadar+",
@@ -206,14 +206,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
    "date": "2026-12-11T04:34:23Z",
    "summary": "Here's the full list of winners.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
-   "date": "2026-12-11T04:11:14Z",
-   "summary": "Here's everyone who took home a prize at The Game Awards",
    "label": "Rumour"
   },
   {
