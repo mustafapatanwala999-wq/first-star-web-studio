@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:13:42Z",
+ "generated_at": "2026-12-13T22:10:50Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,27 +10,27 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 4
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -65,19 +65,51 @@
  ],
  "items": [
   {
-   "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-boat-chases/",
-   "date": "2026-12-12T22:00:17Z",
-   "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
+   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
+   "date": "2026-12-13T21:09:16Z",
+   "summary": "GTA 6's release was so impactful that it drove player count boosts across Rockstar Games' GTA and Red Dead estates on Steam.",
    "label": "Rumour"
   },
   {
-   "title": "How to Catch the Candy Fish in GTA 6—Candy Cane Lure & Fishing Spot Locations",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/",
-   "date": "2026-12-12T15:39:51Z",
-   "summary": "Here's a guide explaining how to find the Candy Cane Lure and catch the one of the rare Candy fishes in GTA 6.",
+   "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+   "date": "2026-12-13T19:03:45Z",
+   "summary": "We explain The Gliding Man mystery in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+   "date": "2026-12-13T18:00:00Z",
+   "summary": "Doing Leonida Justice.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Rockstar boss couldn’t do everything he wanted in GTA 6 even after 100 hours",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/rockstar-boss-couldnt-do-everything-he-wanted-in-gta-6-even-after-100-hours-3436336/",
+   "date": "2026-12-13T16:44:18Z",
+   "summary": "Rob Nelson said he was frustrated during his GTA 6 playthroughs because he couldn’t experience everything he wanted to in 100+ hours.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
+   "date": "2026-12-13T15:03:04Z",
+   "summary": "\"",
+   "label": "Confirmed"
+  },
+  {
+   "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
+   "date": "2026-12-13T12:14:40Z",
+   "summary": "\"",
    "label": "Rumour"
   },
   {
@@ -102,30 +134,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-mod-lets-players-browse-the-internet-and-play-minecraft-on-their-in-game-phone-3436172/",
    "date": "2026-12-12T12:53:23Z",
    "summary": "A GTA 6 modder has managed to get Apple’s iOS 27 running on the game’s smartphone, allowing players to browse the internet and play games.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete Lake Tallaloko House in GTA 6—All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/",
-   "date": "2026-12-12T10:55:50Z",
-   "summary": "Here’s a detailed guide to finding the mysterious Lake Tallaloko House in GTA 6 and grabbing all its key valuables.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Get a Camera in GTA 6—Easiest Method, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how/",
-   "date": "2026-12-12T08:46:03Z",
-   "summary": "Can you unlock a camera in GTA 6? And if you can, where do you find a camera?",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find and Complete M7 Weed Grow in GTA 6—Location & All Key Valuables",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables/",
-   "date": "2026-12-12T00:53:32Z",
-   "summary": "Here’s a detailed guide to finding the M7 Weed Grow illegal operation in GTA 6 and grabbing all its key valuables.",
    "label": "Rumour"
   },
   {
@@ -201,14 +209,6 @@
    "label": "Rumour"
   },
   {
-   "title": "How to sell and register cars with advanced trackers in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
-   "date": "2026-12-11T11:53:29Z",
-   "summary": "Advanced tracker cars in GTA 6 are a pain to deal with, and the ability to register them isn't available until late in the game",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 beats Clair Obsur’s record at The Game Awards, but there’s a catch",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-beats-clair-obsurs-record-at-the-game-awards-but-theres-a-catch-3435993/",
@@ -255,14 +255,6 @@
    "date": "2026-12-10T21:09:09Z",
    "summary": "A resurfaced GTA 6 leak from 2025 that correctly revealed numerous details may explain why so many players have been disappointed with its final chapter.",
    "label": "Leak"
-  },
-  {
-   "title": "GTA 6 boss reveals Lucia almost had a different story for Chapter 2",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-boss-reveals-lucia-almost-had-a-different-story-for-chapter-2-3435671/",
-   "date": "2026-12-10T14:03:41Z",
-   "summary": "Rockstar Games boss Rob Nelson has revealed that the start of Chapter 2 and Lucia’s story almost took a different direction in Grand Theft Auto 6.",
-   "label": "Rumour"
   },
   {
    "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
