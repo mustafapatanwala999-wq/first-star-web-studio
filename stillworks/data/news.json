@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T23:12:51Z",
+ "generated_at": "2026-12-13T23:23:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -49,8 +49,8 @@
   },
   {
    "name": "Insider Gaming",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -64,14 +64,6 @@
   }
  ],
  "items": [
-  {
-   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
-   "date": "2026-12-13T21:09:16Z",
-   "summary": "GTA 6's release was so impactful that it drove player count boosts across Rockstar Games' GTA and Red Dead estates on Steam.",
-   "label": "Rumour"
-  },
   {
    "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
    "source": "VGC",
