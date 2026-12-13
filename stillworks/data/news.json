@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:57:03Z",
+ "generated_at": "2026-12-13T01:07:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -70,14 +70,6 @@
    "url": "https://www.polygon.com/gta-6-boat-chases/",
    "date": "2026-12-12T22:00:17Z",
    "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
-   "label": "Rumour"
-  },
-  {
-   "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
-   "date": "2026-12-12T16:00:17Z",
-   "summary": "Naughty Dog veteran sees a link between his new studio's debut game, Crossfire, and Grand Theft Auto 6.",
    "label": "Rumour"
   },
   {
