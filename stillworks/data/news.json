@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:25:16Z",
+ "generated_at": "2026-12-14T00:35:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -70,6 +70,14 @@
    "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
    "date": "2026-12-13T21:09:16Z",
    "summary": "GTA 6's release was so impactful that it drove player count boosts across Rockstar Games' GTA and Red Dead estates on Steam.",
+   "label": "Rumour"
+  },
+  {
+   "title": "All Paranormal, Hidden and Secret missions in GTA 6",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+   "date": "2026-12-13T20:00:06Z",
+   "summary": "All of GTA 6's weird and creepy missions",
    "label": "Rumour"
   },
   {
