@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:13:23Z",
+ "generated_at": "2026-12-14T10:23:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "name": "PC Gamer",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Xbox responds as GTA 6 players get banned for completing missions",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
+   "date": "2026-12-14T10:07:46Z",
+   "summary": "Xbox has responded after a number of Grand Theft Auto 6 players have been banned for simply unlocking an achievement that comes with completing Chapter 2.",
+   "label": "Rumour"
+  },
   {
    "title": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
    "source": "VGC",
