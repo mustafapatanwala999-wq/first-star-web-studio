@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:52:11Z",
+ "generated_at": "2026-12-14T10:02:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+   "date": "2026-12-14T10:02:14Z",
+   "summary": "The achievement has been appearing in players' feeds and getting reported, Xbox says",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
    "source": "VGC",
