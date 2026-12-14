@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:56:13Z",
+ "generated_at": "2026-12-14T01:08:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/",
+   "date": "2026-12-14T01:06:28Z",
+   "summary": "Find out how to complete the GTA 6 Spin On This mission, locate the motel laboratory key, destroy the vats, chase Rocky and unlock all rewards.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
+   "date": "2026-12-13T23:00:53Z",
+   "summary": "Find all 20 Kitty Litter lab locations in GTA 6 with our complete guide.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
    "source": "Insider Gaming",
@@ -246,14 +262,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
    "date": "2026-12-11T04:34:23Z",
    "summary": "Here's the full list of winners.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
-   "date": "2026-12-11T04:11:14Z",
-   "summary": "Here's everyone who took home a prize at The Game Awards",
    "label": "Rumour"
   },
   {
