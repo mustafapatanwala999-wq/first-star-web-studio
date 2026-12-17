@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:47:32Z",
+ "generated_at": "2026-12-17T17:58:02Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -118,14 +118,6 @@
    "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
    "date": "2026-12-17T16:36:54Z",
    "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 and Ocarina of Time Officially Save a Brutal Year for Console Sales",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-ocarina-of-time-driving-console-sales/",
-   "date": "2026-12-17T16:36:43Z",
-   "summary": "Grand Theft Auto 6 and the Ocarina of Time remake helped juice up a bad year for game hardware sales.",
    "label": "Rumour"
   },
   {
