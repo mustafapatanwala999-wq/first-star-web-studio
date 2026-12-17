@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:44:19Z",
+ "generated_at": "2026-12-17T10:54:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s NSFW Real Dimez Song Is Out Now, and The ‘True’ Lyrics Are Confirmed",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
+   "date": "2026-12-17T10:52:32Z",
+   "summary": "If you’ve got a good few hours (and chapters) through GTA 6, you’ll have met the Real Dimez, a hilarious rap duo fronted by Dre’Quan Priest, one of Jason’s…",
+   "label": "Rumour"
+  },
   {
    "title": "How to Find the Cuban Hermes from Vice City in GTA 6",
    "source": "Insider Gaming",
