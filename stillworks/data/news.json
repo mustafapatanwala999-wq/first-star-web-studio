@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:37:46Z",
+ "generated_at": "2026-12-17T20:48:20Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -126,14 +126,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/your-head-is-up-your-ass-if-you-think-gta-5s-story-is-better-than-gta-6-michael-actor-ned-luke-says/",
    "date": "2026-12-17T16:34:05Z",
    "summary": "\"We kind of had a plot\" in Grand Theft Auto 5, \"but not really\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
-   "date": "2026-12-17T16:25:14Z",
-   "summary": "Here's everything you need to know about cheats in Grand Theft Auto 6, including all of their inputs and what they do.",
    "label": "Rumour"
   },
   {
