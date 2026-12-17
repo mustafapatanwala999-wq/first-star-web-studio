@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T10:44:50Z",
+ "generated_at": "2026-12-17T08:34:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 2
+   "kept": 4
   },
   {
    "name": "Eurogamer",
@@ -20,17 +20,17 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 10
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -65,179 +65,307 @@
  ],
  "items": [
   {
-   "title": "Xbox responds as GTA 6 players get banned for completing missions",
+   "title": "How to Find the Cuban Hermes from Vice City in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/how-to-find-cuban-hermes-gta-6/",
+   "date": "2026-12-16T23:14:37Z",
+   "summary": "The Cuban Hermes, one of the most iconic cars from GTA Vice City, can also be found in GTA 6.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Tattoo parlor locations and options in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
+   "date": "2026-12-16T22:33:43Z",
+   "summary": "GTA 6's tattoo parlors offer a wide variety of ink and piercings.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 streamer mods Twitch chat to send him on missions and facetime him",
    "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
-   "date": "2026-12-14T10:07:46Z",
-   "summary": "Xbox has responded after a number of Grand Theft Auto 6 players have been banned for simply unlocking an achievement that comes with completing Chapter 2.",
+   "url": "https://www.dexerto.com/gta/gta-6-streamer-mods-twitch-chat-to-send-him-on-missions-and-facetime-him-3437346/",
+   "date": "2026-12-16T18:27:38Z",
+   "summary": "Blurbs hijacked GTA 6’s in-game phone on PS5 so Twitch chat could text, call, and FaceTime him with missions.",
    "label": "Rumour"
   },
   {
-   "title": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
-   "date": "2026-12-14T10:02:14Z",
-   "summary": "The achievement has been appearing in players' feeds and getting reported, Xbox says",
+   "title": "PlayStation's 2026 will be defined by one game, but other factors will shape it for years to come",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/playstations-2026-will-be-defined-by-one-game-but-other-factors-will-shape-it-for-years-to-come/",
+   "date": "2026-12-16T18:00:00Z",
+   "summary": "Year in Review 2026 | The shadow of GTA 6 stands tall, and PS5 is the place to play it, but it doesn't erase everything else",
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
+   "title": "How to find a Nutria in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nutria/",
+   "date": "2026-12-16T17:37:57Z",
+   "summary": "Bret tasks you with hunting a nutria in Grand Theft Auto 6, but where do you find them?",
+   "label": "Rumour"
+  },
+  {
+   "title": "How to get a manure spreader in GTA 6 to carry out robberies",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/",
+   "date": "2026-12-16T17:33:06Z",
+   "summary": "A manure truck can be used to rob jewelry stores unchallenged in GTA 6, and there's several waiting in Belville",
+   "label": "Rumour"
+  },
+  {
+   "title": "All Strangers and Freaks missions in GTA 6 and how to start them",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-strangers-and-freaks/",
+   "date": "2026-12-16T17:31:22Z",
+   "summary": "We show you where to start every Strangers and Freaks mission chain in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to get the best GTA 6 tattoos for Lucia and Jason",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-tattoos/",
+   "date": "2026-12-16T16:33:27Z",
+   "summary": "Here, I'll take you through which styles each parlor specializes in, as well as the best GTA 6 tattoos to get",
+   "label": "Rumour"
+  },
+  {
+   "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+   "date": "2026-12-16T16:30:39Z",
+   "summary": "\"It's a great game. \"",
+   "label": "Rumour"
+  },
+  {
+   "title": "Arthur Morgan has been modded into GTA 6 complete with his RDR2 interactions",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/arthur-morgan-has-been-modded-into-gta-6-complete-with-his-rdr2-interactions-3437309/",
+   "date": "2026-12-16T16:19:02Z",
+   "summary": "A GTA 6 modder has brought Arthur Morgan into the streets of Leonida, complete with Red Dead Redemption 2’s interaction system and voice lines.",
+   "label": "Rumour"
+  },
+  {
+   "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
+   "date": "2026-12-16T16:14:06Z",
+   "summary": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 glitch lets players register a tank and they can even customize it",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/",
+   "date": "2026-12-16T15:32:40Z",
+   "summary": "A viral GTA 6 clip shows a player registering a WW2-era armored car, despite the game blocking military vehicles.",
+   "label": "Rumour"
+  },
+  {
+   "title": "I'm obsessed with GTA 6's bags",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags/",
+   "date": "2026-12-16T15:00:00Z",
+   "summary": "Get that bag",
+   "label": "Rumour"
+  },
+  {
+   "title": "AI matching GTA 6 is a question of when, not if, Epic Games boss Tim Sweeney says",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/ai-matching-gta-6-is-a-question-of-when-not-if-tim-sweeney-says-as-fellow-epic-games-exec-sparks-controversy-a-few-weeks-or-a-few-months/",
+   "date": "2026-12-16T14:31:52Z",
+   "summary": "Epic COO Daniel Vogel previously said \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 already has an Umamusume horse girl mod in unofficial PC port",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-already-has-an-umamusume-horse-girl-mod-in-unofficial-pc-port-3437209/",
+   "date": "2026-12-16T13:18:15Z",
+   "summary": "A GTA 6 mod has added two fan-favorite Umamusume characters, bringing some anime horse girl action to the sun-soaked streets of Leonida.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+   "date": "2026-12-16T12:55:30Z",
+   "summary": "Bud is a star-gazer, a space-dreamer, a UFO-spotter.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+   "date": "2026-12-16T11:40:30Z",
+   "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: Full Vice City retro easter egg walkthrough, all rewards",
    "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/",
-   "date": "2026-12-14T01:06:28Z",
-   "summary": "Find out how to complete the GTA 6 Spin On This mission, locate the motel laboratory key, destroy the vats, chase Rocky and unlock all rewards.",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+   "date": "2026-12-16T11:30:02Z",
+   "summary": "Everything you need to complete the retro Vice City easter egg in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "Where to find Domestobot in GTA 6 and how to access his hidden loot",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-domestobot/",
+   "date": "2026-12-16T11:26:43Z",
+   "summary": "This secret robot in GTA 6 hides a luxury watch, drugs, and cash, though you need a specific gesture to access them",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
+   "date": "2026-12-16T11:00:39Z",
+   "summary": "How many missions are in GTA 6 Chapter 2?",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Chapter 4 Mission List: Every Mission in Order & Point of No Return",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return/",
+   "date": "2026-12-16T11:00:37Z",
+   "summary": "How many missions are in GTA 6 Chapter 4?",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/",
+   "date": "2026-12-16T11:00:22Z",
+   "summary": "How and when to sell Papa AudaCity's Dacity Coin for maximum profit in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Skunk Ape questline walkthrough: All effigy locations and choices",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
+   "date": "2026-12-16T11:00:10Z",
+   "summary": "How to start and complete the Skunk Ape questline in GTA 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: Full Alien UFO questline walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
+   "date": "2026-12-16T10:25:15Z",
+   "summary": "Unlock and complete the alien UFO easter egg questline in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
    "title": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
-   "date": "2026-12-13T23:00:53Z",
+   "date": "2026-12-16T10:00:53Z",
    "summary": "Find all 20 Kitty Litter lab locations in GTA 6 with our complete guide.",
    "label": "Rumour"
   },
   {
-   "title": "Should you kill or spare Halifax in GTA 6?",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
-   "date": "2026-12-13T23:00:05Z",
-   "summary": "What happens if you shoot Benjamin Halifax?",
+   "title": "GTA 6 players are using overpowered poop to pull off perfect heists without cops showing up",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/",
+   "date": "2026-12-15T21:48:53Z",
+   "summary": "GTA 6 players have discovered that one of the most overpowered weapons in Rockstar Games’ latest blockbuster is poop.",
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
-   "date": "2026-12-13T21:09:16Z",
-   "summary": "GTA 6's release was so impactful that it drove player count boosts across Rockstar Games' GTA and Red Dead estates on Steam.",
+   "title": "GTA 6 Gets A $10 Discount On PS5",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
+   "date": "2026-12-15T20:29:46Z",
+   "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.",
    "label": "Rumour"
   },
   {
-   "title": "All Paranormal, Hidden and Secret missions in GTA 6",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
-   "date": "2026-12-13T20:00:06Z",
-   "summary": "All of GTA 6's weird and creepy missions",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
-   "date": "2026-12-13T19:03:45Z",
-   "summary": "We explain The Gliding Man mystery in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+   "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only…",
    "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
-   "date": "2026-12-13T18:00:00Z",
-   "summary": "Doing Leonida Justice.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar boss couldn’t do everything he wanted in GTA 6 even after 100 hours",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-boss-couldnt-do-everything-he-wanted-in-gta-6-even-after-100-hours-3436336/",
-   "date": "2026-12-13T16:44:18Z",
-   "summary": "Rob Nelson said he was frustrated during his GTA 6 playthroughs because he couldn’t experience everything he wanted to in 100+ hours.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
-   "date": "2026-12-13T15:03:04Z",
-   "summary": "\"",
-   "label": "Confirmed"
-  },
-  {
-   "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
-   "date": "2026-12-13T12:14:40Z",
+   "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+   "date": "2026-12-15T20:18:58Z",
    "summary": "\"",
    "label": "Rumour"
   },
   {
-   "title": "Miami mayor pardons two Christmas pigs named after GTA 6’s Jason and Lucia",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/miami-mayor-pardons-two-christmas-pigs-named-after-gta-6s-jason-and-lucia-3436190/",
-   "date": "2026-12-12T15:28:53Z",
-   "summary": "Two pigs named after GTA 6 protagonists Jason and Lucia have been spared from becoming Christmas dinner after receiving a pardon from Miami-Dade County’s mayor.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+   "title": "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series",
    "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
-   "date": "2026-12-12T14:04:53Z",
-   "summary": "\"",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/",
+   "date": "2026-12-15T18:23:12Z",
+   "summary": "Yes, speeding is now a crime",
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 mod lets players browse the internet and play Minecraft on their in-game phone",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-mod-lets-players-browse-the-internet-and-play-minecraft-on-their-in-game-phone-3436172/",
-   "date": "2026-12-12T12:53:23Z",
-   "summary": "A GTA 6 modder has managed to get Apple’s iOS 27 running on the game’s smartphone, allowing players to browse the internet and play games.",
-   "label": "Rumour"
-  },
-  {
-   "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
-   "date": "2026-12-11T19:34:38Z",
-   "summary": "Well when you put it like that, I understand all the hype",
-   "label": "Rumour"
-  },
-  {
-   "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/",
-   "date": "2026-12-11T17:34:08Z",
-   "summary": "Slayer's guitarist knows what he enjoys",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 lets you steal a tourist’s camera and keep it for good",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-lets-you-steal-a-tourists-camera-and-keep-it-for-good-3436113/",
-   "date": "2026-12-11T17:04:32Z",
-   "summary": "A tourist at the Grassrivers Visitor Center carries a hidden camera you can add to your GTA 6 weapon wheel.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
-   "date": "2026-12-11T16:38:31Z",
-   "summary": "Rockstar had two statues going in",
-   "label": "Rumour"
-  },
-  {
-   "title": "Sony Still Takes Two Game Awards in Softer Year for PS5 First-Party",
+   "title": "Looking for GTA 6 Collectible Cards? The Search Is Over with This Simple Exploit",
    "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party",
-   "date": "2026-12-11T16:00:00Z",
-   "summary": "Rockstar thanks PlayStation for partnership on GTA 6.",
+   "url": "https://www.pushsquare.com/news/2026/12/looking-for-gta-6-collectible-cards-the-search-is-over-with-this-simple-exploit",
+   "date": "2026-12-15T16:30:00Z",
+   "summary": "Bank on it. GTA 6 contains many, many collectibles to hunt down across its open world, and among them are collectible cards, of which there are hundreds to…",
    "label": "Rumour"
   },
   {
-   "title": "GTA 6’s Mandy actress had ‘no idea’ about her viral chapter one look",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6s-mandy-actress-had-no-idea-about-her-viral-chapter-one-look-3436080/",
-   "date": "2026-12-11T15:43:57Z",
-   "summary": "The actress behind Mandy in Grand Theft Auto 6, Lexie Shoaibi, says she had no idea that the character would look the way she looks in-game.",
+   "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
+   "date": "2026-12-15T15:50:54Z",
+   "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban.",
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 players put Jason in a fursuit and cops call him ‘extremely dangerous’",
+   "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+   "date": "2026-12-15T15:43:10Z",
+   "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Ex-Rockstar dev says fan made GTA 6 PC ports could speed up official release",
    "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-players-put-jason-in-a-fursuit-and-cops-call-him-extremely-dangerous-3436071/",
-   "date": "2026-12-11T15:15:03Z",
-   "summary": "”",
+   "url": "https://www.dexerto.com/gta/ex-rockstar-dev-says-fan-made-gta-6-pc-ports-could-speed-up-official-release-3436910/",
+   "date": "2026-12-15T15:19:24Z",
+   "summary": "A former Rockstar Games dev says the unofficial PC ports of Grand Theft Auto 6 will “concern” the developers and could speed up the release of the official…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+   "date": "2026-12-15T15:00:46Z",
+   "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
+   "label": "Rumour"
+  },
+  {
+   "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways/",
+   "date": "2026-12-15T13:05:29Z",
+   "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+   "date": "2026-12-15T11:28:50Z",
+   "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+   "date": "2026-12-15T11:07:40Z",
+   "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Xbox Is Reversing Player Bans For Earning A GTA 6 Achievement",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/xbox-is-reversing-player-bans-for-earning-a-gta-6-achievement",
+   "date": "2026-12-14T11:00:00Z",
+   "summary": "Talk about pouring cold water. Xbox's automated ban-bot is making the headlines again, this time dishing out player suspensions for the horrific crime of…",
    "label": "Rumour"
   },
   {
@@ -247,54 +375,6 @@
    "date": "2026-12-11T15:09:20Z",
    "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best…",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is Now The Biggest Winner In TGA History, But With A Big Asterisk",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/",
-   "date": "2026-12-11T14:13:12Z",
-   "summary": "Rockstar's GTA 6 won eight total awards at The Game Awards, including overall Game of the Year.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 beats Clair Obsur’s record at The Game Awards, but there’s a catch",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-beats-clair-obsurs-record-at-the-game-awards-but-theres-a-catch-3435993/",
-   "date": "2026-12-11T11:44:43Z",
-   "summary": "Grand Theft Auto 6 has beaten Clair Obscur: Expedition 33’s nine wins at The Game Awards, but it had some help from the last few years",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 wins 8 Game Awards – full list of winners",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374/",
-   "date": "2026-12-11T09:13:38Z",
-   "summary": "GTA 6 took home Game of the Year at The Game Awards 2026, beating Resident Evil Requiem, Control Resonant, and The Legend of Zelda: Ocarina of Time to the…",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to get the Devil's Rope Gauntlet in GTA 6",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
-   "date": "2026-12-11T06:04:45Z",
-   "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
-   "date": "2026-12-11T04:34:23Z",
-   "summary": "Here's the full list of winners.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 leak claiming Chapter 5 was in “development hell” resurfaces after nailing almost every detail",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-leak-claiming-chapter-5-was-in-development-hell-resurfaces-after-nailing-almost-every-detail-3435796/",
-   "date": "2026-12-10T21:09:09Z",
-   "summary": "A resurfaced GTA 6 leak from 2025 that correctly revealed numerous details may explain why so many players have been disappointed with its final chapter.",
-   "label": "Leak"
   },
   {
    "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
@@ -326,54 +406,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
    "date": "2026-12-09T11:33:50Z",
    "summary": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-   "date": "2026-12-08T12:21:30Z",
-   "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the…",
-   "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
-   "date": "2026-12-07T09:21:20Z",
-   "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6, snow is not among them.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-   "date": "2026-12-06T12:14:50Z",
-   "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
-   "date": "2026-12-04T19:12:30Z",
-   "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too…",
-   "label": "Rumour"
-  },
-  {
-   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-   "date": "2026-12-03T15:05:00Z",
-   "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All The Game Awards Game Of The Year Winners To Date",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/gallery/all-the-game-awards-game-of-the-year-winners-to-date/2900-7352/",
-   "date": "2025-12-15T20:01:00Z",
-   "summary": "At The Game Awards this week, Rockstar's GTA 6 became the 13th game to win Game of the Year at the show since it began in 2014.",
    "label": "Rumour"
   }
  ]
