@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:52:36Z",
+ "generated_at": "2026-12-17T22:03:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -44,13 +44,13 @@
   },
   {
    "name": "Pure Xbox",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Best GTA 6 Mods on PS5, XBOX & PC",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/best-gta-6-mods/",
+   "date": "2026-12-17T21:53:28Z",
+   "summary": "This detailed guide provides a list of mods that are available online for GTA 6, and the possibilities seem endless.",
+   "label": "Rumour"
+  },
   {
    "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
    "source": "Insider Gaming",
@@ -102,6 +110,14 @@
    "url": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
    "date": "2026-12-17T18:36:32Z",
    "summary": "Here's what will happen if you accept or refuse steroids in GTA 6's 'Making Gainz' mission",
+   "label": "Rumour"
+  },
+  {
+   "title": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
+   "date": "2026-12-17T17:30:00Z",
+   "summary": "\"The biggest video game launch in US history\".",
    "label": "Rumour"
   },
   {
