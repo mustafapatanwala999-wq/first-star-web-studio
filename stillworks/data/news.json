@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:21:14Z",
+ "generated_at": "2026-12-17T17:47:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Insider Gaming",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-lucia-theory-explained/",
+   "date": "2026-12-17T17:30:18Z",
+   "summary": "GTA 6 fans fans coined a new term to explain all those wild accident videos on TikTok and Reddit: Lucia Theory",
+   "label": "Rumour"
+  },
+  {
+   "title": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
+   "date": "2026-12-17T17:30:00Z",
+   "summary": "\"The biggest video game launch in US history\".",
+   "label": "Rumour"
+  },
   {
    "title": "All Cheat Codes in GTA 6",
    "source": "Polygon",
