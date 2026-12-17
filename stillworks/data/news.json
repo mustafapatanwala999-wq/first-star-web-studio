@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:58:02Z",
+ "generated_at": "2026-12-17T18:08:35Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,12 +15,12 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -102,14 +102,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-black-fox/",
    "date": "2026-12-17T17:07:24Z",
    "summary": "Bret's fifth Target Deck tasks you with finding a rare Black Fox in GTA 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "All main story missions in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-mission-chapter-list-how-many/",
-   "date": "2026-12-17T16:59:38Z",
-   "summary": "Grand Theft Auto 6 features a super-sized story that takes you all around Leonida.",
    "label": "Rumour"
   },
   {
@@ -382,14 +374,6 @@
    "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
    "date": "2026-12-15T15:43:10Z",
    "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
-   "date": "2026-12-15T15:00:46Z",
-   "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
    "label": "Rumour"
   },
   {
