@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:42:03Z",
+ "generated_at": "2026-12-17T21:52:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -44,8 +44,8 @@
   },
   {
    "name": "Pure Xbox",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Insider Gaming",
@@ -102,14 +102,6 @@
    "url": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
    "date": "2026-12-17T18:36:32Z",
    "summary": "Here's what will happen if you accept or refuse steroids in GTA 6's 'Making Gainz' mission",
-   "label": "Rumour"
-  },
-  {
-   "title": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
-   "date": "2026-12-17T17:30:00Z",
-   "summary": "\"The biggest video game launch in US history\".",
    "label": "Rumour"
   },
   {
