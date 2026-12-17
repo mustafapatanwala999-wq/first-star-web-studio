@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:45:22Z",
+ "generated_at": "2026-12-17T15:16:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Pure Xbox",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+   "date": "2026-12-17T15:08:36Z",
+   "summary": "GTA 6 is already the best-selling console game of the generation",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
+   "date": "2026-12-17T15:00:00Z",
+   "summary": "Biggest November on record for American gaming industry.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Vectre location and guide",
    "source": "GamesRadar+",
@@ -142,14 +158,6 @@
    "url": "https://www.dexerto.com/gta/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filming-3437597/",
    "date": "2026-12-17T10:19:32Z",
    "summary": "Tom Hardy’s love of Grand Theft Auto 6 is reportedly “holding up” filming for the new series of Mobland, as he apparently can’t put it down.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to Find the Cuban Hermes from Vice City in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/how-to-find-cuban-hermes-gta-6/",
-   "date": "2026-12-16T23:14:37Z",
-   "summary": "The Cuban Hermes, one of the most iconic cars from GTA Vice City, can also be found in GTA 6.",
    "label": "Rumour"
   },
   {
@@ -302,14 +310,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/",
    "date": "2026-12-16T11:00:22Z",
    "summary": "How and when to sell Papa AudaCity's Dacity Coin for maximum profit in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Skunk Ape questline walkthrough: All effigy locations and choices",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
-   "date": "2026-12-16T11:00:10Z",
-   "summary": "How to start and complete the Skunk Ape questline in GTA 6",
    "label": "Rumour"
   },
   {
