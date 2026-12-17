@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:51:25Z",
+ "generated_at": "2026-12-17T19:02:01Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -94,14 +94,6 @@
    "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
    "date": "2026-12-17T17:30:00Z",
    "summary": "\"The biggest video game launch in US history\".",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Cheat Codes in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-   "date": "2026-12-17T17:08:20Z",
-   "summary": "Grand Theft Auto 6 features a huge list of cheats.",
    "label": "Rumour"
   },
   {
@@ -270,14 +262,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nutria/",
    "date": "2026-12-16T17:37:57Z",
    "summary": "Bret tasks you with hunting a nutria in Grand Theft Auto 6, but where do you find them?",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to get a manure spreader in GTA 6 to carry out robberies",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/",
-   "date": "2026-12-16T17:33:06Z",
-   "summary": "A manure truck can be used to rob jewelry stores unchallenged in GTA 6, and there's several waiting in Belville",
    "label": "Rumour"
   },
   {
