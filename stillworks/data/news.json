@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:40:51Z",
+ "generated_at": "2026-12-17T15:51:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 wins are \"really good\" for single-player games",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/",
+   "date": "2026-12-17T15:45:59Z",
+   "summary": "Rockstar is a rockstar to CD Projekt Red, it seems",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
    "source": "VGC",
@@ -246,14 +254,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags/",
    "date": "2026-12-16T15:00:00Z",
    "summary": "Get that bag",
-   "label": "Rumour"
-  },
-  {
-   "title": "AI matching GTA 6 is a question of when, not if, Epic Games boss Tim Sweeney says",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/ai-matching-gta-6-is-a-question-of-when-not-if-tim-sweeney-says-as-fellow-epic-games-exec-sparks-controversy-a-few-weeks-or-a-few-months/",
-   "date": "2026-12-16T14:31:52Z",
-   "summary": "Epic COO Daniel Vogel previously said \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI\"",
    "label": "Rumour"
   },
   {
