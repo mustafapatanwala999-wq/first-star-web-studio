@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T19:54:36Z",
+ "generated_at": "2026-12-17T20:05:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Eurogamer",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -345,14 +345,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Looking for GTA 6 Collectible Cards? The Search Is Over with This Simple Exploit",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/looking-for-gta-6-collectible-cards-the-search-is-over-with-this-simple-exploit",
-   "date": "2026-12-15T16:30:00Z",
-   "summary": "Bank on it. GTA 6 contains many, many collectibles to hunt down across its open world, and among them are collectible cards, of which there are hundreds to…",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
    "source": "GameSpot",
    "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
@@ -366,14 +358,6 @@
    "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
    "date": "2026-12-15T15:43:10Z",
    "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar.",
-   "label": "Rumour"
-  },
-  {
-   "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways/",
-   "date": "2026-12-15T13:05:29Z",
-   "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The…",
    "label": "Rumour"
   },
   {
