@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:02:01Z",
+ "generated_at": "2026-12-17T19:12:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
@@ -398,14 +398,6 @@
    "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
    "date": "2026-12-15T11:07:40Z",
    "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Xbox Is Reversing Player Bans For Earning A GTA 6 Achievement",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/xbox-is-reversing-player-bans-for-earning-a-gta-6-achievement",
-   "date": "2026-12-14T11:00:00Z",
-   "summary": "Talk about pouring cold water. Xbox's automated ban-bot is making the headlines again, this time dishing out player suspensions for the horrific crime of…",
    "label": "Rumour"
   },
   {
