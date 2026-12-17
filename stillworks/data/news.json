@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:30:26Z",
+ "generated_at": "2026-12-17T18:40:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Should Lucia accept the steroids during 'Making Gainz' in GTA 6?",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
+   "date": "2026-12-17T18:36:32Z",
+   "summary": "Here's what will happen if you accept or refuse steroids in GTA 6's 'Making Gainz' mission",
+   "label": "Rumour"
+  },
   {
    "title": "These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason",
    "source": "Polygon",
