@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:44:13Z",
+ "generated_at": "2026-12-17T19:54:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -86,14 +86,6 @@
    "url": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
    "date": "2026-12-17T18:36:32Z",
    "summary": "Here's what will happen if you accept or refuse steroids in GTA 6's 'Making Gainz' mission",
-   "label": "Rumour"
-  },
-  {
-   "title": "These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-lucia-theory-explained/",
-   "date": "2026-12-17T17:30:18Z",
-   "summary": "GTA 6 fans fans coined a new term to explain all those wild accident videos on TikTok and Reddit: Lucia Theory",
    "label": "Rumour"
   },
   {
