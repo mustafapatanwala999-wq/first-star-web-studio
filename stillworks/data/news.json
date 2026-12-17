@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:16:47Z",
+ "generated_at": "2026-12-17T15:29:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -302,14 +302,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return/",
    "date": "2026-12-16T11:00:37Z",
    "summary": "How many missions are in GTA 6 Chapter 4?",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/",
-   "date": "2026-12-16T11:00:22Z",
-   "summary": "How and when to sell Papa AudaCity's Dacity Coin for maximum profit in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
