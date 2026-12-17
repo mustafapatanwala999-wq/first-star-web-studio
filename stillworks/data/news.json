@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T13:47:01Z",
+ "generated_at": "2026-12-17T14:24:03Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "name": "PC Gamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -65,11 +65,43 @@
  ],
  "items": [
   {
+   "title": "Where to find a GTA 6 Pegassi Tempesta",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-tempesta/",
+   "date": "2026-12-17T14:14:35Z",
+   "summary": "This gorgeous sports car is one of the nicest to drive, so here's where to grab a GTA 6 Pegassi Tempesta",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
+   "date": "2026-12-17T14:00:00Z",
+   "summary": "Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out water is wet, but how big was it, exactly?",
+   "label": "Rumour"
+  },
+  {
+   "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+   "date": "2026-12-17T14:00:00Z",
+   "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke…",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
    "date": "2026-12-17T13:29:40Z",
    "summary": "Lucia Caminos is the grand star of Grand Theft Auto 6.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 players uncover more cut locations that were removed before launch",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
+   "date": "2026-12-17T13:27:14Z",
+   "summary": "Eagle-eyed Grand Theft Auto fans have uncovered a number of locations that were cut from GTA 6’s map prior to launch, and there are some big ones.",
    "label": "Rumour"
   },
   {
@@ -390,14 +422,6 @@
    "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
    "date": "2026-12-09T20:19:10Z",
    "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
-   "date": "2026-12-09T12:02:10Z",
-   "summary": "If you want an idea of what kind of developer Rockstar Games might be, consider the backflip.",
    "label": "Rumour"
   }
  ]
