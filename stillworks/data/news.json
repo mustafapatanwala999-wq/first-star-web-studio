@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:58:45Z",
+ "generated_at": "2026-12-17T21:09:19Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
+   "date": "2026-12-17T21:02:00Z",
+   "summary": "Sideshow Collectibles revealed a new partnership with Rockstar Games to create official sixth-scale GTA 6 figures.",
+   "label": "Confirmed"
+  },
+  {
+   "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860/",
+   "date": "2026-12-17T20:58:33Z",
+   "summary": "GTA 6 players believe they may have uncovered the identity of Vicki’s daughter’s father after discovering a small hidden detail.",
+   "label": "Rumour"
+  },
   {
    "title": "The first 10 GTA 6 mods we want when it comes to PC",
    "source": "PC Gamer",
@@ -278,14 +294,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/",
    "date": "2026-12-16T15:32:40Z",
    "summary": "A viral GTA 6 clip shows a player registering a WW2-era armored car, despite the game blocking military vehicles.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 already has an Umamusume horse girl mod in unofficial PC port",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-already-has-an-umamusume-horse-girl-mod-in-unofficial-pc-port-3437209/",
-   "date": "2026-12-16T13:18:15Z",
-   "summary": "A GTA 6 mod has added two fan-favorite Umamusume characters, bringing some anime horse girl action to the sun-soaked streets of Leonida.",
    "label": "Rumour"
   },
   {
