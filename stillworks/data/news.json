@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:07:30Z",
+ "generated_at": "2026-12-17T11:19:49Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -65,12 +65,20 @@
  ],
  "items": [
   {
+   "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
+   "date": "2026-12-17T11:10:53Z",
+   "summary": "A PlayStation 5 user has completed GTA 6 in under 24 hours, securing a world record for a speedrun of the open-world epic.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6’s NSFW Real Dimez Song Is Out Now, and The ‘True’ Lyrics Are Confirmed",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
    "date": "2026-12-17T10:52:32Z",
-   "summary": "If you’ve got a good few hours (and chapters) through GTA 6, you’ll have met the Real Dimez, a hilarious rap duo fronted by Dre’Quan Priest, one of Jason’s…",
-   "label": "Rumour"
+   "summary": "Rockstar has release the Real Dimez track from GTA 6 as an actual song, confirming which lyrics from the game are canonical The post GTA 6’s NSFW Real Dimez…",
+   "label": "Confirmed"
   },
   {
    "title": "Tom Hardy’s GTA 6 obsession is reportedly delaying tv show’s filming",
