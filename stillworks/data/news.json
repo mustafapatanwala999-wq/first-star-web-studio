@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T16:57:42Z",
+ "generated_at": "2026-12-17T17:08:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "All main story missions in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-mission-chapter-list-how-many/",
+   "date": "2026-12-17T16:59:38Z",
+   "summary": "Grand Theft Auto 6 features a super-sized story that takes you all around Leonida.",
+   "label": "Rumour"
+  },
+  {
+   "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+   "date": "2026-12-17T16:36:54Z",
+   "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 and Ocarina of Time Officially Save a Brutal Year for Console Sales",
    "source": "Polygon",
