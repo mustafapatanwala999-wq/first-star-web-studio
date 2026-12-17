@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:54:47Z",
+ "generated_at": "2026-12-17T11:07:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -70,6 +70,14 @@
    "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
    "date": "2026-12-17T10:52:32Z",
    "summary": "If you’ve got a good few hours (and chapters) through GTA 6, you’ll have met the Real Dimez, a hilarious rap duo fronted by Dre’Quan Priest, one of Jason’s…",
+   "label": "Rumour"
+  },
+  {
+   "title": "Tom Hardy’s GTA 6 obsession is reportedly delaying tv show’s filming",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filming-3437597/",
+   "date": "2026-12-17T10:19:32Z",
+   "summary": "Tom Hardy’s love of Grand Theft Auto 6 is reportedly “holding up” filming for the new series of Mobland, as he apparently can’t put it down.",
    "label": "Rumour"
   },
   {
