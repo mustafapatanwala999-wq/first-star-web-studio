@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T16:25:23Z",
+ "generated_at": "2026-12-17T16:36:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Eurogamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "Kotaku",
@@ -65,11 +65,27 @@
  ],
  "items": [
   {
+   "title": "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor says",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/your-head-is-up-your-ass-if-you-think-gta-5s-story-is-better-than-gta-6-michael-actor-ned-luke-says/",
+   "date": "2026-12-17T16:34:05Z",
+   "summary": "\"We kind of had a plot\" in Grand Theft Auto 5, \"but not really\"",
+   "label": "Rumour"
+  },
+  {
    "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
    "date": "2026-12-17T16:25:14Z",
    "summary": "Here's everything you need to know about cheats in Grand Theft Auto 6, including all of their inputs and what they do.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
+   "date": "2026-12-17T16:19:16Z",
+   "summary": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6, but don't expect CD Projekt Red to try to replicate…",
    "label": "Rumour"
   },
   {
@@ -246,14 +262,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/",
    "date": "2026-12-16T15:32:40Z",
    "summary": "A viral GTA 6 clip shows a player registering a WW2-era armored car, despite the game blocking military vehicles.",
-   "label": "Rumour"
-  },
-  {
-   "title": "I'm obsessed with GTA 6's bags",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags/",
-   "date": "2026-12-16T15:00:00Z",
-   "summary": "Get that bag",
    "label": "Rumour"
   },
   {
