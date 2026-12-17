@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:40:51Z",
+ "generated_at": "2026-12-17T18:51:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Mod Adds Number One Fan Request That May Never Officially Happen",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/",
+   "date": "2026-12-17T18:46:49Z",
+   "summary": "The Homestead mod pulls GTA 6 a little closer to The Sims with new options for players to spend money and decorate",
+   "label": "Rumour"
+  },
   {
    "title": "Should Lucia accept the steroids during 'Making Gainz' in GTA 6?",
    "source": "Polygon",
