@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:47:24Z",
+ "generated_at": "2026-12-17T10:11:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -257,14 +257,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
-   "date": "2026-12-16T10:00:53Z",
-   "summary": "Find all 20 Kitty Litter lab locations in GTA 6 with our complete guide.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 players are using overpowered poop to pull off perfect heists without cops showing up",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/",
@@ -286,14 +278,6 @@
    "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
    "date": "2026-12-15T20:18:58Z",
    "summary": "\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/",
-   "date": "2026-12-15T18:23:12Z",
-   "summary": "Yes, speeding is now a crime",
    "label": "Rumour"
   },
   {
