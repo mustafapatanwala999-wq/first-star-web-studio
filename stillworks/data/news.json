@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:19:49Z",
+ "generated_at": "2026-12-17T13:21:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "PC Gamer",
@@ -20,17 +20,17 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "Kotaku",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to find a Golden Fox in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-golden-fox/",
+   "date": "2026-12-17T12:13:06Z",
+   "summary": "For one of Bret's Target Deck hunting missions in GTA 6, you need to bag a Golden Fox",
+   "label": "Rumour"
+  },
   {
    "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
    "source": "Insider Gaming",
@@ -94,14 +102,6 @@
    "url": "https://insider-gaming.com/how-to-find-cuban-hermes-gta-6/",
    "date": "2026-12-16T23:14:37Z",
    "summary": "The Cuban Hermes, one of the most iconic cars from GTA Vice City, can also be found in GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Tattoo parlor locations and options in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
-   "date": "2026-12-16T22:33:43Z",
-   "summary": "GTA 6's tattoo parlors offer a wide variety of ink and piercings.",
    "label": "Rumour"
   },
   {
@@ -273,14 +273,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6: Full Alien UFO questline walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
-   "date": "2026-12-16T10:25:15Z",
-   "summary": "Unlock and complete the alien UFO easter egg questline in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 players are using overpowered poop to pull off perfect heists without cops showing up",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/",
@@ -326,14 +318,6 @@
    "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
    "date": "2026-12-15T15:43:10Z",
    "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Ex-Rockstar dev says fan made GTA 6 PC ports could speed up official release",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/ex-rockstar-dev-says-fan-made-gta-6-pc-ports-could-speed-up-official-release-3436910/",
-   "date": "2026-12-15T15:19:24Z",
-   "summary": "A former Rockstar Games dev says the unofficial PC ports of Grand Theft Auto 6 will “concern” the developers and could speed up the release of the official…",
    "label": "Rumour"
   },
   {
