@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:14:30Z",
+ "generated_at": "2026-12-17T16:25:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -24,8 +24,8 @@
   },
   {
    "name": "VGC",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -65,11 +65,35 @@
  ],
  "items": [
   {
+   "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
+   "date": "2026-12-17T16:25:14Z",
+   "summary": "Here's everything you need to know about cheats in Grand Theft Auto 6, including all of their inputs and what they do.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6: Secret fishing lure, Candy Fish location",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
+   "date": "2026-12-17T16:14:19Z",
+   "summary": "Where to find the Candy Cane Lure and the Candy Fish in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
    "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 wins are \"really good\" for single-player games",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/",
    "date": "2026-12-17T15:45:59Z",
    "summary": "Rockstar is a rockstar to CD Projekt Red, it seems",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+   "date": "2026-12-17T15:08:36Z",
+   "summary": "GTA 6 is already the best-selling console game of the generation",
    "label": "Rumour"
   },
   {
@@ -135,22 +159,6 @@
    "date": "2026-12-17T12:13:06Z",
    "summary": "For one of Bret's Target Deck hunting missions in GTA 6, you need to bag a Golden Fox",
    "label": "Rumour"
-  },
-  {
-   "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
-   "date": "2026-12-17T11:10:53Z",
-   "summary": "A PlayStation 5 user has completed GTA 6 in under 24 hours, securing a world record for a speedrun of the open-world epic.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s NSFW Real Dimez Song Is Out Now, and The ‘True’ Lyrics Are Confirmed",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
-   "date": "2026-12-17T10:52:32Z",
-   "summary": "Rockstar has release the Real Dimez track from GTA 6 as an actual song, confirming which lyrics from the game are canonical The post GTA 6’s NSFW Real Dimez…",
-   "label": "Confirmed"
   },
   {
    "title": "Tom Hardy’s GTA 6 obsession is reportedly delaying tv show’s filming",
@@ -273,11 +281,19 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 players are using overpowered poop to pull off perfect heists without cops showing up",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/",
-   "date": "2026-12-15T21:48:53Z",
-   "summary": "GTA 6 players have discovered that one of the most overpowered weapons in Rockstar Games’ latest blockbuster is poop.",
+   "title": "GTA 6: Full Vice City retro easter egg walkthrough, all rewards",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+   "date": "2026-12-16T11:30:02Z",
+   "summary": "Everything you need to complete the retro Vice City easter egg in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
+   "date": "2026-12-16T11:00:39Z",
+   "summary": "How many missions are in GTA 6 Chapter 2?",
    "label": "Rumour"
   },
   {
