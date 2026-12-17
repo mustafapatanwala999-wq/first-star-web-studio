@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:03:08Z",
+ "generated_at": "2026-12-17T22:13:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -262,14 +262,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-streamer-mods-twitch-chat-to-send-him-on-missions-and-facetime-him-3437346/",
    "date": "2026-12-16T18:27:38Z",
    "summary": "Blurbs hijacked GTA 6’s in-game phone on PS5 so Twitch chat could text, call, and FaceTime him with missions.",
-   "label": "Rumour"
-  },
-  {
-   "title": "PlayStation's 2026 will be defined by one game, but other factors will shape it for years to come",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/playstations-2026-will-be-defined-by-one-game-but-other-factors-will-shape-it-for-years-to-come/",
-   "date": "2026-12-16T18:00:00Z",
-   "summary": "Year in Review 2026 | The shadow of GTA 6 stands tall, and PS5 is the place to play it, but it doesn't erase everything else",
    "label": "Rumour"
   },
   {
