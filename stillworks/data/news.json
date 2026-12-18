@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:19:16Z",
+ "generated_at": "2026-12-18T00:29:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The Witcher 4 leads say they're \"in awe\" of GTA 6, but they're not comparing themselves to Rockstar",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles/",
+   "date": "2026-12-18T00:19:57Z",
+   "summary": "\"We can't do everything, so let's do the things that are most important\"",
+   "label": "Rumour"
+  },
   {
    "title": "Best GTA 6 Mods on PS5, XBOX & PC",
    "source": "Insider Gaming",
