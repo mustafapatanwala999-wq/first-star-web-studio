@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:02:06Z",
+ "generated_at": "2026-12-18T17:12:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -94,14 +94,6 @@
    "url": "https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/",
    "date": "2026-12-18T15:54:27Z",
    "summary": "If you scan certain magazines in GTA 6, you'll unlock some secret haircuts.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Lummox County standout vehicles in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-lummox-county-locations-list-grand-theft-auto/",
-   "date": "2026-12-18T15:25:08Z",
-   "summary": "This is a guide listing every standout vehicle in GTA 6's Lummox County region and where to find them.",
    "label": "Rumour"
   },
   {
