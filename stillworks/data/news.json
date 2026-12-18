@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:14:48Z",
+ "generated_at": "2026-12-18T15:25:29Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -50,12 +50,12 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "All Lummox County standout vehicles in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-lummox-county-locations-list-grand-theft-auto/",
+   "date": "2026-12-18T15:25:08Z",
+   "summary": "This is a guide listing every standout vehicle in GTA 6's Lummox County region and where to find them.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Exploit Allows Players to Register a Tank",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
+   "date": "2026-12-18T15:18:14Z",
+   "summary": "Players have found an exploit in GTA 6 that lets you register a tank or any other restricted vehicles.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
    "source": "VGC",
@@ -310,14 +326,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
    "date": "2026-12-16T16:30:39Z",
    "summary": "\"It's a great game. \"",
-   "label": "Rumour"
-  },
-  {
-   "title": "Arthur Morgan has been modded into GTA 6 complete with his RDR2 interactions",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/arthur-morgan-has-been-modded-into-gta-6-complete-with-his-rdr2-interactions-3437309/",
-   "date": "2026-12-16T16:19:02Z",
-   "summary": "A GTA 6 modder has brought Arthur Morgan into the streets of Leonida, complete with Red Dead Redemption 2’s interaction system and voice lines.",
    "label": "Rumour"
   },
   {
