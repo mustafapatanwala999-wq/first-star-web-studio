@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:53:42Z",
+ "generated_at": "2026-12-18T18:03:59Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -49,8 +49,8 @@
   },
   {
    "name": "Insider Gaming",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon/",
+   "date": "2026-12-18T17:54:52Z",
+   "summary": "Leonida's version of NASA is among them",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
    "source": "GameSpot",
@@ -105,6 +113,14 @@
    "label": "Rumour"
   },
   {
+   "title": "GTA 6 Exploit Allows Players to Register a Tank",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
+   "date": "2026-12-18T15:18:14Z",
+   "summary": "Players have found an exploit in GTA 6 that lets you register a tank or any other restricted vehicles.",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
@@ -118,6 +134,14 @@
    "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
    "date": "2026-12-18T14:54:50Z",
    "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/",
+   "date": "2026-12-18T14:41:34Z",
+   "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's.",
    "label": "Rumour"
   },
   {
@@ -150,6 +174,14 @@
    "url": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/",
    "date": "2026-12-18T12:56:48Z",
    "summary": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?",
+   "label": "Rumour"
+  },
+  {
+   "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/best-mobile-games-like-gta-6-explained/",
+   "date": "2026-12-18T12:04:56Z",
+   "summary": "What are the best mobile games like Grand Theft Auto 6?",
    "label": "Rumour"
   },
   {
