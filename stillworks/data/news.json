@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:41:34Z",
+ "generated_at": "2026-12-18T14:52:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/",
+   "date": "2026-12-18T14:41:34Z",
+   "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
    "source": "VGC",
@@ -238,14 +246,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
    "date": "2026-12-17T15:00:00Z",
    "summary": "Biggest November on record for American gaming industry.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Vectre location and guide",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vectre/",
-   "date": "2026-12-17T14:37:22Z",
-   "summary": "The Emperor Vectre is a good sports car that works as a street racer in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
