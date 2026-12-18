@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:09:46Z",
+ "generated_at": "2026-12-18T16:20:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+   "date": "2026-12-18T16:14:05Z",
+   "summary": "Here are three ways to get a Truffade Thrax in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "All unlockable hairstyle magazine locations in GTA 6",
    "source": "Polygon",
