@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:40:25Z",
+ "generated_at": "2026-12-18T11:50:45Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 3
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -65,11 +65,43 @@
  ],
  "items": [
   {
+   "title": "GTA 5 Michael actor says GTA 6’s story is “much better” than his game",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/",
+   "date": "2026-12-18T11:43:42Z",
+   "summary": "GTA 5 star Ned Luke has hit back at a fan who claimed the game’s story is better than GTA 6’s, arguing that Rockstar’s latest has a much stronger narrative",
+   "label": "Rumour"
+  },
+  {
+   "title": "Grand Theft Auto 6 complete walkthrough hub",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+   "date": "2026-12-18T11:42:06Z",
+   "summary": "How to get started with GTA 6, secret mission walkthroughs, easter eggs, vehicle locations, and much more",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Fastest Cars: Truffade Thrax vehicle location",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+   "date": "2026-12-18T11:40:09Z",
+   "summary": "How to find and register one of the fastest cars in Grand Theft Auto 6, the Truffade Thrax",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/",
    "date": "2026-12-18T11:39:15Z",
    "summary": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36",
+   "label": "Rumour"
+  },
+  {
+   "title": "Witcher 4 devs say Red Dead Redemption 2 is their big inspiration – not GTA 6",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/witcher-4-devs-say-red-dead-redemption-2-is-their-big-inspiration-not-gta-6-3437945/",
+   "date": "2026-12-18T11:31:28Z",
+   "summary": "CD Projekt Red has revealed that Red Dead Redemption 2 is a major inspiration for The Witcher 4, with the studio creating a dedicated team to make exploring…",
    "label": "Rumour"
   },
   {
@@ -278,14 +310,6 @@
    "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
    "date": "2026-12-16T16:14:06Z",
    "summary": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 glitch lets players register a tank and they can even customize it",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/",
-   "date": "2026-12-16T15:32:40Z",
-   "summary": "A viral GTA 6 clip shows a player registering a WW2-era armored car, despite the game blocking military vehicles.",
    "label": "Rumour"
   },
   {
