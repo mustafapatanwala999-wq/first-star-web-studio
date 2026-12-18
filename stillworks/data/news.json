@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:33:04Z",
+ "generated_at": "2026-12-18T17:43:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
+   "date": "2026-12-18T17:11:37Z",
+   "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
    "source": "Polygon",
@@ -350,14 +358,6 @@
    "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
    "date": "2026-12-16T11:40:30Z",
    "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Gets A $10 Discount On PS5",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
-   "date": "2026-12-15T20:29:46Z",
-   "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.",
    "label": "Rumour"
   },
   {
