@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T13:25:59Z",
+ "generated_at": "2026-12-18T13:37:29Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core…",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
+   "date": "2026-12-18T13:27:54Z",
+   "summary": "\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
+   "date": "2026-12-18T13:27:06Z",
+   "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a…",
+   "label": "Rumour"
+  },
   {
    "title": "Should you buy a PlayStation Portal for GTA 6?",
    "source": "GamesRadar+",
@@ -326,14 +342,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
    "date": "2026-12-15T20:29:46Z",
    "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only…",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-   "date": "2026-12-15T20:18:58Z",
-   "summary": "\"",
    "label": "Rumour"
   },
   {
