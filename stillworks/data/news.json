@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:30:42Z",
+ "generated_at": "2026-12-18T16:41:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "r/GTA6",
@@ -318,14 +318,6 @@
    "url": "https://www.dexerto.com/gta/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filming-3437597/",
    "date": "2026-12-17T10:19:32Z",
    "summary": "Tom Hardy’s love of Grand Theft Auto 6 is reportedly “holding up” filming for the new series of Mobland, as he apparently can’t put it down.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 streamer mods Twitch chat to send him on missions and facetime him",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-streamer-mods-twitch-chat-to-send-him-on-missions-and-facetime-him-3437346/",
-   "date": "2026-12-16T18:27:38Z",
-   "summary": "Blurbs hijacked GTA 6’s in-game phone on PS5 so Twitch chat could text, call, and FaceTime him with missions.",
    "label": "Rumour"
   },
   {
