@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:53:13Z",
+ "generated_at": "2026-12-18T10:03:37Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -318,14 +318,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
    "date": "2026-12-16T11:30:02Z",
    "summary": "Everything you need to complete the retro Vice City easter egg in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
-   "date": "2026-12-16T11:00:39Z",
-   "summary": "How many missions are in GTA 6 Chapter 2?",
    "label": "Rumour"
   },
   {
