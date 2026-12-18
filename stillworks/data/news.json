@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:46:49Z",
+ "generated_at": "2026-12-18T15:57:21Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All unlockable hairstyle magazine locations in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/",
+   "date": "2026-12-18T15:54:27Z",
+   "summary": "If you scan certain magazines in GTA 6, you'll unlock some secret haircuts.",
+   "label": "Rumour"
+  },
   {
    "title": "All Lummox County standout vehicles in GTA 6",
    "source": "Polygon",
@@ -254,14 +262,6 @@
    "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
    "date": "2026-12-17T16:19:16Z",
    "summary": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6, but don't expect CD Projekt Red to try to replicate…",
-   "label": "Rumour"
-  },
-  {
-   "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 wins are \"really good\" for single-player games",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/",
-   "date": "2026-12-17T15:45:59Z",
-   "summary": "Rockstar is a rockstar to CD Projekt Red, it seems",
    "label": "Rumour"
   },
   {
