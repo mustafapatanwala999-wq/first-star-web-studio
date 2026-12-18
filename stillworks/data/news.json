@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T14:20:43Z",
+ "generated_at": "2026-12-18T14:31:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
+   "date": "2026-12-18T14:29:45Z",
+   "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core…",
    "source": "PC Gamer",
@@ -334,6 +342,14 @@
    "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
    "date": "2026-12-15T20:29:46Z",
    "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
+   "date": "2026-12-15T15:50:54Z",
+   "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban.",
    "label": "Rumour"
   },
   {
