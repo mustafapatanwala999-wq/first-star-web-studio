@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:06:15Z",
+ "generated_at": "2026-12-18T19:16:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -134,14 +134,6 @@
    "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
    "date": "2026-12-18T14:54:50Z",
    "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/",
-   "date": "2026-12-18T14:41:34Z",
-   "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's.",
    "label": "Rumour"
   },
   {
