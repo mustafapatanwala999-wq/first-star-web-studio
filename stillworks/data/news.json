@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:36:13Z",
+ "generated_at": "2026-12-18T10:46:37Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -94,14 +94,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
    "date": "2026-12-17T19:28:13Z",
    "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Mod Adds Number One Fan Request That May Never Officially Happen",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/",
-   "date": "2026-12-17T18:46:49Z",
-   "summary": "The Homestead mod pulls GTA 6 a little closer to The Sims with new options for players to spend money and decorate",
    "label": "Rumour"
   },
   {
