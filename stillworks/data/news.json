@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:32:53Z",
+ "generated_at": "2026-12-18T12:43:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -262,14 +262,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
    "date": "2026-12-17T13:27:14Z",
    "summary": "Eagle-eyed Grand Theft Auto fans have uncovered a number of locations that were cut from GTA 6’s map prior to launch, and there are some big ones.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to find a Golden Fox in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-golden-fox/",
-   "date": "2026-12-17T12:13:06Z",
-   "summary": "For one of Bret's Target Deck hunting missions in GTA 6, you need to bag a Golden Fox",
    "label": "Rumour"
   },
   {
