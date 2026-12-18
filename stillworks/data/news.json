@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T15:02:43Z",
+ "generated_at": "2026-12-18T15:14:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Eurogamer",
@@ -70,6 +70,14 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
    "date": "2026-12-18T14:55:53Z",
    "summary": "The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+   "source": "GameSpot",
+   "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+   "date": "2026-12-18T14:54:50Z",
+   "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No.",
    "label": "Rumour"
   },
   {
