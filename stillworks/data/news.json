@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:51:31Z",
+ "generated_at": "2026-12-18T17:02:06Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 4
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
+   "date": "2026-12-18T16:58:50Z",
+   "summary": "GTA 6 players have found an exploit that lets you register almost any vehicle, including tanks and boats.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 standout vehicles and where to find them",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-all-locations-list-grand-theft-auto/",
+   "date": "2026-12-18T16:54:33Z",
+   "summary": "This is a guide listing every standout vehicle in GTA 6 along with links to our region-based guides that detail where to find every single one.",
+   "label": "Rumour"
+  },
   {
    "title": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
    "source": "GamesRadar+",
@@ -254,14 +270,6 @@
    "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
    "date": "2026-12-17T16:36:54Z",
    "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase.",
-   "label": "Rumour"
-  },
-  {
-   "title": "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor says",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/your-head-is-up-your-ass-if-you-think-gta-5s-story-is-better-than-gta-6-michael-actor-ned-luke-says/",
-   "date": "2026-12-17T16:34:05Z",
-   "summary": "\"We kind of had a plot\" in Grand Theft Auto 5, \"but not really\"",
    "label": "Rumour"
   },
   {
