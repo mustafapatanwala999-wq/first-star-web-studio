@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:16:34Z",
+ "generated_at": "2026-12-18T19:26:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -110,14 +110,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
    "date": "2026-12-18T16:14:05Z",
    "summary": "Here are three ways to get a Truffade Thrax in Grand Theft Auto 6",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Exploit Allows Players to Register a Tank",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
-   "date": "2026-12-18T15:18:14Z",
-   "summary": "Players have found an exploit in GTA 6 that lets you register a tank or any other restricted vehicles.",
    "label": "Rumour"
   },
   {
