@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T14:31:09Z",
+ "generated_at": "2026-12-18T14:41:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Eurogamer",
@@ -342,14 +342,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
    "date": "2026-12-15T20:29:46Z",
    "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
-   "date": "2026-12-15T15:50:54Z",
-   "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban.",
    "label": "Rumour"
   },
   {
