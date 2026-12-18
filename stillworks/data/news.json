@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:29:45Z",
+ "generated_at": "2026-12-18T11:40:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/",
+   "date": "2026-12-18T11:39:15Z",
+   "summary": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36",
+   "label": "Rumour"
+  },
   {
    "title": "The Witcher 4 leads say they're \"in awe\" of GTA 6, but they're not comparing themselves to Rockstar",
    "source": "GamesRadar+",
@@ -294,14 +302,6 @@
    "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
    "date": "2026-12-16T11:40:30Z",
    "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: Full Vice City retro easter egg walkthrough, all rewards",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
-   "date": "2026-12-16T11:30:02Z",
-   "summary": "Everything you need to complete the retro Vice City easter egg in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
