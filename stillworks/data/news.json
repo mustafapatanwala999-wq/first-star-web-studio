@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:30:24Z",
+ "generated_at": "2026-12-19T16:40:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "PC Gamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -206,6 +206,14 @@
    "url": "https://www.dexerto.com/gaming/witcher-4-devs-say-red-dead-redemption-2-is-their-big-inspiration-not-gta-6-3437945/",
    "date": "2026-12-18T11:31:28Z",
    "summary": "CD Projekt Red has revealed that Red Dead Redemption 2 is a major inspiration for The Witcher 4, with the studio creating a dedicated team to make exploring…",
+   "label": "Rumour"
+  },
+  {
+   "title": "The Witcher 4 leads say they're \"in awe\" of GTA 6, but they're not comparing themselves to Rockstar",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles/",
+   "date": "2026-12-18T00:19:57Z",
+   "summary": "\"We can't do everything, so let's do the things that are most important\"",
    "label": "Rumour"
   },
   {
