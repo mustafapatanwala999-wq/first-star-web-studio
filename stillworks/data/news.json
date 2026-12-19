@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T00:57:29Z",
+ "generated_at": "2026-12-19T01:08:06Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
-   "ok": true,
-   "kept": 7
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Eurogamer",
@@ -89,14 +89,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-   "date": "2026-12-18T17:11:37Z",
-   "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City.",
-   "label": "Rumour"
-  },
-  {
    "title": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
@@ -113,14 +105,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
-   "date": "2026-12-18T14:54:50Z",
-   "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
    "source": "VGC",
    "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
@@ -134,14 +118,6 @@
    "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
    "date": "2026-12-18T13:27:54Z",
    "summary": "\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-   "date": "2026-12-18T13:27:06Z",
-   "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a…",
    "label": "Rumour"
   },
   {
@@ -225,35 +201,11 @@
    "label": "Rumour"
   },
   {
-   "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-   "date": "2026-12-17T16:36:54Z",
-   "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
-   "date": "2026-12-17T16:19:16Z",
-   "summary": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6, but don't expect CD Projekt Red to try to replicate…",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
    "date": "2026-12-17T15:00:00Z",
    "summary": "Biggest November on record for American gaming industry.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
-   "date": "2026-12-17T14:00:00Z",
-   "summary": "Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out water is wet, but how big was it, exactly?",
    "label": "Rumour"
   },
   {
@@ -294,14 +246,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
    "date": "2026-12-16T16:30:39Z",
    "summary": "\"It's a great game. \"",
-   "label": "Rumour"
-  },
-  {
-   "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
-   "date": "2026-12-16T16:14:06Z",
-   "summary": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon.",
    "label": "Rumour"
   },
   {
