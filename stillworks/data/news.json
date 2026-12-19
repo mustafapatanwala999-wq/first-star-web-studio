@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:59:18Z",
+ "generated_at": "2026-12-19T16:09:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,12 +15,12 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/indie-release-date-gta-6-murals/",
+   "date": "2026-12-19T16:00:17Z",
+   "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
+   "label": "Rumour"
+  },
   {
    "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
    "source": "GamesRadar+",
@@ -193,14 +201,6 @@
    "label": "Rumour"
   },
   {
-   "title": "The Witcher 4 leads say they're \"in awe\" of GTA 6, but they're not comparing themselves to Rockstar",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles/",
-   "date": "2026-12-18T00:19:57Z",
-   "summary": "\"We can't do everything, so let's do the things that are most important\"",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860/",
@@ -278,14 +278,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
    "date": "2026-12-17T13:27:14Z",
    "summary": "Eagle-eyed Grand Theft Auto fans have uncovered a number of locations that were cut from GTA 6’s map prior to launch, and there are some big ones.",
-   "label": "Rumour"
-  },
-  {
-   "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
-   "date": "2026-12-16T16:30:39Z",
-   "summary": "\"It's a great game. \"",
    "label": "Rumour"
   },
   {
