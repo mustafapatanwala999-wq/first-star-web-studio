@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:56:17Z",
+ "generated_at": "2026-12-19T13:06:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "r/GTA6",
@@ -278,14 +278,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
    "date": "2026-12-17T13:27:14Z",
    "summary": "Eagle-eyed Grand Theft Auto fans have uncovered a number of locations that were cut from GTA 6’s map prior to launch, and there are some big ones.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Tom Hardy’s GTA 6 obsession is reportedly delaying tv show’s filming",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filming-3437597/",
-   "date": "2026-12-17T10:19:32Z",
-   "summary": "Tom Hardy’s love of Grand Theft Auto 6 is reportedly “holding up” filming for the new series of Mobland, as he apparently can’t put it down.",
    "label": "Rumour"
   },
   {
