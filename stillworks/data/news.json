@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:02:40Z",
+ "generated_at": "2026-12-20T10:20:45Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -70,14 +70,6 @@
    "url": "https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206/",
    "date": "2026-12-19T16:06:13Z",
    "summary": "On December 16, speedrunner EBen, who streams on Twitch as English_Ben, completed GTA 6 on PS5 in 21 hours, 38 minutes, and six seconds.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/indie-release-date-gta-6-murals/",
-   "date": "2026-12-19T16:00:17Z",
-   "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
    "label": "Rumour"
   },
   {
