@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:40:35Z",
+ "generated_at": "2026-12-20T15:50:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a “masterpiece”",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330/",
+   "date": "2026-12-20T14:16:21Z",
+   "summary": "Vogel said he meant no disrespect to Rockstar’s developers after facing backlash for claiming AI could be used to make a game like GTA 6 in months.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 speedrunner becomes first to beat the game in under 24 hours",
    "source": "Dexerto",
