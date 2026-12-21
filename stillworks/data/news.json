@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:26:12Z",
+ "generated_at": "2026-12-21T17:36:31Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 is the first \"truly next-gen\" game for PS5 and Xbox Series X, says BioShock creator",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/",
+   "date": "2026-12-21T17:28:08Z",
+   "summary": "\"if you don't take risks, then the consumer doesn't care\"",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 players plead with Rockstar: please make the cops do their job",
    "source": "GamesRadar+",
@@ -230,14 +238,6 @@
    "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
    "date": "2026-12-17T16:19:16Z",
    "summary": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6, but don't expect CD Projekt Red to try to replicate…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
-   "date": "2026-12-17T15:00:00Z",
-   "summary": "Biggest November on record for American gaming industry.",
    "label": "Rumour"
   },
   {
