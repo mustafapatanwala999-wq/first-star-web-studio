@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:06:15Z",
+ "generated_at": "2026-12-21T22:16:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "La Cascara Motel safe code location in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location/",
+   "date": "2026-12-21T22:06:43Z",
+   "summary": "GTA 6's La Cascara safe code is hidden away in a spot some distance away from the motel itself.",
+   "label": "Rumour"
+  },
   {
    "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
    "source": "Insider Gaming",
