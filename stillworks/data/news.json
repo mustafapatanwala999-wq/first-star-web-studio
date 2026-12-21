@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:58:30Z",
+ "generated_at": "2026-12-21T12:10:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "PC Gamer",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -217,6 +217,14 @@
    "label": "Rumour"
   },
   {
+   "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860/",
+   "date": "2026-12-17T20:58:33Z",
+   "summary": "GTA 6 players believe they may have uncovered the identity of Vicki’s daughter’s father after discovering a small hidden detail.",
+   "label": "Rumour"
+  },
+  {
    "title": "The first 10 GTA 6 mods we want when it comes to PC",
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
@@ -334,14 +342,6 @@
    "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
    "date": "2026-12-11T15:09:20Z",
    "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best…",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-   "date": "2026-12-10T12:55:00Z",
-   "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in…",
    "label": "Rumour"
   }
  ]
