@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:58:30Z",
+ "generated_at": "2026-12-21T15:09:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Should you save Deputy Fitzroy in GTA 6?",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-deputy-fitzroy-save-should-you-protective-custody/",
+   "date": "2026-12-21T15:05:45Z",
+   "summary": "Here's what happens to Deputy Fitzroy during the \"Protective Custody\" mission in GTA 6, depending on whether Jason saves her life.",
+   "label": "Rumour"
+  },
   {
    "title": "Baby Tomas is now playable in GTA 6 and it’s completely ridiculous",
    "source": "Dexerto",
