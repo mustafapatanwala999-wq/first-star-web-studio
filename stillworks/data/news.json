@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:45:29Z",
+ "generated_at": "2026-12-21T10:55:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -166,14 +166,6 @@
    "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
    "date": "2026-12-18T13:27:06Z",
    "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should you buy a PlayStation Portal for GTA 6?",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/",
-   "date": "2026-12-18T12:56:48Z",
-   "summary": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?",
    "label": "Rumour"
   },
   {
