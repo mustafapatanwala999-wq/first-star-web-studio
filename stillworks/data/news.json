@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:47:58Z",
+ "generated_at": "2026-12-21T11:58:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Nearly 90% of GTA 6 players still haven’t finished the story a month after launch",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/",
+   "date": "2026-12-21T11:41:01Z",
+   "summary": "The low completion figure was similar on both PlayStation and Xbox, with less than 1% of players on both platforms achieving 100% completion.",
+   "label": "Rumour"
+  },
   {
    "title": "The 50 Best Video Games of 2026",
    "source": "Polygon",
@@ -206,14 +214,6 @@
    "url": "https://www.dexerto.com/gaming/witcher-4-devs-say-red-dead-redemption-2-is-their-big-inspiration-not-gta-6-3437945/",
    "date": "2026-12-18T11:31:28Z",
    "summary": "CD Projekt Red has revealed that Red Dead Redemption 2 is a major inspiration for The Witcher 4, with the studio creating a dedicated team to make exploring…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860/",
-   "date": "2026-12-17T20:58:33Z",
-   "summary": "GTA 6 players believe they may have uncovered the identity of Vicki’s daughter’s father after discovering a small hidden detail.",
    "label": "Rumour"
   },
   {
