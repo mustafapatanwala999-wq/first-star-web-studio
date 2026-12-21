@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:34:17Z",
+ "generated_at": "2026-12-21T16:44:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 players plead with Rockstar: please make the cops do their job",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-plead-with-rockstar-please-make-the-cops-do-their-job/",
+   "date": "2026-12-21T16:40:34Z",
+   "summary": "Vice City's finest are clearly more concerned with Jason and Lucia",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
    "source": "GameSpot",
