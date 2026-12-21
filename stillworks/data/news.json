@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:55:47Z",
+ "generated_at": "2026-12-21T11:06:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The 50 Best Video Games of 2026",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/best-games-2026/",
+   "date": "2026-12-21T11:01:17Z",
+   "summary": "Despite the Grand Theft Auto 6 of it all, 2026 was a pivotal year for new games, where creativity stood out more than ever.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
    "source": "Dexerto",
