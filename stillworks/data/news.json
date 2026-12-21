@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:22:36Z",
+ "generated_at": "2026-12-21T12:32:57Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Polygon",
@@ -222,14 +222,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860/",
    "date": "2026-12-17T20:58:33Z",
    "summary": "GTA 6 players believe they may have uncovered the identity of Vicki’s daughter’s father after discovering a small hidden detail.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The first 10 GTA 6 mods we want when it comes to PC",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-   "date": "2026-12-17T19:28:13Z",
-   "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
    "label": "Rumour"
   },
   {
