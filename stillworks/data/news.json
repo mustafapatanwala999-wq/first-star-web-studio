@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:21:54Z",
+ "generated_at": "2026-12-21T09:32:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "PC Gamer",
@@ -342,14 +342,6 @@
    "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
    "date": "2026-12-10T12:55:00Z",
    "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
-   "date": "2026-12-09T20:19:10Z",
-   "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report.",
    "label": "Rumour"
   }
  ]
