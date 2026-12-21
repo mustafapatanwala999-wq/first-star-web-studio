@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T20:01:45Z",
+ "generated_at": "2026-12-21T20:12:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Eurogamer",
@@ -222,14 +222,6 @@
    "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
    "date": "2026-12-17T16:36:54Z",
    "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
-   "date": "2026-12-17T16:19:16Z",
-   "summary": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6, but don't expect CD Projekt Red to try to replicate…",
    "label": "Rumour"
   },
   {
