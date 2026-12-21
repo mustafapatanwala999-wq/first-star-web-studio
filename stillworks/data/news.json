@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:16:46Z",
+ "generated_at": "2026-12-21T11:27:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "GamesRadar+",
@@ -198,14 +198,6 @@
    "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
    "date": "2026-12-18T11:40:09Z",
    "summary": "How to find and register one of the fastest cars in Grand Theft Auto 6, the Truffade Thrax",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/",
-   "date": "2026-12-18T11:39:15Z",
-   "summary": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36",
    "label": "Rumour"
   },
   {
