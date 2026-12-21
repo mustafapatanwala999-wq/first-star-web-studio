@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:14:04Z",
+ "generated_at": "2026-12-21T21:24:24Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
+   "date": "2026-12-21T21:23:28Z",
+   "summary": "As you might know, there are stacks of attractive folks in GTA 6.",
+   "label": "Rumour"
+  },
+  {
+   "title": "All Lombank Ocean Beach safe code locations in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/",
+   "date": "2026-12-21T21:14:53Z",
+   "summary": "Here's where to find all the Lombank Ocean Beach safe codes in GTA 6 and where to find each branch's safe.",
+   "label": "Rumour"
+  },
   {
    "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
    "source": "Insider Gaming",
