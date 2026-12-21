@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T13:56:11Z",
+ "generated_at": "2026-12-21T14:06:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
    "name": "GameSpot",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Eurogamer",
@@ -254,14 +254,6 @@
    "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
    "date": "2026-12-17T13:29:40Z",
    "summary": "Lucia Caminos is the grand star of Grand Theft Auto 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
-   "source": "GameSpot",
-   "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
-   "date": "2026-12-16T16:14:06Z",
-   "summary": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon.",
    "label": "Rumour"
   },
   {
