@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:06:34Z",
+ "generated_at": "2026-12-21T14:16:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to get a perfect run in the VCIA Takedown in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vcia-takedown/",
+   "date": "2026-12-21T14:05:51Z",
+   "summary": "The GTA 6 airport heist is far easier to get a perfect run on than the Cartel Heist",
+   "label": "Rumour"
+  },
   {
    "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
    "source": "VGC",
