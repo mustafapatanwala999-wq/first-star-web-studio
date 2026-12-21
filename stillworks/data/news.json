@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:14:30Z",
+ "generated_at": "2026-12-21T13:24:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
+   "date": "2026-12-21T13:15:23Z",
+   "summary": "Rockstar's modern masterpiece set the bar to unfathomable heights",
+   "label": "Rumour"
+  },
   {
    "title": "Nearly 90% of GTA 6 players still haven’t finished the story a month after launch",
    "source": "Dexerto",
@@ -182,22 +190,6 @@
    "url": "https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/",
    "date": "2026-12-18T11:43:42Z",
    "summary": "GTA 5 star Ned Luke has hit back at a fan who claimed the game’s story is better than GTA 6’s, arguing that Rockstar’s latest has a much stronger narrative",
-   "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 complete walkthrough hub",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-   "date": "2026-12-18T11:42:06Z",
-   "summary": "How to get started with GTA 6, secret mission walkthroughs, easter eggs, vehicle locations, and much more",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Fastest Cars: Truffade Thrax vehicle location",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
-   "date": "2026-12-18T11:40:09Z",
-   "summary": "How to find and register one of the fastest cars in Grand Theft Auto 6, the Truffade Thrax",
    "label": "Rumour"
   },
   {
