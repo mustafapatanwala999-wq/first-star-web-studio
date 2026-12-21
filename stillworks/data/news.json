@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:45:07Z",
+ "generated_at": "2026-12-21T21:55:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -110,14 +110,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
    "date": "2026-12-21T16:09:46Z",
    "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
-   "date": "2026-12-21T16:08:48Z",
-   "summary": "In a new interview, the actor behind GTA 6's 'Ernesto' has addressed a question about a potential DLC exploring his character.",
    "label": "Rumour"
   },
   {
