@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:04:10Z",
+ "generated_at": "2026-12-21T13:14:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Kotaku",
@@ -134,14 +134,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
    "date": "2026-12-18T17:11:37Z",
    "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
-   "date": "2026-12-18T16:14:05Z",
-   "summary": "Here are three ways to get a Truffade Thrax in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
