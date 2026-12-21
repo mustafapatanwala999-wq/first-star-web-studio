@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:16:58Z",
+ "generated_at": "2026-12-21T14:27:19Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Polygon",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+   "date": "2026-12-21T14:17:21Z",
+   "summary": "\"",
+   "label": "Rumour"
+  },
   {
    "title": "How to get a perfect run in the VCIA Takedown in GTA 6",
    "source": "GamesRadar+",
@@ -198,14 +206,6 @@
    "url": "https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/",
    "date": "2026-12-18T11:43:42Z",
    "summary": "GTA 5 star Ned Luke has hit back at a fan who claimed the game’s story is better than GTA 6’s, arguing that Rockstar’s latest has a much stronger narrative",
-   "label": "Rumour"
-  },
-  {
-   "title": "Witcher 4 devs say Red Dead Redemption 2 is their big inspiration – not GTA 6",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gaming/witcher-4-devs-say-red-dead-redemption-2-is-their-big-inspiration-not-gta-6-3437945/",
-   "date": "2026-12-18T11:31:28Z",
-   "summary": "CD Projekt Red has revealed that Red Dead Redemption 2 is a major inspiration for The Witcher 4, with the studio creating a dedicated team to make exploring…",
    "label": "Rumour"
   },
   {
