@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:58:09Z",
+ "generated_at": "2026-12-22T11:08:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
+   "date": "2026-12-22T11:00:00Z",
+   "summary": "Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026.",
+   "label": "Rumour"
+  },
   {
    "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
    "source": "VGC",
@@ -102,14 +110,6 @@
    "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
    "date": "2026-12-21T21:23:28Z",
    "summary": "As you might know, there are stacks of attractive folks in GTA 6.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Lombank Ocean Beach safe code locations in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/",
-   "date": "2026-12-21T21:14:53Z",
-   "summary": "Here's where to find all the Lombank Ocean Beach safe codes in GTA 6 and where to find each branch's safe.",
    "label": "Rumour"
   },
   {
