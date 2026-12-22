@@ -150,7 +150,7 @@ section{position:relative}
 .sel .h{position:absolute;width:9px;height:9px;background:#fff;border:1.5px solid var(--sel);transform:scale(0)}
 .sel .h:nth-of-type(2){left:-.02em;top:.04em;translate:-50% -50%}.sel .h:nth-of-type(3){right:-.02em;top:.04em;translate:50% -50%}
 .sel .h:nth-of-type(4){left:-.02em;bottom:.02em;translate:-50% 50%}.sel .h:nth-of-type(5){right:-.02em;bottom:.02em;translate:50% 50%}
-.sel .tag{position:absolute;left:-.02em;top:-.04em;translate:0 -100%;font:500 11px/1 var(--mono);letter-spacing:.04em;background:var(--sel);color:#fff;padding:5px 7px;border-radius:3px 3px 3px 0;white-space:nowrap;opacity:0;text-transform:none}
+.sel .tag{position:absolute;left:-.02em;top:-.04em;translate:0 -100%;font:500 11px/1 var(--mono);letter-spacing:.04em;background:#2563eb;color:#fff;padding:5px 7px;border-radius:3px 3px 3px 0;white-space:nowrap;opacity:0;text-transform:none}
 .hero-foot{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-top:44px}
 .hero-foot p{max-width:440px;color:var(--mute);font-size:clamp(15px,1.15vw,18px)}
 .hero-foot p b{color:var(--cream);font-weight:500}
@@ -492,7 +492,7 @@ dialog[open]{display:grid;place-items:center}
     .ai-chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
     .ai-chips button{border:1px solid rgba(245,184,0,.4);color:var(--gold2);background:none;border-radius:99px;padding:6px 12px;font-size:13px;cursor:pointer}
     .ai-form{display:flex;gap:8px}.ai-form input{flex:1;min-width:0;background:rgba(255,255,255,.05);border:1px solid var(--hair);border-radius:12px;color:var(--cream);padding:12px;font-size:15px}
-    .ai-form button{background:var(--gold);color:var(--ink);border:0;border-radius:12px;padding:0 18px;font-weight:700;cursor:pointer}
+    .ai-form input::placeholder{color:#a3a6c8}.ai-form button{background:var(--gold);color:var(--ink);border:0;border-radius:12px;padding:0 18px;font-weight:700;cursor:pointer}
     .ai-star{width:40px;height:40px;flex:none;color:var(--gold);filter:drop-shadow(0 0 10px rgba(245,184,0,.6));animation:aiFloat 4s ease-in-out infinite}
     .ai-fab{position:fixed;right:18px;bottom:64px;z-index:60;display:flex;align-items:center;gap:10px;background:#0c0e28;border:1px solid rgba(245,184,0,.45);color:var(--cream);border-radius:99px;padding:8px 16px 8px 8px;cursor:pointer;box-shadow:0 10px 40px -10px rgba(245,184,0,.5)}
     .ai-fab .ai-star{width:34px;height:34px}.ai-fab span{font-size:14px;font-weight:500}
@@ -596,7 +596,6 @@ dialog[open]{display:grid;place-items:center}
 <script src="js/gsap.min.js"></script>
 <script src="js/ScrollTrigger.min.js"></script>
 <script src="js/SplitText.min.js"></script>
-<script src="js/lenis.min.js"></script>
 <script src="js/stars.js"></script>
 <script src="js/site.js"></script>
 <script src="js/buddy.js"></script>

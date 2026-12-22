@@ -14,7 +14,9 @@ const C=[['achievement-first','Achievement First','c'],['yachts1','Yachts1','c']
 
 /* ---------------- particles ---------------- */
 let stars=null;
-try{ stars=window.FirstStars($('#gl'),{count:mobile()?4200:7000,size:mobile()?2.5:2.8,still:RM}); }catch(e){ stars=null; }
+// weak phones and laptops get fewer particles and a lower resolution, so scrolling stays smooth
+const LOW=(navigator.deviceMemory&&navigator.deviceMemory<=4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||navigator.connection?.saveData;
+try{ stars=window.FirstStars($('#gl'),{count:LOW?(mobile()?2200:3600):(mobile()?4200:7000),size:mobile()?2.5:2.8,still:RM,maxDpr:LOW?1:1.5}); }catch(e){ stars=null; }
 if(!stars) html.classList.add('no-gl');
 const PRESET={
   hero(a,m){ return m? {x:0,y:.52,w:a*1.9,h:.66} : {x:a*.5,y:.12,w:a*.85,h:1.45}; },
@@ -38,9 +40,13 @@ if(stars){ Object.assign(stars.S, layout('star','hero'), {prog:0, alpha:0}); }
 addEventListener('pointermove',e=>{ if(!stars) return; stars.S.tmx=e.clientX/innerWidth*2-1; stars.S.tmy=-(e.clientY/innerHeight*2-1); },{passive:true});
 
 /* ---------------- smooth scroll ---------------- */
-let lenis=null;
-if(!RM && window.Lenis){ lenis=new Lenis({lerp:.12,wheelMultiplier:.9}); lenis.on('scroll',ScrollTrigger.update); gsap.ticker.add(t=>lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0); }
-const scrollTo=(target)=>{ lenis? lenis.scrollTo(target,{duration:1.6,easing:t=>1-Math.pow(1-t,4)}) : (typeof target==='number'? window.scrollTo(0,target) : $(target)?.scrollIntoView()); };
+/* Native scrolling (22 Dec): the browser scrolls on its own thread, so a busy frame can never stall or slow the page.
+   The animations still follow scroll through ScrollTrigger; velocity for the stars and marquees is measured here. */
+const lenis=null;
+let vel=0, lastY=scrollY, lastT=performance.now();
+addEventListener('scroll',()=>{ const t=performance.now(), dt=Math.max(8,t-lastT); vel=(scrollY-lastY)/dt*16; lastY=scrollY; lastT=t; },{passive:true});
+gsap.ticker.add(()=>{ vel*=.9; });
+const scrollTo=(target)=>{ const y=typeof target==='number'? target : ($(target)? $(target).getBoundingClientRect().top+scrollY : null); if(y!==null) window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); };
 $$('[data-link]').forEach(a=>a.addEventListener('click',e=>{ const h=a.getAttribute('href'); if(h&&h.startsWith('#')){ e.preventDefault(); scrollTo(h==='#top'?0:h); } }));
 
 /* ---------------- HUD: clock, scene, progress ---------------- */
@@ -53,7 +59,7 @@ const scenes=$$('[data-scene]');
 scenes.forEach((s,i)=>ScrollTrigger.create({trigger:s,start:'top 55%',end:'bottom 55%',refreshPriority:-1,onToggle:self=>{ if(self.isActive){ $('#sceneN').textContent=String(i+1).padStart(2,'0'); scramble($('#sceneL'),s.dataset.scene); } }}));
 const pBar=$('#progBar'), pN=$('#progN');
 function onProg(){ const max=document.documentElement.scrollHeight-innerHeight, p=max>0? Math.min(1,scrollY/max):0; pBar.style.transform=`scaleX(${p})`; pN.textContent=String(Math.round(p*100)).padStart(3,'0'); }
-lenis? lenis.on('scroll',e=>{ onProg(); if(stars) stars.S.vel+=e.velocity*.6; }) : addEventListener('scroll',onProg,{passive:true});
+addEventListener('scroll',()=>{ onProg(); if(stars) stars.S.vel+=vel*.6; },{passive:true});
 
 /* ---------------- cursor + magnetic ---------------- */
 if(FINE && !RM){
@@ -101,8 +107,10 @@ function startSite(fast){
   if(stars){ gsap.fromTo(stars.S,{prog:0},{prog:1,duration:fast?1.25:1.7,ease:fast?'expo.out':'none',overwrite:'auto'}); gsap.to(stars.S,{alpha:1,duration:fast?.5:1.6,ease:'power2.out'}); }
   heroIn(); if(!fast) ScrollTrigger.refresh(); else setTimeout(()=>(window.requestIdleCallback||setTimeout)(()=>ScrollTrigger.refresh(),{timeout:1200}),1700);
 }
+let seen=false; try{ seen=sessionStorage.getItem('fs-intro')==='1'; sessionStorage.setItem('fs-intro','1'); }catch(e){}
 function intro(){
-  if(RM || !$('#intro')){ $('#intro')?.remove(); startSite(); return; }
+  // the intro plays once per visit; coming back (or reduced motion) goes straight to the site
+  if(RM || seen || !$('#intro')){ $('#intro')?.remove(); startSite(); return; }
   toTop(); lenis?.scrollTo(0,{immediate:true,force:true}); lenis?.stop();
   const rays=$('.i-rays'); for(let k=0;k<14;k++){ const r=document.createElement('i'); r.className='i-ray'; r.style.transform=`rotate(${k/14*360}deg)`; rays.appendChild(r); }
   const tl=gsap.timeline({paused:true}), L1=$('.i-l1'), L2=$('.i-l2');
@@ -133,7 +141,11 @@ function intro(){
   // wait for the fonts (they re-split the text, a heavy moment) and two clean frames, so the star never stalls mid-move
   Promise.race([document.fonts?.ready||Promise.resolve(), new Promise(r=>setTimeout(r,2000))])
     .then(()=>{ ScrollTrigger.refresh(); requestAnimationFrame(()=>requestAnimationFrame(()=>tl.play())); });
-  $('.i-skip').addEventListener('click',()=>{ tl.kill(); stars?.play(); gsap.set('main',{clearProps:'filter,transform'}); $('#intro')?.remove(); startSite(true); });
+  const skip=()=>{ if(started) return; tl.kill(); stars?.play(); gsap.set('main',{clearProps:'filter,transform'}); $('#intro')?.remove(); startSite(true); off(); };
+  // never hold a visitor: any scroll, swipe, tap or key during the intro skips it
+  const EV=['wheel','touchmove','pointerdown','keydown'], off=()=>EV.forEach(ev=>removeEventListener(ev,skip));
+  EV.forEach(ev=>addEventListener(ev,skip,{passive:true}));
+  $('.i-skip').addEventListener('click',skip);
 }
 
 /* ---------------- story: pinned, copy swaps while the stars morph ---------------- */
@@ -152,7 +164,7 @@ function showSt(i,dir){
   setStage(next.dataset.shape,'story');
 }
 if(!RM){
-  ScrollTrigger.create({trigger:'.story',start:'top top',end:()=>'+='+innerHeight*sts.length*.9,pin:'.story-pin',pinSpacing:true,anticipatePin:1,
+  ScrollTrigger.create({trigger:'.story',start:'top top',end:()=>'+='+innerHeight*sts.length*.6,pin:'.story-pin',pinSpacing:true,anticipatePin:1,
     onUpdate(self){ const i=Math.min(sts.length-1,Math.floor(self.progress*sts.length*.999)); showSt(i,self.direction); },
     onEnter(){ showSt(0,1); setStage(sts[0].dataset.shape,'story'); }, onEnterBack(){ showSt(sts.length-1,-1); }, onLeaveBack(){ resetSt(); setStage('star','hero'); }});
   resetSt();
@@ -165,7 +177,7 @@ if(!RM){
 
 /* ---------------- headline chips + ribbon marquees (speed follows scroll) ---------------- */
 function marquee(track,speed){ track.innerHTML+=track.innerHTML; let x=0; const half=()=>track.scrollWidth/2;
-  if(RM) return; gsap.ticker.add((t,dt)=>{ const v=lenis? Math.abs(lenis.velocity):0; x-=speed*(1+Math.min(v,60)*.08)*dt/16; const h=half(); if(-x>=h) x+=h; if(x>0) x-=h; track.style.transform=`translate3d(${x}px,0,0)`; }); }
+  if(RM) return; gsap.ticker.add((t,dt)=>{ const v=Math.abs(vel); x-=speed*(1+Math.min(v,60)*.08)*dt/16; const h=half(); if(-x>=h) x+=h; if(x>0) x-=h; track.style.transform=`translate3d(${x}px,0,0)`; }); }
 marquee($('#chips'),.9);
 const star='<svg viewBox="-13 -13 26 26"><path d="M0 -13 C1.6 -1.6 1.6 -1.6 13 0 C1.6 1.6 1.6 1.6 0 13 C-1.6 1.6 -1.6 1.6 -13 0 C-1.6 -1.6 -1.6 -1.6 0 -13Z"/></svg>';
 $('#ribbon').innerHTML=['Your photos','<em>your words</em>','Phone first','<em>motion with a reason</em>','Designed before you ask','<em>you decide after</em>'].map(w=>`<span>${w}</span>${star}`).join('');

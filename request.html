@@ -363,7 +363,10 @@ h1 em,h2 em{font-style:italic;color:var(--gold)}
     const payload={...data,submitted:new Date().toISOString(),timezone:Intl.DateTimeFormat().resolvedOptions().timeZone||"",
       _subject:"FSWS website request: "+data.business+" ("+data.website_type+")",_template:"table",_captcha:"false",_replyto:data.email};
     try{
-      const post=fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)}).then(r=>{if(!r.ok)throw new Error(r.status)});
+      // FormSubmit answers 200 even when it did not deliver, so read its reply, and give up after 15 s
+      const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),15000);
+      const post=fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload),signal:ctl.signal})
+        .then(async r=>{clearTimeout(tm);const j=await r.json().catch(()=>({}));if(!r.ok||!(j.success===true||j.success==="true"))throw new Error(j.message||r.status)});
       $("next").style.opacity=0;
       await Promise.all([post,launch()]);
       $("prog").style.width="100%";
@@ -374,7 +377,11 @@ h1 em,h2 em{font-style:italic;color:var(--gold)}
       setTimeout(()=>$("done").classList.add("on"),250);
     }catch(e){
       busy=false;$("next").disabled=false;$("next").style.opacity=1;$("nextTxt").textContent="Send";
-      err("e5","We couldn't send that just now. Please try again in a moment.");
+      // never a dead end: hand the visitor a ready email with their answers
+      const body=["Website type: "+data.website_type,"Business: "+data.business,"About: "+data.about,"Current site: "+(data.current_site||"-"),
+        "Colour: "+(data.colour||"-"),"Name: "+data.name,"Email: "+data.email,"Phone: "+(data.phone||"-")].join("\n");
+      const mail="mailto:firststarwebstudio@gmail.com?subject="+encodeURIComponent("Free sample website: "+data.business)+"&body="+encodeURIComponent(body);
+      err("e5","");$("e5").innerHTML='That didn\'t go through. <a href="'+mail+'" style="color:var(--gold);text-decoration:underline">Email us your answers instead</a>, it takes one tap.';
     }
   }
 })();
