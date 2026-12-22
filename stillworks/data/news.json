@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:33:18Z",
+ "generated_at": "2026-12-22T17:13:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "r/GTA6",
@@ -65,11 +65,11 @@
  ],
  "items": [
   {
-   "title": "GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later",
+   "title": "All 1010 mural locations in GTA 6",
    "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-performance-playstation-portal-streaming-cloud/",
-   "date": "2026-12-22T12:00:18Z",
-   "summary": "If GTA 6 can justify the purchase of a PS5, then it might make a case for an overlooked Sony product even with alternatives like Steam Deck",
+   "url": "https://www.polygon.com/gta-6-1010-murals-locations-snapmatic-post/",
+   "date": "2026-12-22T16:01:12Z",
+   "summary": "1010's murals will appear after you find 1010's Snapmatic post in GTA 6.",
    "label": "Rumour"
   },
   {
@@ -198,14 +198,6 @@
    "url": "https://www.dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330/",
    "date": "2026-12-20T14:16:21Z",
    "summary": "Vogel said he meant no disrespect to Rockstar’s developers after facing backlash for claiming AI could be used to make a game like GTA 6 in months.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 speedrunner becomes first to beat the game in under 24 hours",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206/",
-   "date": "2026-12-19T16:06:13Z",
-   "summary": "On December 16, speedrunner EBen, who streams on Twitch as English_Ben, completed GTA 6 on PS5 in 21 hours, 38 minutes, and six seconds.",
    "label": "Rumour"
   },
   {
