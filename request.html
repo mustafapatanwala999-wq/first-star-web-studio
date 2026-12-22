@@ -247,7 +247,8 @@ h1 em,h2 em{font-style:italic;color:var(--gold)}
 
 <script>
 (()=>{
-  const ENDPOINT="https://formsubmit.co/ajax/firststarwebstudio@gmail.com";
+  // FormSubmit private form id (activated 22 Dec), so the inbox address is not in the page
+  const ENDPOINT="https://formsubmit.co/ajax/6967339c5660554b87f8a02796e0c8ef";
   const $=id=>document.getElementById(id);
   const Q=[...document.querySelectorAll(".q")], N=Q.length;
   const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -362,11 +363,13 @@ h1 em,h2 em{font-style:italic;color:var(--gold)}
     busy=true;$("next").disabled=true;$("nextTxt").textContent="Sending";
     const payload={...data,submitted:new Date().toISOString(),timezone:Intl.DateTimeFormat().resolvedOptions().timeZone||"",
       _subject:"FSWS website request: "+data.business+" ("+data.website_type+")",_template:"table",_captcha:"false",_replyto:data.email};
+    let slow=0;
     try{
-      // FormSubmit answers 200 even when it did not deliver, so read its reply, and give up after 15 s
-      const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),15000);
+      // FormSubmit can take up to a minute to answer; keep the visitor informed and wait 75 s before giving up
+      const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),75000);
+      slow=setTimeout(()=>{$("e5").textContent="Still sending, this can take up to a minute. Please keep this page open.";},8000);
       const post=fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload),signal:ctl.signal})
-        .then(async r=>{clearTimeout(tm);const j=await r.json().catch(()=>({}));if(!r.ok||!(j.success===true||j.success==="true"))throw new Error(j.message||r.status)});
+        .then(async r=>{clearTimeout(tm);clearTimeout(slow);$("e5").textContent="";const j=await r.json().catch(()=>({}));if(!r.ok||!(j.success===true||j.success==="true"))throw new Error(j.message||r.status)});
       $("next").style.opacity=0;
       await Promise.all([post,launch()]);
       $("prog").style.width="100%";
@@ -376,7 +379,7 @@ h1 em,h2 em{font-style:italic;color:var(--gold)}
       $("doneEmail").textContent=data.email;
       setTimeout(()=>$("done").classList.add("on"),250);
     }catch(e){
-      busy=false;$("next").disabled=false;$("next").style.opacity=1;$("nextTxt").textContent="Send";
+      clearTimeout(slow);busy=false;$("next").disabled=false;$("next").style.opacity=1;$("nextTxt").textContent="Send";
       // never a dead end: hand the visitor a ready email with their answers
       const body=["Website type: "+data.website_type,"Business: "+data.business,"About: "+data.about,"Current site: "+(data.current_site||"-"),
         "Colour: "+(data.colour||"-"),"Name: "+data.name,"Email: "+data.email,"Phone: "+(data.phone||"-")].join("\n");
