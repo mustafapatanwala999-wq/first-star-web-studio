@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:18:09Z",
+ "generated_at": "2026-12-22T18:28:43Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -86,14 +86,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom/",
    "date": "2026-12-22T17:35:47Z",
    "summary": "\"it’s got everything that a selfish GTA player would want\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "All 1010 mural locations in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-1010-murals-locations-snapmatic-post/",
-   "date": "2026-12-22T16:01:12Z",
-   "summary": "1010's murals will appear after you find 1010's Snapmatic post in GTA 6.",
    "label": "Rumour"
   },
   {
