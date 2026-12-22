@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:22:16Z",
+ "generated_at": "2026-12-22T22:32:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Where to find the ghost cats and pet cemetary in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
+   "date": "2026-12-22T22:30:28Z",
+   "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 players sent an actor death threats because his character is \"very disrespectful\" to Lucia",
    "source": "GamesRadar+",
