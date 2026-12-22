@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:29:24Z",
+ "generated_at": "2026-12-22T11:39:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 actor adresses potential story DLC amid fan theories",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/",
+   "date": "2026-12-22T11:36:59Z",
+   "summary": "Ed Trucco, the actor who plays Ernesto in Grand Theft Auto 6, has hopes that Rockstar Games could revisit his and Raymond’s story with a DLC.",
+   "label": "Rumour"
+  },
   {
    "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
    "source": "Push Square",
