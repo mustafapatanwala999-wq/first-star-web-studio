@@ -15,7 +15,7 @@ const C=[['achievement-first','Achievement First','c'],['yachts1','Yachts1','c']
 /* ---------------- particles ---------------- */
 let stars=null;
 // weak phones and laptops get fewer particles and a lower resolution, so scrolling stays smooth
-const LOW=(navigator.deviceMemory&&navigator.deviceMemory<=4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||navigator.connection?.saveData;
+const LOW=(navigator.deviceMemory&&navigator.deviceMemory<=4)||navigator.connection?.saveData;
 try{ stars=window.FirstStars($('#gl'),{count:LOW?(mobile()?2200:3600):(mobile()?4200:7000),size:mobile()?2.5:2.8,still:RM,maxDpr:LOW?1:1.5}); }catch(e){ stars=null; }
 if(!stars) html.classList.add('no-gl');
 const PRESET={
@@ -220,11 +220,11 @@ function openViewer(i){ const [k,name,type]=C[i], gif=type==='s', v=dlg.querySel
     $('#vUrl').textContent='sample · '+name.toLowerCase(); $('#vNote').textContent=`${name} is a sample brand we invented to show our craft. Not a real business or client.`; }
   else { $('#vImg').src=`img/full/${k}.webp`; $('#vImg').alt=`Full page of the unsolicited homepage concept for ${name}`;
     $('#vUrl').textContent='concept · '+name.toLowerCase(); $('#vNote').textContent=`Unsolicited concept for ${name}. Not a client project; not affiliated with ${name}.`; }
-  vs.scrollTop=0; took=false; lenis?.stop(); dlg.showModal();
+  vs.scrollTop=0; took=false; html.style.overflow='hidden'; dlg.showModal();
   if(!gif && !RM) setTimeout(()=>{ cancelAnimationFrame(raf); let last=performance.now(); const step=t=>{ if(took||!dlg.open) return; vs.scrollTop+=(t-last)*.13; last=t; if(vs.scrollTop+vs.clientHeight<vs.scrollHeight-2) raf=requestAnimationFrame(step); }; raf=requestAnimationFrame(step); },900); }
 ['wheel','touchstart','pointerdown','keydown'].forEach(ev=>vs.addEventListener(ev,()=>took=true,{passive:true}));
 $('#cards').addEventListener('click',e=>{ const t=e.target.closest('[data-i]'); if(t) openViewer(+t.dataset.i); });
-$('#vClose').onclick=$('#vX').onclick=()=>dlg.close(); dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); }); dlg.addEventListener('close',()=>{ lenis?.start(); $('#vImg').src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'; });
+$('#vClose').onclick=$('#vX').onclick=()=>dlg.close(); dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); }); dlg.addEventListener('close',()=>{ html.style.overflow=''; $('#vImg').src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'; });
 
 /* ---------------- copy email ---------------- */
 $('#copy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText('firststarwebstudio@gmail.com'); const c=$('#copied'); c.classList.add('on'); setTimeout(()=>c.classList.remove('on'),1800); }catch(e){ location.href='mailto:firststarwebstudio@gmail.com'; } });
