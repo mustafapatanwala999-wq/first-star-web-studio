@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:35:29Z",
+ "generated_at": "2026-12-22T12:45:53Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,7 +25,7 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "GamesRadar+",
@@ -238,14 +238,6 @@
    "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
    "date": "2026-12-18T14:54:50Z",
    "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
-   "date": "2026-12-18T14:29:45Z",
-   "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6",
    "label": "Rumour"
   },
   {
