@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:45:53Z",
+ "generated_at": "2026-12-22T12:56:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -84,7 +84,7 @@
    "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
-   "date": "2026-12-22T11:00:00Z",
+   "date": "2026-12-22T11:15:00Z",
    "summary": "Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026.",
    "label": "Rumour"
   },
@@ -110,14 +110,6 @@
    "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
    "date": "2026-12-22T09:55:40Z",
    "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox, not to mention its record-breaking…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
-   "date": "2026-12-21T21:23:28Z",
-   "summary": "As you might know, there are stacks of attractive folks in GTA 6.",
    "label": "Rumour"
   },
   {
