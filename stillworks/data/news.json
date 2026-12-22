@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:13:44Z",
+ "generated_at": "2026-12-22T17:24:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -45,7 +45,7 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Insider Gaming",
@@ -222,14 +222,6 @@
    "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
    "date": "2026-12-18T13:27:06Z",
    "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
-   "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
-   "date": "2026-12-17T17:30:00Z",
-   "summary": "\"The biggest video game launch in US history\".",
    "label": "Rumour"
   },
   {
