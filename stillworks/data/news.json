@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:54:50Z",
+ "generated_at": "2026-12-23T17:05:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The most impressive part of GTA 6, according to other game developers",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind/",
+   "date": "2026-12-23T17:00:00Z",
+   "summary": "What game devs think of Grand Theft Auto 6",
+   "label": "Rumour"
+  },
   {
    "title": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
    "source": "Dexerto",
