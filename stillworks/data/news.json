@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:02:20Z",
+ "generated_at": "2026-12-23T20:12:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable/",
+   "date": "2026-12-23T20:00:00Z",
+   "summary": "Random people in Grand Theft Auto 6 are better than some side characters",
+   "label": "Rumour"
+  },
   {
    "title": "Four horses mystery walkthrough in GTA 6",
    "source": "Polygon",
