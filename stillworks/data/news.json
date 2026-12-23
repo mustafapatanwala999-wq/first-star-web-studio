@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:23:45Z",
+ "generated_at": "2026-12-23T16:34:08Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+   "date": "2026-12-23T15:53:58Z",
+   "summary": "A Pennsylvania gamer has been arrested for allegedly pulling a gun on the man he was playing GTA 6 with and making off with his Xbox.",
+   "label": "Rumour"
+  },
   {
    "title": "All tattoo magazine locations in GTA 6",
    "source": "Polygon",
