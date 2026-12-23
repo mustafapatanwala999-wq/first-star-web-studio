@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:47:14Z",
+ "generated_at": "2026-12-23T13:57:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -86,14 +86,6 @@
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
    "date": "2026-12-23T00:18:56Z",
    "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to find the ghost cats and pet cemetary in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
-   "date": "2026-12-22T22:30:28Z",
-   "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg.",
    "label": "Rumour"
   },
   {
