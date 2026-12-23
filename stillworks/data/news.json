@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:42:26Z",
+ "generated_at": "2026-12-23T11:52:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Boobie Ike actor says Lucia fans sent death threats over how his character treats her in GTA 6",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/boobie-ike-actor-says-lucia-fans-sent-death-threats-over-how-his-character-treats-her-in-gta-6-3438948/",
+   "date": "2026-12-23T11:37:48Z",
+   "summary": "GTA 6 actor Mike Forbs has revealed he’s received hate messages and death threats from players over how his character, Boobie Ike, treats Lucia Caminos in the…",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
    "source": "GamesRadar+",
