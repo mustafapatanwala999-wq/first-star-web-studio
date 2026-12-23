@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:52:46Z",
+ "generated_at": "2026-12-23T12:03:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -174,14 +174,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/",
    "date": "2026-12-21T17:28:08Z",
    "summary": "\"if you don't take risks, then the consumer doesn't care\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 players plead with Rockstar: please make the cops do their job",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-plead-with-rockstar-please-make-the-cops-do-their-job/",
-   "date": "2026-12-21T16:40:34Z",
-   "summary": "Vice City's finest are clearly more concerned with Jason and Lucia",
    "label": "Rumour"
   },
   {
