@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:29:00Z",
+ "generated_at": "2026-12-23T14:39:21Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All tattoo magazine locations in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-tattoo-magazine-locations-where-to-find/",
+   "date": "2026-12-23T14:37:50Z",
+   "summary": "To unlock tattoos in GTA 6, you'll need to find their respective magazines around Leonida.",
+   "label": "Rumour"
+  },
   {
    "title": "Boobie Ike actor says Lucia fans sent death threats over how his character treats her in GTA 6",
    "source": "Dexerto",
