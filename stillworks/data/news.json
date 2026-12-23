@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:24:57Z",
+ "generated_at": "2026-12-23T21:35:24Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -86,14 +86,6 @@
    "url": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
    "date": "2026-12-23T19:23:08Z",
    "summary": "Here's how to complete the four horses mystery in GTA 6 and where to find the clues to solve it.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/",
-   "date": "2026-12-23T17:05:16Z",
-   "summary": "Here's a breakdown on which VIPs are the best choices in the GTA 6 \"Headliners\" mission.",
    "label": "Rumour"
   },
   {
