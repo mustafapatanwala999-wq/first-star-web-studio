@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:06:35Z",
+ "generated_at": "2026-12-23T06:06:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,12 +15,12 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -65,6 +65,22 @@
  ],
  "items": [
   {
+   "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
+   "date": "2026-12-23T00:49:47Z",
+   "summary": "\"To make so many systems sing together and a world so fully realised is a massive achievement\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "The 6 things we want most from GTA 6 Online",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+   "date": "2026-12-23T00:18:56Z",
+   "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+   "label": "Rumour"
+  },
+  {
    "title": "Where to find the ghost cats and pet cemetary in GTA 6",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
@@ -79,14 +95,6 @@
    "date": "2026-12-22T22:08:14Z",
    "summary": "\"'Yo, that's my girl'\"",
    "label": "Rumour"
-  },
-  {
-   "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/",
-   "date": "2026-12-22T19:04:33Z",
-   "summary": "Rockstar has announced GTA 6 action figures coming from Sideshow collectibles",
-   "label": "Confirmed"
   },
   {
    "title": "How to trigger the GTA 6 Satan encounter and go to Hell",
@@ -198,14 +206,6 @@
    "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
    "date": "2026-12-21T14:17:21Z",
    "summary": "\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to get a perfect run in the VCIA Takedown in GTA 6",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vcia-takedown/",
-   "date": "2026-12-21T14:05:51Z",
-   "summary": "The GTA 6 airport heist is far easier to get a perfect run on than the Cartel Heist",
    "label": "Rumour"
   },
   {
