@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:49:55Z",
+ "generated_at": "2026-12-23T15:00:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "r/GTA6",
@@ -71,6 +71,14 @@
    "date": "2026-12-23T14:37:50Z",
    "summary": "To unlock tattoos in GTA 6, you'll need to find their respective magazines around Leonida.",
    "label": "Rumour"
+  },
+  {
+   "title": "Ex-GTA dev says Rockstar will “outdo” GTA 6 by using AI to make Red Dead Redemption 3",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/ex-gta-dev-says-rockstar-will-outdo-gta-6-by-using-ai-to-make-red-dead-redemption-3-3439033/",
+   "date": "2026-12-23T14:27:43Z",
+   "summary": "A former Rockstar Games dev believes the studio will have to embrace AI in order to “outdo” GTA 6 with their next game.",
+   "label": "Confirmed"
   },
   {
    "title": "Boobie Ike actor says Lucia fans sent death threats over how his character treats her in GTA 6",
