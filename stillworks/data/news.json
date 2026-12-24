@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:05:48Z",
+ "generated_at": "2026-12-24T14:16:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -166,14 +166,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
    "date": "2026-12-22T17:41:22Z",
    "summary": "Here's how to find the Hell House in GTA 6 and begin the secret Devil encounter",
-   "label": "Rumour"
-  },
-  {
-   "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
-   "date": "2026-12-22T11:15:00Z",
-   "summary": "Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026.",
    "label": "Rumour"
   },
   {
