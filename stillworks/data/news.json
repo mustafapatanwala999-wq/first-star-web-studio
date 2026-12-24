@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:57:08Z",
+ "generated_at": "2026-12-24T12:07:27Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -70,14 +70,6 @@
    "url": "https://www.dexerto.com/gta/youtuber-scott-the-woz-says-gta-6-would-still-be-incredible-with-a-much-smaller-budger-3439155/",
    "date": "2026-12-24T10:20:34Z",
    "summary": "YouTube star Scott the Woz believes Grand Theft Auto 6 could have been made with a smaller budget, saying that game development costs have gotten a bit out of…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
-   "date": "2026-12-24T01:00:17Z",
-   "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
    "label": "Rumour"
   },
   {
