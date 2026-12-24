@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:59:53Z",
+ "generated_at": "2026-12-24T21:10:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -166,14 +166,6 @@
    "url": "https://www.dexerto.com/gta/boobie-ike-actor-says-lucia-fans-sent-death-threats-over-how-his-character-treats-her-in-gta-6-3438948/",
    "date": "2026-12-23T11:37:48Z",
    "summary": "GTA 6 actor Mike Forbs has revealed he’s received hate messages and death threats from players over how his character, Boobie Ike, treats Lucia Caminos in the…",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
-   "date": "2026-12-23T00:49:47Z",
-   "summary": "\"To make so many systems sing together and a world so fully realised is a massive achievement\"",
    "label": "Rumour"
   },
   {
