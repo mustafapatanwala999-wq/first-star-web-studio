@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:42:05Z",
+ "generated_at": "2026-12-24T09:52:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -87,14 +87,6 @@
    "date": "2026-12-23T20:57:46Z",
    "summary": "Rockstar has explained why Jason and Lucia are stuck living in a controversial penthouse even after GTA 6 players beat the game and get the best ending.",
    "label": "Confirmed"
-  },
-  {
-   "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
-   "date": "2026-12-23T20:47:27Z",
-   "summary": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV",
-   "label": "Rumour"
   },
   {
    "title": "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\"",
