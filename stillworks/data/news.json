@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:55:24Z",
+ "generated_at": "2026-12-24T14:05:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -25,12 +25,12 @@
   {
    "name": "VGC",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -169,14 +169,6 @@
    "label": "Rumour"
   },
   {
-   "title": "Where to find the Peewees Billboards in GTA 6 to get a unique outfit and free food",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
-   "date": "2026-12-22T17:39:17Z",
-   "summary": "A Snapmatic competition for Mr Enigma asks you to locate GTA 6 Peewees Billboards, with a special cap and t-shirt as your prize",
-   "label": "Rumour"
-  },
-  {
    "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
@@ -222,14 +214,6 @@
    "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
    "date": "2026-12-21T14:17:21Z",
    "summary": "\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
-   "source": "VGC",
-   "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
-   "date": "2026-12-21T13:15:23Z",
-   "summary": "Rockstar's modern masterpiece set the bar to unfathomable heights",
    "label": "Rumour"
   },
   {
