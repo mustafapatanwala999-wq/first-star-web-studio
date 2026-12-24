@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:51:17Z",
+ "generated_at": "2026-12-24T00:01:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
+   "date": "2026-12-24T00:30:00Z",
+   "summary": "Burn this shhh down. It was pretty much expected after photos of Manni L.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
    "source": "Polygon",
