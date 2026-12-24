@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:34:15Z",
+ "generated_at": "2026-12-24T17:44:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Polygon",
@@ -214,14 +214,6 @@
    "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
    "date": "2026-12-21T14:37:13Z",
    "summary": "One of the most veteran and esteemed game developers working today, BioShock creator Ken Levine, has reacted to the immense critical and commercial success of…",
-   "label": "Rumour"
-  },
-  {
-   "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
-   "date": "2026-12-21T14:17:21Z",
-   "summary": "\"",
    "label": "Rumour"
   },
   {
