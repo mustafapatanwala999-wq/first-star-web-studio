@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:21:19Z",
+ "generated_at": "2026-12-24T16:31:35Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "The 25 Best PS5 Games in 2026",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/",
+   "date": "2026-12-24T16:28:09Z",
+   "summary": "What are the best PlayStation 5 games? From GTA 6 to Star Wars: Galactic Racer, here are our favorite games to play on the Sony PS5.",
+   "label": "Rumour"
+  },
   {
    "title": "How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers",
    "source": "Insider Gaming",
