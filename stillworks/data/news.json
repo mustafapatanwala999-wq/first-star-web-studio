@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:53:25Z",
+ "generated_at": "2026-12-24T01:03:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
+   "date": "2026-12-24T01:00:17Z",
+   "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
    "source": "Push Square",
