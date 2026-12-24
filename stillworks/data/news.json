@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:36:50Z",
+ "generated_at": "2026-12-24T14:47:14Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
+   "date": "2026-12-24T14:39:46Z",
+   "summary": "You can permanently boost the stats of Jason and Lucia in GTA 6 with some secret missions and methods, let's show you them.",
+   "label": "Rumour"
+  },
   {
    "title": "All the GTA 6 Christmas easter eggs to enjoy this holiday",
    "source": "GamesRadar+",
