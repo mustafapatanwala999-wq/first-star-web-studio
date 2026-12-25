@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:58:57Z",
+ "generated_at": "2026-12-25T12:09:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Can You Make Mandy Naked in GTA 6? Romance & Relationship Details",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/mandy-naked-gta-6/",
+   "date": "2026-12-25T12:00:00Z",
+   "summary": "If your thoughts have wandered down a bad road and you've got certain naked questions about Mandy in GTA 6, we have the answers.",
+   "label": "Rumour"
+  },
   {
    "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
    "source": "GamesRadar+",
