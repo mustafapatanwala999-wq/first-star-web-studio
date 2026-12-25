@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:52:38Z",
+ "generated_at": "2026-12-25T20:02:54Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All GTA 6 Chapters Ranked From Worst To Best",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
+   "date": "2026-12-25T20:00:00Z",
+   "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best.",
+   "label": "Rumour"
+  },
   {
    "title": "Can Jason & Lucia Cheat On Each Other in GTA 6?",
    "source": "Insider Gaming",
