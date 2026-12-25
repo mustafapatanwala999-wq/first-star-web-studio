@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:58:25Z",
+ "generated_at": "2026-12-25T08:08:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "PC Gamer",
@@ -286,14 +286,6 @@
    "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
    "date": "2026-12-15T11:07:40Z",
    "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for…",
-   "label": "Rumour"
-  },
-  {
-   "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
-   "date": "2026-12-11T15:09:20Z",
-   "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best…",
    "label": "Rumour"
   }
  ]
