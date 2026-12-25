@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:26:16Z",
+ "generated_at": "2026-12-25T00:36:35Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -78,14 +78,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
    "date": "2026-12-24T19:00:00Z",
    "summary": "\"You can do this thing with dog s***\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "The 25 Best PS5 Games in 2026",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/",
-   "date": "2026-12-24T16:28:09Z",
-   "summary": "What are the best PlayStation 5 games? From GTA 6 to Star Wars: Galactic Racer, here are our favorite games to play on the Sony PS5.",
    "label": "Rumour"
   },
   {
