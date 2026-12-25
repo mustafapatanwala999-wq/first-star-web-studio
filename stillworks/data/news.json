@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:02:29Z",
+ "generated_at": "2026-12-25T14:12:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Here's the best way to play through every chapter in GTA 6",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-all-chapters-guide/",
+   "date": "2026-12-25T14:00:00Z",
+   "summary": "GTA 6 is an absolutely colossal game that can be played in lots of different ways",
+   "label": "Rumour"
+  },
   {
    "title": "Can You Make Mandy Naked in GTA 6? Romance & Relationship Details",
    "source": "Insider Gaming",
