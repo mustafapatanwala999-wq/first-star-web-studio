@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:59:26Z",
+ "generated_at": "2026-12-25T18:09:41Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -94,14 +94,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
    "date": "2026-12-24T19:00:00Z",
    "summary": "\"You can do this thing with dog s***\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/register-advanced-tracker-cars-gta-6/",
-   "date": "2026-12-24T15:10:29Z",
-   "summary": "If you want to keep and register the game's best cars, there are tips to do this and remove the Advanced Trackers.",
    "label": "Rumour"
   },
   {
