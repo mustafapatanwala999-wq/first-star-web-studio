@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:27:06Z",
+ "generated_at": "2026-12-26T20:37:23Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 6
+   "kept": 10
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Every Snapmatic Animal Location In GTA 6—Hunting Legendary Animals",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
+   "date": "2026-12-26T20:31:18Z",
+   "summary": "Here's where to find all of the Legendary Snapmatic Animals in Grand Theft Auto 6, with each one netting you a hefty reward fee.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 100% Completion Walkthrough—A Long Road Trophy & Achievement Guide",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/",
+   "date": "2026-12-26T20:29:48Z",
+   "summary": "Here's everything you need to do to achieve 100% completion in Grand Theft Auto 6, earning you the \"A Long Road\" trophy.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Every Easter Egg In GTA 6—Locations & How To Find Them",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/every-easter-egg-gta-6-locations/",
+   "date": "2026-12-26T20:28:39Z",
+   "summary": "Here's every Easter Egg that we've discovered so far in Grand Theft Auto 6, with more to follow as we find even more.",
+   "label": "Rumour"
+  },
+  {
+   "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
+   "date": "2026-12-26T20:25:54Z",
+   "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one.",
+   "label": "Rumour"
+  },
+  {
+   "title": "Every Chapter & Story Mission In GTA 6—Game Length, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained/",
+   "date": "2026-12-26T20:24:00Z",
+   "summary": "Here's the full rundown of Grand Theft Auto 6's campaign, including every chapter and main story mission in the game.",
+   "label": "Rumour"
+  },
   {
    "title": "Top 10 Fastest Motorcycles In GTA 6—All Locations & How To Get Them",
    "source": "Insider Gaming",
@@ -102,14 +142,6 @@
    "url": "https://insider-gaming.com/jason-really-isnt-as-boring-as-you-think-in-gta-6/",
    "date": "2026-12-26T20:00:00Z",
    "summary": "Jason Duval is one of the two main characters in GTA 6, and for some reason, people seem to think he's very boring.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
-   "date": "2026-12-26T19:04:00Z",
-   "summary": "A master guide on how to find every single car location in GTA 6 on Randy's wishlist.",
    "label": "Rumour"
   },
   {
