@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:10:49Z",
+ "generated_at": "2026-12-26T12:21:06Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -14,8 +14,8 @@
   },
   {
    "name": "PC Gamer",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Polygon",
@@ -174,14 +174,6 @@
    "url": "https://www.dexerto.com/gta/boobie-ike-actor-says-lucia-fans-sent-death-threats-over-how-his-character-treats-her-in-gta-6-3438948/",
    "date": "2026-12-23T11:37:48Z",
    "summary": "GTA 6 actor Mike Forbs has revealed he’s received hate messages and death threats from players over how his character, Boobie Ike, treats Lucia Caminos in the…",
-   "label": "Rumour"
-  },
-  {
-   "title": "The 6 things we want most from GTA 6 Online",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-   "date": "2026-12-23T00:18:56Z",
-   "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
    "label": "Rumour"
   },
   {
