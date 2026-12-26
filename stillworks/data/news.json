@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:56:11Z",
+ "generated_at": "2026-12-26T20:06:28Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Jason Really Isn’t As Boring As You Think in GTA 6",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/jason-really-isnt-as-boring-as-you-think-in-gta-6/",
+   "date": "2026-12-26T20:00:00Z",
+   "summary": "Jason Duval is one of the two main characters in GTA 6, and for some reason, people seem to think he's very boring.",
+   "label": "Rumour"
+  },
   {
    "title": "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips",
    "source": "Insider Gaming",
