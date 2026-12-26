@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:28:24Z",
+ "generated_at": "2026-12-26T15:38:42Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
+   "date": "2026-12-26T15:07:29Z",
+   "summary": "A group representing 38,000 ER doctors wants GTA 6’s hospitals turned into no-violence zones.",
+   "label": "Rumour"
+  },
   {
    "title": "The best secrets in GTA 6 that Rockstar don't tell you about",
    "source": "GamesRadar+",
