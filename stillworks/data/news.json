@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:54:24Z",
+ "generated_at": "2026-12-26T19:04:40Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "YouTuber plays GTA 6 on a pregnancy test before PC release",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
+   "date": "2026-12-26T17:27:59Z",
+   "summary": "A YouTuber has managed to play GTA 6 on a modified digital pregnancy test while PC players continue to wait for an official release.",
+   "label": "Rumour"
+  },
   {
    "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
    "source": "GamesRadar+",
