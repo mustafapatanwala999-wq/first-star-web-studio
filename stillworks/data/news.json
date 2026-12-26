@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:59:18Z",
+ "generated_at": "2026-12-26T16:09:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -102,14 +102,6 @@
    "url": "https://insider-gaming.com/vicki-gta-6/",
    "date": "2026-12-26T12:00:00Z",
    "summary": "Vicki is one of the stars in GTA 6 Chapter 2, so find out if she can be romanced, naked, or anything else.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All GTA 6 Chapters Ranked From Worst To Best",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
-   "date": "2026-12-25T20:00:00Z",
-   "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best.",
    "label": "Rumour"
   },
   {
