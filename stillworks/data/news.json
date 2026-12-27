@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:16:28Z",
+ "generated_at": "2026-12-27T14:26:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -54,8 +54,8 @@
   },
   {
    "name": "Dexerto",
-   "ok": true,
-   "kept": 7
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "r/GTA6",
@@ -89,35 +89,11 @@
    "label": "Rumour"
   },
   {
-   "title": "YouTuber plays GTA 6 on a pregnancy test before PC release",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
-   "date": "2026-12-26T17:27:59Z",
-   "summary": "A YouTuber has managed to play GTA 6 on a modified digital pregnancy test while PC players continue to wait for an official release.",
-   "label": "Rumour"
-  },
-  {
    "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/",
    "date": "2026-12-26T17:00:00Z",
    "summary": "Game developers examine the long-term impact of Grand Theft Auto 6 on games",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 patch finally adds vignette setting but it’s hidden from players",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
-   "date": "2026-12-26T15:36:09Z",
-   "summary": "Rockstar Games has reportedly added a hidden setting to GTA 6 that could address the vignette effect that receives numerous complaints from players.",
-   "label": "Rumour"
-  },
-  {
-   "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
-   "date": "2026-12-26T15:07:29Z",
-   "summary": "A group representing 38,000 ER doctors wants GTA 6’s hospitals turned into no-violence zones.",
    "label": "Rumour"
   },
   {
@@ -161,44 +137,12 @@
    "label": "Rumour"
   },
   {
-   "title": "YouTuber Scott The Woz says GTA 6 would still be “incredible” with a much smaller budget",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/youtuber-scott-the-woz-says-gta-6-would-still-be-incredible-with-a-much-smaller-budger-3439155/",
-   "date": "2026-12-24T10:20:34Z",
-   "summary": "YouTube star Scott the Woz believes Grand Theft Auto 6 could have been made with a smaller budget, saying that game development costs have gotten a bit out of…",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
    "date": "2026-12-24T00:30:00Z",
    "summary": "Burn this shhh down. It was pretty much expected after photos of Manni L.",
    "label": "Rumour"
-  },
-  {
-   "title": "Rockstar reveals why GTA 6 players are stuck with the “worst” safe house after finishing the story",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6-players-are-stuck-with-the-worst-safe-house-after-finishing-the-story-3439129/",
-   "date": "2026-12-23T20:57:46Z",
-   "summary": "Rockstar has explained why Jason and Lucia are stuck living in a controversial penthouse even after GTA 6 players beat the game and get the best ending.",
-   "label": "Confirmed"
-  },
-  {
-   "title": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
-   "date": "2026-12-23T15:53:58Z",
-   "summary": "A Pennsylvania gamer has been arrested for allegedly pulling a gun on the man he was playing GTA 6 with and making off with his Xbox.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Ex-GTA dev says Rockstar will “outdo” GTA 6 by using AI to make Red Dead Redemption 3",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/ex-gta-dev-says-rockstar-will-outdo-gta-6-by-using-ai-to-make-red-dead-redemption-3-3439033/",
-   "date": "2026-12-23T14:27:43Z",
-   "summary": "A former Rockstar Games dev believes the studio will have to embrace AI in order to “outdo” GTA 6 with their next game.",
-   "label": "Confirmed"
   },
   {
    "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
