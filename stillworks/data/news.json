@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:49:37Z",
+ "generated_at": "2026-12-27T15:59:56Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -191,14 +191,6 @@
    "date": "2026-12-23T15:53:58Z",
    "summary": "A Pennsylvania gamer has been arrested for allegedly pulling a gun on the man he was playing GTA 6 with and making off with his Xbox.",
    "label": "Rumour"
-  },
-  {
-   "title": "Ex-GTA dev says Rockstar will “outdo” GTA 6 by using AI to make Red Dead Redemption 3",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/ex-gta-dev-says-rockstar-will-outdo-gta-6-by-using-ai-to-make-red-dead-redemption-3-3439033/",
-   "date": "2026-12-23T14:27:43Z",
-   "summary": "A former Rockstar Games dev believes the studio will have to embrace AI in order to “outdo” GTA 6 with their next game.",
-   "label": "Confirmed"
   },
   {
    "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
