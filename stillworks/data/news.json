@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:55:41Z",
+ "generated_at": "2026-12-27T19:06:04Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 actor says playing video games is “the definition of wasted time”",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-actor-says-playing-video-games-is-the-definition-of-wasted-time-3439453/",
+   "date": "2026-12-27T17:23:02Z",
+   "summary": "”",
+   "label": "Rumour"
+  },
   {
    "title": "The best games like GTA 6 that you can play right now",
    "source": "GamesRadar+",
