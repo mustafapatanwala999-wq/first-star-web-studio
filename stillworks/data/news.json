@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:55:43Z",
+ "generated_at": "2026-12-27T14:06:00Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -65,6 +65,14 @@
  ],
  "items": [
   {
+   "title": "The best games like GTA 6 that you can play right now",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
+   "date": "2026-12-27T14:00:00Z",
+   "summary": "Here are the 10 best games like GTA 6 to play right now if you are waiting for Rockstar's latest title to head to PC, or you're looking for something new",
+   "label": "Rumour"
+  },
+  {
    "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
    "source": "Insider Gaming",
    "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
@@ -78,14 +86,6 @@
    "url": "https://www.polygon.com/best-video-game-music-2026/",
    "date": "2026-12-27T12:00:18Z",
    "summary": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
-   "label": "Rumour"
-  },
-  {
-   "title": "What Happens If You Go Back To Starlet Motel After Chapter 2 in GTA 6?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/starlet-motel-gta-6/",
-   "date": "2026-12-27T12:00:00Z",
-   "summary": "Ever wondered what happens to the Starlet Hotel in GTA 6 Chapter 2, and what you find if you go back?",
    "label": "Rumour"
   },
   {
@@ -183,14 +183,6 @@
    "date": "2026-12-23T20:57:46Z",
    "summary": "Rockstar has explained why Jason and Lucia are stuck living in a controversial penthouse even after GTA 6 players beat the game and get the best ending.",
    "label": "Confirmed"
-  },
-  {
-   "title": "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable/",
-   "date": "2026-12-23T20:00:00Z",
-   "summary": "Random people in Grand Theft Auto 6 are better than some side characters",
-   "label": "Rumour"
   },
   {
    "title": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
