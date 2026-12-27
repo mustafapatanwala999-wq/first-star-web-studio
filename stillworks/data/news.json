@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:31:09Z",
+ "generated_at": "2026-12-27T21:41:27Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -191,14 +191,6 @@
    "date": "2026-12-23T20:57:46Z",
    "summary": "Rockstar has explained why Jason and Lucia are stuck living in a controversial penthouse even after GTA 6 players beat the game and get the best ending.",
    "label": "Confirmed"
-  },
-  {
-   "title": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
-   "date": "2026-12-23T15:53:58Z",
-   "summary": "A Pennsylvania gamer has been arrested for allegedly pulling a gun on the man he was playing GTA 6 with and making off with his Xbox.",
-   "label": "Rumour"
   },
   {
    "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
