@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:06:32Z",
+ "generated_at": "2026-12-27T13:03:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 10
+   "kept": 1
   },
   {
    "name": "Dexerto",
@@ -65,83 +65,19 @@
  ],
  "items": [
   {
-   "title": "All Bulletproof Car Locations In GTA 6 & Where To Find Them",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/bulletproof-car-locations-gta-6/",
-   "date": "2026-12-26T20:32:42Z",
-   "summary": "Here's where to find every registerable bulletproof car in Grand Theft Auto 6, as well as how to ensure they stay bulletproof.",
+   "title": "The Best Video Game Music of 2026, Ranked",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/best-video-game-music-2026/",
+   "date": "2026-12-27T12:00:18Z",
+   "summary": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
    "label": "Rumour"
   },
   {
-   "title": "Every Snapmatic Animal Location In GTA 6—Hunting Legendary Animals",
+   "title": "What Happens If You Go Back To Starlet Motel After Chapter 2 in GTA 6?",
    "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
-   "date": "2026-12-26T20:31:18Z",
-   "summary": "Here's where to find all of the Legendary Snapmatic Animals in Grand Theft Auto 6, with each one netting you a hefty reward fee.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 100% Completion Walkthrough—A Long Road Trophy & Achievement Guide",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/",
-   "date": "2026-12-26T20:29:48Z",
-   "summary": "Here's everything you need to do to achieve 100% completion in Grand Theft Auto 6, earning you the \"A Long Road\" trophy.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Every Easter Egg In GTA 6—Locations & How To Find Them",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/every-easter-egg-gta-6-locations/",
-   "date": "2026-12-26T20:28:39Z",
-   "summary": "Here's every Easter Egg that we've discovered so far in Grand Theft Auto 6, with more to follow as we find even more.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
-   "date": "2026-12-26T20:25:54Z",
-   "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Every Chapter & Story Mission In GTA 6—Game Length, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained/",
-   "date": "2026-12-26T20:24:00Z",
-   "summary": "Here's the full rundown of Grand Theft Auto 6's campaign, including every chapter and main story mission in the game.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Top 10 Fastest Motorcycles In GTA 6—All Locations & How To Get Them",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations/",
-   "date": "2026-12-26T20:21:22Z",
-   "summary": "Here's the top 10 fastest motorcycles in Grand Theft Auto 6, as well as where you can find each one scattered across Leonida.",
-   "label": "Rumour"
-  },
-  {
-   "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
-   "date": "2026-12-26T20:19:30Z",
-   "summary": "Here's everything you need to know about cheats in Grand Theft Auto 6, including all of their inputs and what they do.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Top 20 Fastest Cars In GTA 6—All Locations & How To Get Them",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/",
-   "date": "2026-12-26T20:17:58Z",
-   "summary": "Here's the top 20 fastest cars in Grand Theft Auto 6, as well as where you can find each one scattered across Leonida.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Sex & Romance—How To Have Sex In GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/gta-6-sex-romance/",
-   "date": "2026-12-26T20:15:28Z",
-   "summary": "Here's everything you need to know if you're looking to get intimate with your partner in Grand Theft Auto 6.",
+   "url": "https://insider-gaming.com/starlet-motel-gta-6/",
+   "date": "2026-12-27T12:00:00Z",
+   "summary": "Ever wondered what happens to the Starlet Hotel in GTA 6 Chapter 2, and what you find if you go back?",
    "label": "Rumour"
   },
   {
