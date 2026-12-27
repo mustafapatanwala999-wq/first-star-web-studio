@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:35:05Z",
+ "generated_at": "2026-12-27T13:45:24Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
+   "date": "2026-12-27T13:39:28Z",
+   "summary": "Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer.",
+   "label": "Leak"
+  },
   {
    "title": "The Best Video Game Music of 2026, Ranked",
    "source": "Polygon",
