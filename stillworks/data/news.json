@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:12:34Z",
+ "generated_at": "2026-12-28T19:23:13Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -182,14 +182,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-all-chapters-guide/",
    "date": "2026-12-25T14:00:00Z",
    "summary": "GTA 6 is an absolutely colossal game that can be played in lots of different ways",
-   "label": "Rumour"
-  },
-  {
-   "title": "YouTuber Scott The Woz says GTA 6 would still be “incredible” with a much smaller budget",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/youtuber-scott-the-woz-says-gta-6-would-still-be-incredible-with-a-much-smaller-budger-3439155/",
-   "date": "2026-12-24T10:20:34Z",
-   "summary": "YouTube star Scott the Woz believes Grand Theft Auto 6 could have been made with a smaller budget, saying that game development costs have gotten a bit out of…",
    "label": "Rumour"
   },
   {
