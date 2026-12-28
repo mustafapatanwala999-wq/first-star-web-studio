@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:45:14Z",
+ "generated_at": "2026-12-28T19:02:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -94,14 +94,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
    "date": "2026-12-28T15:14:50Z",
    "summary": "GTA 6 players believe Rockstar may have scrapped a feature that allowed Jason and Lucia to rent somewhere to sleep, after discovering a parody of Airbnb.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/hottest-men-video-games-2026/",
-   "date": "2026-12-28T12:00:18Z",
-   "summary": "From GTA 6's Jason Duval to pretty much every fellow in Fire Emblem: Fortune's Weave (except Dadao), this was a banner year for beautiful men in games",
    "label": "Rumour"
   },
   {
@@ -207,14 +199,6 @@
    "date": "2026-12-24T00:30:00Z",
    "summary": "Burn this shhh down. It was pretty much expected after photos of Manni L.",
    "label": "Rumour"
-  },
-  {
-   "title": "Rockstar reveals why GTA 6 players are stuck with the “worst” safe house after finishing the story",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6-players-are-stuck-with-the-worst-safe-house-after-finishing-the-story-3439129/",
-   "date": "2026-12-23T20:57:46Z",
-   "summary": "Rockstar has explained why Jason and Lucia are stuck living in a controversial penthouse even after GTA 6 players beat the game and get the best ending.",
-   "label": "Confirmed"
   },
   {
    "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
