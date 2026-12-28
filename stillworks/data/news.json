@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:09:44Z",
+ "generated_at": "2026-12-28T15:20:31Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+   "date": "2026-12-28T15:14:50Z",
+   "summary": "GTA 6 players believe Rockstar may have scrapped a feature that allowed Jason and Lucia to rent somewhere to sleep, after discovering a parody of Airbnb.",
+   "label": "Rumour"
+  },
   {
    "title": "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
    "source": "Polygon",
