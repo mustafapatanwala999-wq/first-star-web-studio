@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:37:31Z",
+ "generated_at": "2026-12-28T23:48:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -94,14 +94,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
    "date": "2026-12-28T17:24:38Z",
    "summary": "\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/",
-   "date": "2026-12-28T16:47:28Z",
-   "summary": "A critical PSA for anyone leaving chapter 3 in GTA 6 that's useful to know even if you're already in the middle of chapter 4",
    "label": "Rumour"
   },
   {
