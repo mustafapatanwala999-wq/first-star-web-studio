@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:51:44Z",
+ "generated_at": "2026-12-28T12:02:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/hottest-men-video-games-2026/",
+   "date": "2026-12-28T12:00:18Z",
+   "summary": "From GTA 6's Jason Duval to pretty much every fellow in Fire Emblem: Fortune's Weave (except Dadao), this was a banner year for beautiful men in games",
+   "label": "Rumour"
+  },
   {
    "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
    "source": "Polygon",
