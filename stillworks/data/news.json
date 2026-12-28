@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:59:25Z",
+ "generated_at": "2026-12-28T15:09:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -166,14 +166,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-all-chapters-guide/",
    "date": "2026-12-25T14:00:00Z",
    "summary": "GTA 6 is an absolutely colossal game that can be played in lots of different ways",
-   "label": "Rumour"
-  },
-  {
-   "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
-   "date": "2026-12-24T19:00:00Z",
-   "summary": "\"You can do this thing with dog s***\"",
    "label": "Rumour"
   },
   {
