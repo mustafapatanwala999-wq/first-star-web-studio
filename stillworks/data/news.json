@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:44:24Z",
+ "generated_at": "2026-12-28T19:54:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How to hunt animals in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
+   "date": "2026-12-28T19:46:49Z",
+   "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
    "source": "GamesRadar+",
