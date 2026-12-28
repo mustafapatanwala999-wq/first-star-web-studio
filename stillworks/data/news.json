@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:43:17Z",
+ "generated_at": "2026-12-28T16:53:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/",
+   "date": "2026-12-28T16:47:28Z",
+   "summary": "A critical PSA for anyone leaving chapter 3 in GTA 6 that's useful to know even if you're already in the middle of chapter 4",
+   "label": "Rumour"
+  },
+  {
+   "title": "Modder turns Xbox Series S into handheld capable of playing GTA 6",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/modder-turns-xbox-series-s-into-handheld-capable-of-playing-gta-6-3439704/",
+   "date": "2026-12-28T15:54:00Z",
+   "summary": "A console modder has transformed an Xbox Series S into a portable gaming handheld capable of running GTA 6 natively",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
    "source": "Dexerto",
