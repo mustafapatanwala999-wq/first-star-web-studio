@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:24:32Z",
+ "generated_at": "2026-12-28T17:34:51Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
+   "date": "2026-12-28T17:24:38Z",
+   "summary": "\"",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
    "source": "Polygon",
