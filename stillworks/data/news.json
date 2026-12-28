@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:12:48Z",
+ "generated_at": "2026-12-28T22:23:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "VGC",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
@@ -65,7 +65,7 @@
  ],
  "items": [
   {
-   "title": "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL",
+   "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
    "source": "Polygon",
    "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
    "date": "2026-12-28T20:17:52Z",
