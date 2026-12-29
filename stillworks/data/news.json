@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:54:59Z",
+ "generated_at": "2026-12-29T21:05:45Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -198,14 +198,6 @@
    "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
    "date": "2026-12-26T17:27:59Z",
    "summary": "A YouTuber has managed to play GTA 6 on a modified digital pregnancy test while PC players continue to wait for an official release.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/",
-   "date": "2026-12-26T17:00:00Z",
-   "summary": "Game developers examine the long-term impact of Grand Theft Auto 6 on games",
    "label": "Rumour"
   },
   {
