@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:57:19Z",
+ "generated_at": "2026-12-29T13:07:38Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
+   "date": "2026-12-29T13:01:20Z",
+   "summary": "Sony killed physical games and fumbled Wolverine and Marathon, but with GTA 6 in its pocket, none of it mattered",
+   "label": "Rumour"
+  },
+  {
+   "title": "This is the headset I've been enjoying GTA 6 with, but it's not the one I'd recommend to my mates this Christmas",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/hardware/headsets-headphones/this-is-the-headset-ive-been-enjoying-gta-6-with-but-its-not-the-one-id-recommend-to-my-mates-this-christmas/",
+   "date": "2026-12-29T13:00:00Z",
+   "summary": "SteelSeries' top headset might be the best for GTA 6 on paper, but it's far from the model I'd recommend to most players asking me over the holidays.",
+   "label": "Rumour"
+  },
   {
    "title": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
    "source": "Pure Xbox",
@@ -118,14 +134,6 @@
    "url": "https://insider-gaming.com/safehouses-gta-6/",
    "date": "2026-12-28T20:00:00Z",
    "summary": "There's a lot to do in GTA 6, and Jason and Lucia need rest.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How to hunt animals in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
-   "date": "2026-12-28T19:46:49Z",
-   "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
    "label": "Rumour"
   },
   {
