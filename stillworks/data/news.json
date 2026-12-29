@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:13:57Z",
+ "generated_at": "2026-12-29T23:24:30Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -54,8 +54,8 @@
   },
   {
    "name": "Dexerto",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 players discover hidden scam call center & bot farm but can’t get revenge",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
+   "date": "2026-12-29T21:00:53Z",
+   "summary": "GTA 6 players have discovered a hidden scam call center complete with a bot farm, but getting revenge on the scammers is proving difficult.",
+   "label": "Rumour"
+  },
   {
    "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
    "source": "Polygon",
@@ -121,6 +129,14 @@
    "label": "Rumour"
   },
   {
+   "title": "GTA 6 actor sues Rockstar for using his likeness",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+   "date": "2026-12-29T09:59:47Z",
+   "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming that the developer used his likeness for the character Boobie without having the rights to do so.",
+   "label": "Rumour"
+  },
+  {
    "title": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\"",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
@@ -142,6 +158,38 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
    "date": "2026-12-28T17:24:38Z",
    "summary": "\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "Modder turns Xbox Series S into handheld capable of playing GTA 6",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/modder-turns-xbox-series-s-into-handheld-capable-of-playing-gta-6-3439704/",
+   "date": "2026-12-28T15:54:00Z",
+   "summary": "A console modder has transformed an Xbox Series S into a portable gaming handheld capable of running GTA 6 natively",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+   "date": "2026-12-28T15:14:50Z",
+   "summary": "GTA 6 players believe Rockstar may have scrapped a feature that allowed Jason and Lucia to rent somewhere to sleep, after discovering a parody of Airbnb.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 mod replaces Vice City with GTA 5’s Los Santos and upgraded graphics",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
+   "date": "2026-12-27T20:17:06Z",
+   "summary": "A GTA 6 mod has brought Los Santos and its surrounding countryside into Rockstar’s latest blockbuster before the game has even received an official PC release.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 actor says playing video games is “the definition of wasted time”",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-actor-says-playing-video-games-is-the-definition-of-wasted-time-3439453/",
+   "date": "2026-12-27T17:23:02Z",
+   "summary": "”",
    "label": "Rumour"
   },
   {
