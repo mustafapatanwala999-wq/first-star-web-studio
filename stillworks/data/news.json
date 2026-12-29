@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:54:48Z",
+ "generated_at": "2026-12-29T12:15:32Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -45,12 +45,12 @@
   {
    "name": "Pure Xbox",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+   "date": "2026-12-29T12:00:00Z",
+   "summary": "Datamine reveals it's there, but where? Rockstar Games looks set to add a filter toggle to remove that pesky vignette, finally letting GTA 6 players turn off…",
+   "label": "Leak"
+  },
+  {
+   "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/mandys-house-gta-6-location/",
+   "date": "2026-12-29T12:00:00Z",
+   "summary": "Lucia was temporarily dropped from the headlines in GTA 6 once players discovered Mandy, so find out where her house is.",
+   "label": "Rumour"
+  },
   {
    "title": "My favourite moment of the year was the worst part of GTA 6",
    "source": "Eurogamer",
