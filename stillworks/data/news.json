@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:50:01Z",
+ "generated_at": "2026-12-29T14:00:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -126,14 +126,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
    "date": "2026-12-29T08:00:00Z",
    "summary": "\"It's part of life, and they've reflected it super well\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
-   "date": "2026-12-28T20:17:52Z",
-   "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
    "label": "Rumour"
   },
   {
