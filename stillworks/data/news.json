@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:38:39Z",
+ "generated_at": "2026-12-29T08:05:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\"",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
+   "date": "2026-12-29T08:00:00Z",
+   "summary": "\"It's part of life, and they've reflected it super well\"",
+   "label": "Rumour"
+  },
   {
    "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
    "source": "Polygon",
