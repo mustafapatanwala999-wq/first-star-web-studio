@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:14:01Z",
+ "generated_at": "2026-12-29T18:24:34Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -49,8 +49,8 @@
   },
   {
    "name": "Insider Gaming",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -105,14 +105,6 @@
    "label": "Leak"
   },
   {
-   "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/mandys-house-gta-6-location/",
-   "date": "2026-12-29T12:00:00Z",
-   "summary": "Lucia was temporarily dropped from the headlines in GTA 6 once players discovered Mandy, so find out where her house is.",
-   "label": "Rumour"
-  },
-  {
    "title": "My favourite moment of the year was the worst part of GTA 6",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/gta-6-best-of-2026",
@@ -134,14 +126,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
    "date": "2026-12-29T08:00:00Z",
    "summary": "\"It's part of life, and they've reflected it super well\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "All Safehouses & Places To Sleep in GTA 6",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/safehouses-gta-6/",
-   "date": "2026-12-28T20:00:00Z",
-   "summary": "There's a lot to do in GTA 6, and Jason and Lucia need rest.",
    "label": "Rumour"
   },
   {
