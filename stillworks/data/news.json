@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:30:43Z",
+ "generated_at": "2026-12-29T19:41:24Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -206,14 +206,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/",
    "date": "2026-12-26T17:00:00Z",
    "summary": "Game developers examine the long-term impact of Grand Theft Auto 6 on games",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 patch finally adds vignette setting but it’s hidden from players",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
-   "date": "2026-12-26T15:36:09Z",
-   "summary": "Rockstar Games has reportedly added a hidden setting to GTA 6 that could address the vignette effect that receives numerous complaints from players.",
    "label": "Rumour"
   },
   {
