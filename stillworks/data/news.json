@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:53:58Z",
+ "generated_at": "2026-12-29T10:07:02Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "PC Gamer",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,22 @@
   }
  ],
  "items": [
+  {
+   "title": "My favourite moment of the year was the worst part of GTA 6",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+   "date": "2026-12-29T10:00:00Z",
+   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12…",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 actor sues Rockstar for using his likeness",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+   "date": "2026-12-29T09:59:47Z",
+   "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming that the developer used his likeness for the character Boobie without having the rights to do so.",
+   "label": "Rumour"
+  },
   {
    "title": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\"",
    "source": "GamesRadar+",
