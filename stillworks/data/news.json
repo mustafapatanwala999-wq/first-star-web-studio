@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:20:52Z",
+ "generated_at": "2026-12-29T17:31:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -86,14 +86,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
    "date": "2026-12-29T13:15:00Z",
    "summary": "Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch.",
-   "label": "Rumour"
-  },
-  {
-   "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
-   "date": "2026-12-29T13:01:20Z",
-   "summary": "Sony killed physical games and fumbled Wolverine and Marathon, but with GTA 6 in its pocket, none of it mattered",
    "label": "Rumour"
   },
   {
