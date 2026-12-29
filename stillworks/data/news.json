@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:49:09Z",
+ "generated_at": "2026-12-29T16:59:37Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -44,8 +44,8 @@
   },
   {
    "name": "Pure Xbox",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 1
   },
   {
    "name": "Insider Gaming",
@@ -95,6 +95,14 @@
    "date": "2026-12-29T13:00:00Z",
    "summary": "SteelSeries' top headset might be the best for GTA 6 on paper, but it's far from the model I'd recommend to most players asking me over the holidays.",
    "label": "Rumour"
+  },
+  {
+   "title": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
+   "source": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+   "date": "2026-12-29T12:00:00Z",
+   "summary": "Datamine reveals it's there, but where? Rockstar Games looks set to add a filter toggle to remove that pesky vignette, finally letting GTA 6 players turn off…",
+   "label": "Leak"
   },
   {
    "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
