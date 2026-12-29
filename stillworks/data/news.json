@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:09:59Z",
+ "generated_at": "2026-12-29T17:20:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+   "date": "2026-12-29T17:12:31Z",
+   "summary": "GTA 6's Boobie has attracted fan backlash and is now at the heart of a lawsuit between a voice actor and Rockstar Games",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
    "source": "Eurogamer",
