@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:14:25Z",
+ "generated_at": "2026-12-29T15:24:46Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+   "date": "2026-12-29T15:14:20Z",
+   "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.",
+   "label": "Rumour"
+  },
   {
    "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
    "source": "Push Square",
