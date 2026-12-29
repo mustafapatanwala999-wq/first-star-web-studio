@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:00:48Z",
+ "generated_at": "2026-12-29T14:11:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -158,14 +158,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
    "date": "2026-12-28T15:14:50Z",
    "summary": "GTA 6 players believe Rockstar may have scrapped a feature that allowed Jason and Lucia to rent somewhere to sleep, after discovering a parody of Airbnb.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/mutated-strawberry-gta-6/",
-   "date": "2026-12-28T12:00:00Z",
-   "summary": "It's hard to know what to do with a Mutated Strawberry, and you're posed with this very dilemma in GTA 6, thanks to Kyle McKittrick.",
    "label": "Rumour"
   },
   {
