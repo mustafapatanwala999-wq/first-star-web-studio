@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:07:38Z",
+ "generated_at": "2026-12-29T13:18:26Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+   "date": "2026-12-29T13:15:00Z",
+   "summary": "Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch.",
+   "label": "Rumour"
+  },
   {
    "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
    "source": "Polygon",
