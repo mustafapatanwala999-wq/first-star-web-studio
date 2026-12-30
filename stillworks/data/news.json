@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:47:15Z",
+ "generated_at": "2026-12-30T14:57:44Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -198,14 +198,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
    "date": "2026-12-28T15:14:50Z",
    "summary": "GTA 6 players believe Rockstar may have scrapped a feature that allowed Jason and Lucia to rent somewhere to sleep, after discovering a parody of Airbnb.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 mod replaces Vice City with GTA 5’s Los Santos and upgraded graphics",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
-   "date": "2026-12-27T20:17:06Z",
-   "summary": "A GTA 6 mod has brought Los Santos and its surrounding countryside into Rockstar’s latest blockbuster before the game has even received an official PC release.",
    "label": "Rumour"
   },
   {
