@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:56:37Z",
+ "generated_at": "2026-12-30T18:07:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "r/GTA6",
@@ -198,14 +198,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
    "date": "2026-12-28T17:24:38Z",
    "summary": "\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "Modder turns Xbox Series S into handheld capable of playing GTA 6",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/modder-turns-xbox-series-s-into-handheld-capable-of-playing-gta-6-3439704/",
-   "date": "2026-12-28T15:54:00Z",
-   "summary": "A console modder has transformed an Xbox Series S into a portable gaming handheld capable of running GTA 6 natively",
    "label": "Rumour"
   },
   {
