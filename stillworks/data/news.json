@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:19:43Z",
+ "generated_at": "2026-12-30T15:30:21Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Quietly Makes One of Most Controversial Features Worse, Fans Say",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/grand-theft-auto-6-gta-6-relationship-meter-controversy/",
+   "date": "2026-12-30T15:20:35Z",
+   "summary": "According to GTA 6 dataminers, it has become harder to maintain the max relationship status between Lucia and Jason.",
+   "label": "Leak"
+  },
   {
    "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
    "source": "Push Square",
