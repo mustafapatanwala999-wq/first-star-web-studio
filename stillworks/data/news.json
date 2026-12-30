@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:07:11Z",
+ "generated_at": "2026-12-30T18:18:05Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -65,6 +65,14 @@
  ],
  "items": [
   {
+   "title": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
+   "date": "2026-12-30T18:11:03Z",
+   "summary": "Rockstar created an \"anecdote engine\"",
+   "label": "Confirmed"
+  },
+  {
    "title": "Devs hope GTA 6 gives other games the confidence to be weird",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/",
@@ -79,14 +87,6 @@
    "date": "2026-12-30T15:25:17Z",
    "summary": "GTA 6 players can actually kill off a character during one of Chapter 3’s biggest heists, and Rockstar even included an alternate cutscene.",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 Quietly Makes One of Most Controversial Features Worse, Fans Say",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/grand-theft-auto-6-gta-6-relationship-meter-controversy/",
-   "date": "2026-12-30T15:20:35Z",
-   "summary": "According to GTA 6 dataminers, it has become harder to maintain the max relationship status between Lucia and Jason.",
-   "label": "Leak"
   },
   {
    "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
