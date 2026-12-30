@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:30:21Z",
+ "generated_at": "2026-12-30T15:40:47Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Kotaku",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Devs hope GTA 6 gives other games the confidence to be weird",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/",
+   "date": "2026-12-30T15:34:28Z",
+   "summary": "\"I hope that other games can take inspiration from the way that it lets the player fail\"",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Quietly Makes One of Most Controversial Features Worse, Fans Say",
    "source": "Polygon",
