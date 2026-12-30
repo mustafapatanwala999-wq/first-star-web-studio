@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:40:47Z",
+ "generated_at": "2026-12-30T15:51:16Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "r/GTA6",
@@ -70,6 +70,14 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/",
    "date": "2026-12-30T15:34:28Z",
    "summary": "\"I hope that other games can take inspiration from the way that it lets the player fail\"",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Chapter 3 has a secret character death cutscene that most players completely missed",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/",
+   "date": "2026-12-30T15:25:17Z",
+   "summary": "GTA 6 players can actually kill off a character during one of Chapter 3’s biggest heists, and Rockstar even included an alternate cutscene.",
    "label": "Rumour"
   },
   {
