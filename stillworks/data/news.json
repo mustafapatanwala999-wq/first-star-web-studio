@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:35:29Z",
+ "generated_at": "2026-12-30T17:46:06Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -206,14 +206,6 @@
    "url": "https://www.dexerto.com/gta/modder-turns-xbox-series-s-into-handheld-capable-of-playing-gta-6-3439704/",
    "date": "2026-12-28T15:54:00Z",
    "summary": "A console modder has transformed an Xbox Series S into a portable gaming handheld capable of running GTA 6 natively",
-   "label": "Rumour"
-  },
-  {
-   "title": "The best games like GTA 6 that you can play right now",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
-   "date": "2026-12-27T14:00:00Z",
-   "summary": "Here are the 10 best games like GTA 6 to play right now if you are waiting for Rockstar's latest title to head to PC, or you're looking for something new",
    "label": "Rumour"
   },
   {
