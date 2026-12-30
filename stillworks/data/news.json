@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:56:27Z",
+ "generated_at": "2026-12-30T09:06:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -70,14 +70,6 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
    "date": "2026-12-29T21:00:53Z",
    "summary": "GTA 6 players have discovered a hidden scam call center complete with a bot farm, but getting revenge on the scammers is proving difficult.",
-   "label": "Rumour"
-  },
-  {
-   "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
-   "date": "2026-12-29T17:12:31Z",
-   "summary": "GTA 6's Boobie has attracted fan backlash and is now at the heart of a lawsuit between a voice actor and Rockstar Games",
    "label": "Rumour"
   },
   {
