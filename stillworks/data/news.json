@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:01:59Z",
+ "generated_at": "2026-12-30T23:12:25Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "All gang hideout locations in GTA 6",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/gta-6-gang-hideout-operations-locations/",
+   "date": "2026-12-30T23:04:49Z",
+   "summary": "GTA 6's gang hideouts are your ticket to cash, rare weapons, and standout vehicles.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
    "source": "GamesRadar+",
