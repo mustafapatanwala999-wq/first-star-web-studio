@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:56:23Z",
+ "generated_at": "2026-12-30T12:06:56Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -65,9 +65,17 @@
  ],
  "items": [
   {
-   "title": "GTA 6 Quietly Makes It Easier To Ruin Your Relationship",
+   "title": "How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown/",
+   "date": "2026-12-30T12:00:00Z",
+   "summary": "If you're looking for a nudist location early on in GTA 6, you should check out the Tiki Touchdown bar in Key Lento.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 Update Quietly Makes It Easier To Ruin Your Relationship",
    "source": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/gta-6-quietly-makes-it-easier-to-ruin-your-relationship",
+   "url": "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-easier-to-ruin-your-relationship",
    "date": "2026-12-30T11:31:00Z",
    "summary": "Checking in. Over the Christmas break, I've played GTA 6 for over 100 hours.",
    "label": "Rumour"
