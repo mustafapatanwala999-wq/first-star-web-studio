@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:29:43Z",
+ "generated_at": "2026-12-30T12:40:11Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
+   "date": "2026-12-30T12:30:00Z",
+   "summary": "Not-so hot together. GTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers…",
+   "label": "Rumour"
+  },
   {
    "title": "How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location",
    "source": "Insider Gaming",
