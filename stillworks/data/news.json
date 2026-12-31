@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:14:06Z",
+ "generated_at": "2026-12-31T17:24:45Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
+   "date": "2026-12-31T17:14:15Z",
+   "summary": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
+   "label": "Leak"
+  },
   {
    "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
    "source": "Insider Gaming",
