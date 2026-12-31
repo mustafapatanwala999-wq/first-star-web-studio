@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:24:45Z",
+ "generated_at": "2026-12-31T17:35:27Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "name": "PC Gamer",
@@ -39,8 +39,8 @@
   },
   {
    "name": "Push Square",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+   "date": "2026-12-31T17:24:40Z",
+   "summary": "GTA 6 has reportedly sold more than 65 million copies since launch.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
    "source": "Polygon",
@@ -145,14 +153,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
-   "date": "2026-12-30T12:30:00Z",
-   "summary": "Not-so hot together. GTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers…",
-   "label": "Rumour"
-  },
-  {
    "title": "YouTuber Any Austin responds to criticism for using AI to make GTA 6 bus app",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/entertainment/youtuber-any-austin-responds-to-criticism-for-using-ai-to-make-gta-6-bus-app-3440162/",
@@ -198,14 +198,6 @@
    "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
    "date": "2026-12-29T15:14:20Z",
    "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
-   "source": "Push Square",
-   "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
-   "date": "2026-12-29T13:15:00Z",
-   "summary": "Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch.",
    "label": "Rumour"
   },
   {
@@ -326,14 +318,6 @@
    "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
    "date": "2026-12-16T11:40:30Z",
    "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games.",
-   "label": "Rumour"
-  },
-  {
-   "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
-   "date": "2026-12-15T15:43:10Z",
-   "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar.",
    "label": "Rumour"
   }
  ]
