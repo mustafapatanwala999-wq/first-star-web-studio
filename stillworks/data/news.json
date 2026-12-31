@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:56:32Z",
+ "generated_at": "2026-12-31T16:07:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -113,14 +113,6 @@
    "label": "Rumour"
   },
   {
-   "title": "All gang hideout locations in GTA 6",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/gta-6-gang-hideout-operations-locations/",
-   "date": "2026-12-30T23:04:49Z",
-   "summary": "GTA 6's gang hideouts are your ticket to cash, rare weapons, and standout vehicles.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
    "source": "GamesRadar+",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
@@ -150,14 +142,6 @@
    "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
    "date": "2026-12-30T12:30:00Z",
    "summary": "Not-so hot together. GTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers…",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown/",
-   "date": "2026-12-30T12:00:00Z",
-   "summary": "If you're looking for a nudist location early on in GTA 6, you should check out the Tiki Touchdown bar in Key Lento.",
    "label": "Rumour"
   },
   {
