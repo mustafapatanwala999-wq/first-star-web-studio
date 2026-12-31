@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:58:55Z",
+ "generated_at": "2026-12-31T10:09:38Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+   "date": "2026-12-31T10:00:00Z",
+   "summary": "Here's a Grand Theft Auto 6 anecdote that never made it into the review: at some point, deep into the game's fourth chapter, I successfully robbed a bank…",
+   "label": "Rumour"
+  },
   {
    "title": "All gang hideout locations in GTA 6",
    "source": "Polygon",
@@ -310,14 +318,6 @@
    "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
    "date": "2026-12-15T11:28:50Z",
    "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features…",
-   "label": "Rumour"
-  },
-  {
-   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-   "date": "2026-12-15T11:07:40Z",
-   "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for…",
    "label": "Rumour"
   }
  ]
