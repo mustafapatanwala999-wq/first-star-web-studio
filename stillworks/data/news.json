@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:02:55Z",
+ "generated_at": "2026-12-31T11:13:36Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "r/GTA6",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 actor responds to backlash for calling gaming a “waste of time”",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-actor-responds-to-backlash-for-calling-gaming-a-waste-of-time-3440437/",
+   "date": "2026-12-31T11:08:27Z",
+   "summary": "”",
+   "label": "Rumour"
+  },
   {
    "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
    "source": "Eurogamer",
