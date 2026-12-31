@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:56:26Z",
+ "generated_at": "2026-12-31T14:07:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype/",
+   "date": "2026-12-31T14:00:00Z",
+   "summary": "GTA 6 was touted as the biggest video game ever—the biggest multimedia launch in history—but was it worth the hype and the wait?",
+   "label": "Rumour"
+  },
   {
    "title": "GTA RP trademark for GTA 6 uncovered with “expansion packs” and more mentioned",
    "source": "Dexerto",
