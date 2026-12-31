@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:56:19Z",
+ "generated_at": "2026-12-31T12:07:07Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Dexerto",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "How To Find Nudist Rooftop Bar In GTA 6—Calique Bar Location",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/nudist-rooftop-bar-gta-6-calique-bar-location/",
+   "date": "2026-12-31T12:00:00Z",
+   "summary": "If you're looking for a nudist location in GTA 6, you should check out the Calique Rooftop Bar right in the heart of Vice City.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
    "source": "Eurogamer",
