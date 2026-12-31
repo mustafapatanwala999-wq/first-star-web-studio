@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:22:59Z",
+ "generated_at": "2026-12-31T19:33:48Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "VGC",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
+   "date": "2026-12-31T19:25:18Z",
+   "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
    "source": "Eurogamer",
