@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:04:31Z",
+ "generated_at": "2026-12-31T03:14:55Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -14,8 +14,8 @@
   },
   {
    "name": "PC Gamer",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 1
   },
   {
    "name": "Polygon",
@@ -142,6 +142,14 @@
    "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
    "date": "2026-12-29T21:00:53Z",
    "summary": "GTA 6 players have discovered a hidden scam call center complete with a bot farm, but getting revenge on the scammers is proving difficult.",
+   "label": "Rumour"
+  },
+  {
+   "title": "GTA 6 just made me love Crimson Desert even more",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+   "date": "2026-12-29T18:00:00Z",
+   "summary": "Pywel is just fantasy Florida.",
    "label": "Rumour"
   },
   {
