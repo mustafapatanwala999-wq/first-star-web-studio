@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:24:23Z",
+ "generated_at": "2026-12-31T11:34:58Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "name": "PC Gamer",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+   "date": "2026-12-31T11:32:40Z",
+   "summary": "So there you have it! GTA 6 is Eurogamer's game of the year.",
+   "label": "Rumour"
+  },
   {
    "title": "GTA 6 actor responds to backlash for calling gaming a “waste of time”",
    "source": "Dexerto",
@@ -318,14 +326,6 @@
    "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
    "date": "2026-12-15T15:43:10Z",
    "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-   "source": "Eurogamer",
-   "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-   "date": "2026-12-15T11:28:50Z",
-   "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features…",
    "label": "Rumour"
   }
  ]
