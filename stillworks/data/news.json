@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:02:23Z",
+ "generated_at": "2027-01-01T13:13:15Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Kotaku",
@@ -246,14 +246,6 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
    "date": "2026-12-29T08:00:00Z",
    "summary": "\"It's part of life, and they've reflected it super well\"",
-   "label": "Rumour"
-  },
-  {
-   "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
-   "date": "2026-12-28T17:24:38Z",
-   "summary": "\"",
    "label": "Rumour"
   },
   {
