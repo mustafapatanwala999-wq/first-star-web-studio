@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:58:35Z",
+ "generated_at": "2027-01-01T15:09:17Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Polygon",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "VGC",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -65,27 +65,11 @@
  ],
  "items": [
   {
-   "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-   "source": "Polygon",
-   "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-   "date": "2026-12-31T19:25:18Z",
-   "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
    "date": "2026-12-31T17:24:40Z",
    "summary": "GTA 6 has reportedly sold more than 65 million copies since launch.",
-   "label": "Rumour"
-  },
-  {
-   "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype/",
-   "date": "2026-12-31T14:00:00Z",
-   "summary": "GTA 6 was touted as the biggest video game ever—the biggest multimedia launch in history—but was it worth the hype and the wait?",
    "label": "Rumour"
   },
   {
