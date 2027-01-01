@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:51:00Z",
+ "generated_at": "2027-01-01T18:01:33Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -54,8 +54,8 @@
   },
   {
    "name": "Dexerto",
-   "ok": true,
-   "kept": 6
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "r/GTA6",
@@ -89,27 +89,11 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA RP trademark for GTA 6 uncovered with “expansion packs” and more mentioned",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/",
-   "date": "2026-12-31T12:13:45Z",
-   "summary": "Take-Two has applied for a new trademark around Grand Theft Auto Online and GTA RP in GTA 6, but they’re still being coy about a release date.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
    "date": "2026-12-31T11:32:40Z",
    "summary": "So there you have it! GTA 6 is Eurogamer's game of the year.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 actor responds to backlash for calling gaming a “waste of time”",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-actor-responds-to-backlash-for-calling-gaming-a-waste-of-time-3440437/",
-   "date": "2026-12-31T11:08:27Z",
-   "summary": "”",
    "label": "Rumour"
   },
   {
@@ -137,14 +121,6 @@
    "label": "Rumour"
   },
   {
-   "title": "GTA 6 Chapter 3 has a secret character death cutscene that most players completely missed",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/",
-   "date": "2026-12-30T15:25:17Z",
-   "summary": "GTA 6 players can actually kill off a character during one of Chapter 3’s biggest heists, and Rockstar even included an alternate cutscene.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
    "source": "Push Square",
    "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
@@ -153,35 +129,11 @@
    "label": "Rumour"
   },
   {
-   "title": "YouTuber Any Austin responds to criticism for using AI to make GTA 6 bus app",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/entertainment/youtuber-any-austin-responds-to-criticism-for-using-ai-to-make-gta-6-bus-app-3440162/",
-   "date": "2026-12-30T11:55:22Z",
-   "summary": "YouTuber Any Austin has responded to criticism after revealing that he used AI to build a transport app for GTA 6.",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA 6 Update Quietly Makes It Harder To Maintain Your Relationship",
    "source": "Pure Xbox",
    "url": "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship",
    "date": "2026-12-30T11:31:00Z",
    "summary": "Checking in. Over the Christmas break, I've played GTA 6 for over 100 hours.",
-   "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 has secretly made relationship system even harder in new update",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
-   "date": "2026-12-30T10:02:24Z",
-   "summary": "Rockstar Games has reportedly made it harder to maintain Jason and Lucia’s relationship in GTA 6, according to a trusted dataminer.",
-   "label": "Leak"
-  },
-  {
-   "title": "GTA 6 players discover hidden scam call center & bot farm but can’t get revenge",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
-   "date": "2026-12-29T21:00:53Z",
-   "summary": "GTA 6 players have discovered a hidden scam call center complete with a bot farm, but getting revenge on the scammers is proving difficult.",
    "label": "Rumour"
   },
   {
