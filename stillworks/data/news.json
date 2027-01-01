@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:03:50Z",
+ "generated_at": "2027-01-01T16:14:22Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Push Square",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Pure Xbox",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Game of the Year: #1 - GTA 6 Is the Game of the Generation",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/features/game-of-the-year-1-gta-6-is-the-game-of-the-generation",
+   "date": "2027-01-01T16:00:00Z",
+   "summary": "Starting from zero. Surprise! I bet you didn’t have GTA 6 on your Game of the Year bingo card, did you?",
+   "label": "Rumour"
+  },
   {
    "title": "How To Find Nudist Yachts In GTA 6—Topless Party Boat Location",
    "source": "Insider Gaming",
