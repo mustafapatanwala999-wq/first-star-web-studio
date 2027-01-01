@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:50:27Z",
+ "generated_at": "2027-01-01T04:01:12Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "VGC",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
