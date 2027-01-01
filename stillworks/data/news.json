@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:55:16Z",
+ "generated_at": "2027-01-01T14:05:52Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -49,8 +49,8 @@
   },
   {
    "name": "Insider Gaming",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -81,27 +81,11 @@
    "label": "Rumour"
   },
   {
-   "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype/",
-   "date": "2026-12-31T14:00:00Z",
-   "summary": "GTA 6 was touted as the biggest video game ever—the biggest multimedia launch in history—but was it worth the hype and the wait?",
-   "label": "Rumour"
-  },
-  {
    "title": "GTA RP trademark for GTA 6 uncovered with “expansion packs” and more mentioned",
    "source": "Dexerto",
    "url": "https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/",
    "date": "2026-12-31T12:13:45Z",
    "summary": "Take-Two has applied for a new trademark around Grand Theft Auto Online and GTA RP in GTA 6, but they’re still being coy about a release date.",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Find Nudist Rooftop Bar In GTA 6—Calique Bar Location",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/nudist-rooftop-bar-gta-6-calique-bar-location/",
-   "date": "2026-12-31T12:00:00Z",
-   "summary": "If you're looking for a nudist location in GTA 6, you should check out the Calique Rooftop Bar right in the heart of Vice City.",
    "label": "Rumour"
   },
   {
