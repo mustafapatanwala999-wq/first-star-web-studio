@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:40:24Z",
+ "generated_at": "2027-01-02T14:11:09Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "name": "PC Gamer",
@@ -30,7 +30,7 @@
   {
    "name": "GamesRadar+",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Kotaku",
@@ -50,7 +50,7 @@
   {
    "name": "Insider Gaming",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Dexerto",
@@ -70,14 +70,6 @@
    "url": "https://www.pushsquare.com/features/game-of-the-year-1-gta-6-is-the-game-of-the-generation",
    "date": "2027-01-01T16:00:00Z",
    "summary": "Starting from zero. Surprise! I bet you didn’t have GTA 6 on your Game of the Year bingo card, did you?",
-   "label": "Rumour"
-  },
-  {
-   "title": "How To Find Nudist Yachts In GTA 6—Topless Party Boat Location",
-   "source": "Insider Gaming",
-   "url": "https://insider-gaming.com/nudist-yachts-gta-6-topless-party-boat/",
-   "date": "2027-01-01T16:00:00Z",
-   "summary": "If you're looking for a nudist location in GTA 6, you should check out the yacht party just off the coast of Vice Beach.",
    "label": "Rumour"
   },
   {
@@ -230,14 +222,6 @@
    "url": "https://www.eurogamer.net/gta-6-best-of-2026",
    "date": "2026-12-29T10:00:00Z",
    "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12…",
-   "label": "Rumour"
-  },
-  {
-   "title": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\"",
-   "source": "GamesRadar+",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
-   "date": "2026-12-29T08:00:00Z",
-   "summary": "\"It's part of life, and they've reflected it super well\"",
    "label": "Rumour"
   },
   {
