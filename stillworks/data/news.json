@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:41:55Z",
+ "generated_at": "2027-01-02T14:52:10Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Eurogamer",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "PC Gamer",
@@ -55,7 +55,7 @@
   {
    "name": "Dexerto",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "r/GTA6",
@@ -167,14 +167,6 @@
    "date": "2026-12-30T10:02:24Z",
    "summary": "Rockstar Games has reportedly made it harder to maintain Jason and Lucia’s relationship in GTA 6, according to a trusted dataminer.",
    "label": "Leak"
-  },
-  {
-   "title": "GTA 6 players discover hidden scam call center & bot farm but can’t get revenge",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
-   "date": "2026-12-29T21:00:53Z",
-   "summary": "GTA 6 players have discovered a hidden scam call center complete with a bot farm, but getting revenge on the scammers is proving difficult.",
-   "label": "Rumour"
   },
   {
    "title": "GTA 6 just made me love Crimson Desert even more",
