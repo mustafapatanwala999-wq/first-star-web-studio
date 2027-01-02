@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:35:00Z",
+ "generated_at": "2027-01-02T16:45:18Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Man lists GTA 6 truck on Facebook Marketplace and people actually try to buy it",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/gta/man-lists-gta-6-truck-on-facebook-marketplace-and-people-actually-try-to-buy-it-3441520/",
+   "date": "2027-01-02T16:32:45Z",
+   "summary": "A Facebook Marketplace shopper asked to inspect a $2,200 pickup and got a video of it doing a burnout in GTA 6.",
+   "label": "Rumour"
+  },
   {
    "title": "Long before GTA 6 was cutting to the chase with slick montages, there was Thirty Flights of Loving",
    "source": "PC Gamer",
@@ -167,14 +175,6 @@
    "date": "2026-12-30T11:31:00Z",
    "summary": "Checking in. Over the Christmas break, I've played GTA 6 for over 100 hours.",
    "label": "Rumour"
-  },
-  {
-   "title": "GTA 6 has secretly made relationship system even harder in new update",
-   "source": "Dexerto",
-   "url": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
-   "date": "2026-12-30T10:02:24Z",
-   "summary": "Rockstar Games has reportedly made it harder to maintain Jason and Lucia’s relationship in GTA 6, according to a trusted dataminer.",
-   "label": "Leak"
   },
   {
    "title": "GTA 6 just made me love Crimson Desert even more",
