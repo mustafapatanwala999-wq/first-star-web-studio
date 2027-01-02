@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:53:47Z",
+ "generated_at": "2027-01-02T16:04:04Z",
  "note": "Headlines and one-line summaries from public feeds. Each links to the original article.",
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "PC Gamer",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Polygon",
@@ -64,6 +64,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Long before GTA 6 was cutting to the chase with slick montages, there was Thirty Flights of Loving",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/long-before-gta-6-was-cutting-to-the-chase-with-slick-montages-there-was-thirty-flights-of-loving/",
+   "date": "2027-01-02T16:00:00Z",
+   "summary": "The bitesize spy stories of Blendo Games made brevity an artform.",
+   "label": "Rumour"
+  },
   {
    "title": "Game of the Year: #1 - GTA 6 Is the Game of the Generation",
    "source": "Push Square",
